@@ -216,3 +216,36 @@ h1 em { font-style: italic; font-weight: 200; }
 .chapter.open h3 { font-style: italic; color: #8A8780; }
 .chapter:target { background: linear-gradient(to right, rgba(79,193,182,.08), transparent 60%); }
 @media (max-width: 560px) { .chapter { grid-template-columns: 36px minmax(0, 1fr); } .chapter .go { grid-column: 2; grid-row: auto; } }
+/* Paper theme (body class "paper"): black and paper swapped, for journey summary pages. */
+body.paper { background: var(--paper); color: #1C1F21; }
+:where(.paper) a { color: #1C1F21; } :where(.paper) a:hover { color: var(--oxide); }
+.paper .nav a, .paper .nav-links a { color: var(--paper); }
+.paper .opener::after { background: linear-gradient(to bottom, rgba(241,238,231,0), rgba(241,238,231,.95)); }
+.paper .title h1, .paper .title .kicker { text-shadow: none; color: #1C1F21; }
+.paper .kicker .accent, .paper .progress { color: var(--oxide); background-color: transparent; }
+.paper .progress { background: var(--oxide); }
+.paper .subtitle { color: var(--ink-soft); }
+.paper .standfirst { color: #2E3234; }
+.paper .standfirst::first-letter { color: var(--oxide); }
+.paper .deck, .paper .chapters ol, .paper .chapter, .paper .fb, .paper .fine { border-color: #D8D3C8; }
+.paper .facts dt, .paper .sec-head .mono, .paper .chapter .meta, .paper .chapter .native, .paper .leg .mono, .paper .more .mono, .paper .fb .intro, .paper .fb label, .paper .fine, .paper .fb .status { color: var(--ink-soft); }
+.paper .chapter .num { color: #A4A8AD; }
+.paper .chapter:target { background: linear-gradient(to right, rgba(28,110,103,.08), transparent 60%); }
+.paper .map-card { background: var(--paper-2); border-color: #D8D3C8; }
+.paper .map > img { opacity: .22; }
+.paper .home-land { filter: none; opacity: .7; }
+.paper .lbl { text-shadow: 0 0 3px var(--paper-2), 0 0 8px var(--paper-2), 0 0 14px var(--paper-2); }
+.paper .country, .paper .sea, .paper .city.ctx, .paper .city.cap .k { color: var(--ink-soft); }
+.paper .country.home, .paper .city { color: #1C1F21; }
+.paper .dot { background: #1C1F21; }
+.paper .dot.capital { background: radial-gradient(circle, #1C1F21 30%, var(--paper-2) 34%); border-color: #1C1F21; }
+.paper .dot.capital:hover, .paper .dot.capital:focus-visible { background: radial-gradient(circle, var(--oxide) 30%, var(--paper-2) 34%); border-color: var(--oxide); }
+.paper .dot.ctx { background: var(--paper-2); border-color: var(--ink-soft); }
+.paper #route-line { stroke: var(--oxide); }
+.paper #borders { stroke: #A4A8AD; }
+.paper .leg .serif { color: #6E7378; }
+.paper .more a { border-color: #D8D3C8; } .paper .more a:hover { background: var(--paper-2); color: #1C1F21; }
+.paper .fb textarea, .paper .fb input[type=email] { background: #fff; border-color: #CFC9BD; color: #1C1F21; }
+.paper .fb textarea:focus, .paper .fb input[type=email]:focus { border-color: var(--oxide); }
+.paper .btn { background: #1C1F21; color: var(--paper); } .paper .btn:hover { background: var(--oxide); color: var(--paper); }
+.paper #borders { stroke: var(--paper-2); stroke-width: 2; stroke-dasharray: none; }
