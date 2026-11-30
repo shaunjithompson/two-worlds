@@ -69,8 +69,8 @@ h1 em { font-style: italic; font-weight: 200; }
 .city { font-size: clamp(13px, 1.5vw, 16px); line-height: 1.25; color: var(--paper); transform: translate(12px, -50%); }
 .city.left { transform: translate(calc(-100% - 12px), -50%); }
 .city.ctx { color: var(--mute); }
-.pin { position: absolute; width: 16px; height: 16px; margin: -8px 0 0 -8px; border-radius: 50%; background: var(--oxide-light); box-shadow: 0 0 0 clamp(4px, 0.8vw, 9px) rgba(232,103,74,.25); }
-@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(232,103,74,.4); } 100% { box-shadow: 0 0 0 20px rgba(232,103,74,0); } }
+.pin { position: absolute; width: 16px; height: 16px; margin: -8px 0 0 -8px; border-radius: 50%; background: var(--oxide-light); box-shadow: 0 0 0 clamp(4px, 0.8vw, 9px) rgba(79,193,182,.25); }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(79,193,182,.4); } 100% { box-shadow: 0 0 0 20px rgba(79,193,182,0); } }
 .pin::after { content: ''; position: absolute; inset: 0; border-radius: 50%; animation: pulse 2.2s ease-out 3; }
 .pin-label { transform: translate(18px, -150%); padding: 4px 11px; border-radius: 999px; background: var(--paper); color: var(--ink); font-size: clamp(11px, 1.2vw, 13px); }
 .map-note { margin: 14px 0 0; font-family: var(--sans); font-size: 11px; line-height: 1.6; color: var(--mute); }
@@ -138,7 +138,7 @@ h1 em { font-style: italic; font-weight: 200; }
 .stopdot::before { content: ''; position: absolute; inset: -18px; border-radius: 50%; }
 .dot.stopdot:hover, .dot.stopdot:focus-visible { background: var(--oxide-light); }
 .dot.stopdot.on { background: var(--oxide-light); }
-.pin.stopdot.on { box-shadow: 0 0 0 14px rgba(232,103,74,.28); }
+.pin.stopdot.on { box-shadow: 0 0 0 14px rgba(79,193,182,.28); }
 .dot.capital { width: 15px; height: 15px; margin: -7.5px 0 0 -7.5px; background: radial-gradient(circle, var(--paper) 30%, #121417 34%); border: 2px solid var(--paper); }
 .dot.capital.on, .dot.capital:hover, .dot.capital:focus-visible { background: radial-gradient(circle, var(--oxide-light) 30%, #121417 34%); border-color: var(--oxide-light); }
 .city.cap { font-size: clamp(15px, 1.8vw, 19px); font-weight: 500; color: var(--paper); }

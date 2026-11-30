@@ -78,7 +78,7 @@ h2.travel { margin: 0; font-weight: 600; font-size: clamp(72px, 11vw, 168px); li
 .prog-rule { margin-top: 12px; height: 1px; background: var(--paper); }
 .prog { list-style: none; margin: 0; padding: 0; }
 .prog li { border-bottom: 1px solid var(--rule); display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 0 24px; padding: 30px 0; transition: background-color .6s ease; }
-.prog li.lit { background: rgba(232,103,74,.08); }
+.prog li.lit { background: rgba(79,193,182,.08); }
 .prog .n { font-family: var(--serif); font-style: italic; font-size: 26px; color: var(--mute-2); padding-top: 6px; }
 .prog .row1 { display: flex; align-items: baseline; gap: 16px; }
 .prog .t { font-family: var(--serif); font-size: var(--fs-h3); line-height: 1.1; font-style: italic; }
