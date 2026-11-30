@@ -202,3 +202,17 @@ h1 em { font-style: italic; font-weight: 200; }
 .score-cover { display: block; width: clamp(96px, 12vw, 150px); box-shadow: 0 16px 32px rgba(0,0,0,.4); }
 .score-cover img { display: block; width: 100%; height: auto; }
 @media (max-width: 640px) { .score:has(.score-cover) { grid-template-columns: minmax(0, 1fr); } .score-cover { width: 120px; } }
+/* Journey summary pages (west-africa-2026): one row per country, linking to its essay once written. */
+.chapters { padding-top: clamp(80px, 10vw, 140px); }
+.chapters ol { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+.chapter { display: grid; grid-template-columns: 48px minmax(0, 1fr) auto; gap: 6px 24px; align-items: baseline; padding: 24px 0; border-bottom: 1px solid var(--rule); scroll-margin-top: 24px; }
+.chapter .num { font-family: var(--serif); font-weight: 200; font-size: 28px; color: var(--mute-2); }
+.chapter h3 { margin: 0; font-family: var(--serif); font-weight: 300; font-size: clamp(28px, 3.4vw, 44px); line-height: 1.05; }
+.chapter h3 a { text-decoration: none; }
+.chapter .native { margin-left: 14px; font-family: var(--native-font); font-size: .5em; color: var(--mute); }
+.chapter .meta { grid-column: 2; margin: 0; color: var(--mute); }
+.chapter .go { grid-column: 3; grid-row: 1 / span 2; align-self: center; color: var(--mute); white-space: nowrap; }
+.chapter a.go { color: var(--oxide-light); text-decoration: none; }
+.chapter.open h3 { font-style: italic; color: #8A8780; }
+.chapter:target { background: linear-gradient(to right, rgba(79,193,182,.08), transparent 60%); }
+@media (max-width: 560px) { .chapter { grid-template-columns: 36px minmax(0, 1fr); } .chapter .go { grid-column: 2; grid-row: auto; } }
