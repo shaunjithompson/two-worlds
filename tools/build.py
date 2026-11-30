@@ -32,8 +32,7 @@ SITE = 'https://shaunjithompson.com/'
 WIDTHS = (800, 1400)
 PAGES = ['index.html', 'atlas.html', 'portugal-2015.html', 'georgia-2015.html', 'armenia-2015.html',
          'iran-2015.html', 'turkmenistan-2015.html',
-         'a-la-cote-de-la-mer-de-gegham.html', 'beyond-the-darial-pass.html', 'morocco-to-the-gambia.html',
-         'west-africa-2026.html']
+         'a-la-cote-de-la-mer-de-gegham.html', 'beyond-the-darial-pass.html', 'morocco-to-the-gambia.html']
 MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August',
           'September', 'October', 'November', 'December']
 

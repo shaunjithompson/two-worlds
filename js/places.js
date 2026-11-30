@@ -7,7 +7,7 @@ window.TW_PLACES = [
 {"id": "portugal", "name": "Portugal", "lon": -8.2, "lat": 39.6, "kinds": ["been", "music"], "imgs": ["assets/portugal-cover.jpg", "assets/porto-03.jpg", "assets/aveiro-04.jpg", "assets/lisbon-03.jpg", "assets/roca-02.jpg"], "when": "2015-12", "label": "Travelled December 2015 · Photo essay", "essay": "portugal-2015.html", "music": "O Mar Novo: «As Vagas de Nazaré»", "score": "o-mar-novo.html", "scoreText": "Score"},
 {"id": "poland", "name": "Poland", "lon": 19.4, "lat": 52.0, "kinds": ["music"], "imgs": ["assets/plain.jpg"], "when": "2025", "label": "Music · Flute and wind band · 2025", "music": "Koncert „Elegia Kościuszki”", "score": "koncert-elegia-kosciuszki.html", "scoreText": "Score"},
 {"id": "norway", "name": "Norway", "lon": 8.5, "lat": 61.0, "kinds": ["music"], "imgs": ["assets/coast.jpg"], "when": "2025", "label": "Music · Wind band · 2025", "music": "Forløp (Forløb)", "score": "forlop.html", "scoreText": "Score"},
-{"id": "journey", "name": "Morocco to The Gambia", "lon": -7.59, "lat": 33.57, "kinds": ["next"], "imgs": ["assets/dunes.jpg"], "when": "2026", "label": "Next journey · Departs 2026", "essay": "morocco-to-the-gambia.html", "essayText": "About the journey"}
+{"id": "journey", "name": "West Africa", "lon": -6.84, "lat": 34.02, "kinds": ["next"], "imgs": ["assets/todra-cover.jpg"], "when": "2026", "label": "Next journey · Departs 2026", "essay": "morocco-to-the-gambia.html", "essayText": "About the journey"}
 ];
-window.TW_ROUTE_NEXT = [-7.59, 33.57, -9.6, 30.4, -14.5, 26.13, -16, 18.1, -17.4, 14.7, -16.6, 13.45];
+window.TW_ROUTE_NEXT = [-6.84, 34.02, -7.99, 31.63, -9.6, 30.42, -13.2, 27.15, -15.93, 23.7, -17.03, 20.94, -15.98, 18.08, -16.49, 16.03, -17.45, 14.69, -16.58, 13.45, -16.27, 12.58, -15.6, 11.86, -13.68, 9.54, -13.23, 8.48, -10.8, 6.3, -5.28, 6.82, -4.02, 5.35];
 window.TW_ROUTE_TRAVELLED = [[58.9, 39.4, 53.7, 32.4, 45.0, 40.2, 43.6, 42.1]];
