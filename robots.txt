@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shaunjithompson.github.io/two-worlds/sitemap.xml
+Sitemap: https://shaunjithompson.com/sitemap.xml
