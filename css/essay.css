@@ -252,4 +252,4 @@ body.paper { background: var(--paper); color: #1C1F21; }
 .paper #borders { stroke: var(--paper-2); stroke-width: 2; stroke-dasharray: none; }
 .deck .intro-more { margin: 18px 0 0; max-width: 46ch; font-size: var(--fs-lead); line-height: 1.6; color: var(--soft); }
 .paper .intro-more { color: var(--ink-soft); }
-.paper .cover { object-position: 50% 80%; }
+.paper .cover { object-position: 50% 78%; }
