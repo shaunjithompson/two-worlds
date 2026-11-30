@@ -219,8 +219,7 @@ h1 em { font-style: italic; font-weight: 200; }
 /* Paper theme (body class "paper"): black and paper swapped, for journey summary pages. */
 body.paper { background: var(--paper); color: #1C1F21; }
 :where(.paper) a { color: #1C1F21; } :where(.paper) a:hover { color: var(--oxide); }
-.paper .opener::after { display: none; }
-.paper .title { margin-top: clamp(32px, 5vw, 64px); }
+.paper .opener::after { height: 55%; background: linear-gradient(to bottom, rgba(241,238,231,0), rgba(241,238,231,.7) 55%, var(--paper)); }
 :where(.paper) .nav a { color: var(--paper); }
 .paper .title h1, .paper .title .kicker { text-shadow: none; color: #1C1F21; }
 .paper .kicker .accent, .paper .progress { color: var(--oxide); background-color: transparent; }
@@ -252,4 +251,4 @@ body.paper { background: var(--paper); color: #1C1F21; }
 .paper #borders { stroke: var(--paper-2); stroke-width: 2; stroke-dasharray: none; }
 .deck .intro-more { margin: 18px 0 0; max-width: 46ch; font-size: var(--fs-lead); line-height: 1.6; color: var(--soft); }
 .paper .intro-more { color: var(--ink-soft); }
-.paper .cover { object-position: 50% 78%; }
+.paper .cover { object-position: 50% 96%; }
