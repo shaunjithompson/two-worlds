@@ -71,7 +71,7 @@
       '<span class="mini">' +
       '<svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none"><g fill="none" stroke-linejoin="round" stroke-linecap="round">' +
       '<path d="' + bordersD + '" stroke="rgba(241,238,231,.18)" stroke-width="1.6"/>' +
-      '<path d="' + routeD + '" stroke="#E8674A" stroke-opacity=".85" stroke-width="3.2"/></g></svg>' +
+      '<path d="' + routeD + '" stroke="#4FC1B6" stroke-opacity=".85" stroke-width="3.2"/></g></svg>' +
       plates.map(p => { const d = mapDots.find(m => m.dataset.stop === p.dataset.stop); return d ? '<a href="#' + p.id + '" data-stop="' + p.dataset.stop + '"' + (d.classList.contains('capital') ? ' class="cap"' : '') + ' aria-label="' + esc(p.dataset.name) + '" style="' + at(d) + '"><i></i></a>' : ''; }).join('') +
       '</span><span class="now" aria-live="polite"><b></b><small' + (lang ? ' lang="' + lang + '"' : '') + '></small></span>' +
       '<button type="button" class="nb next" aria-label="Next stop">↓</button>' +

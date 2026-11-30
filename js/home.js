@@ -23,7 +23,7 @@
   var MAP_W = 360 * U, MAP_H = (LAT0 - LAT1) * U;
   function project(lon, lat) { return { x: (lon - LON0) * U, y: (LAT0 - lat) * U }; }
   // Colours on the dark stage: resting dots, pointer glow (oxide) and the one-off ring (pale indigo).
-  var DOT = [62, 66, 71], GLOW = [232, 103, 74], RING = [143, 166, 194];
+  var DOT = [62, 66, 71], GLOW = [79, 193, 182], RING = [143, 166, 194];
   var PULSE_MS = 2200, PULSE_R = 300;
   var ICON_EXPAND = '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:block;margin:auto"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
   var ICON_COLLAPSE = '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:block;margin:auto"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>';
@@ -334,7 +334,7 @@
     }
     g.lineJoin = 'round'; g.lineCap = 'round';
     ROUTE_DONE.forEach(function (C) {
-      g.strokeStyle = 'rgba(232,103,74,0.9)'; g.lineWidth = 2; g.setLineDash([7, 5]); g.lineDashOffset = 0;
+      g.strokeStyle = 'rgba(79,193,182,0.9)'; g.lineWidth = 2; g.setLineDash([7, 5]); g.lineDashOffset = 0;
       g.beginPath(); g.moveTo(rx(C[0]), ry(C[1]));
       for (var q = 2; q < C.length; q += 2) g.lineTo(rx(C[q]), ry(C[q + 1]));
       g.stroke(); g.setLineDash([]);
@@ -342,7 +342,7 @@
     var N = ROUTE_NEXT;
     if (N.length >= 4) {
     g.lineJoin = 'round'; g.lineCap = 'round';
-    g.strokeStyle = 'rgba(232,103,74,0.45)'; g.lineWidth = 1.25; g.setLineDash([2, 5]); g.lineDashOffset = 0;
+    g.strokeStyle = 'rgba(79,193,182,0.45)'; g.lineWidth = 1.25; g.setLineDash([2, 5]); g.lineDashOffset = 0;
     g.beginPath(); g.moveTo(rx(N[0]), ry(N[1]));
     for (var m = 2; m < N.length; m += 2) g.lineTo(rx(N[m]), ry(N[m + 1]));
     g.stroke(); g.setLineDash([]);

@@ -17,8 +17,8 @@
   --indigo: #21364F;       /* Japanese indigo highlight */
   --indigo-deep: #1A2C40;
   --indigo-light: #8FA6C2; /* indigo for text on black (7.8:1) */
-  --oxide: #A63D24;        /* text on paper (5.5:1); on black only for dots/large type (3.1:1) */
-  --oxide-light: #E8674A;  /* text and marks on black (6.0:1) */
+  --oxide: #1C6E67;        /* turquoise, text on paper (5.2:1); on black only for dots/large type (3.2:1) */
+  --oxide-light: #4FC1B6;  /* turquoise, text and marks on black (8.9:1) */
 
   /* type: Newsreader display, Inter Tight for everything else, IBM Plex Mono once per page (.mono-keep) */
   --serif: 'Newsreader', Georgia, serif;
