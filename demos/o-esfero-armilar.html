@@ -1,0 +1,805 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>O Esfero Armilar · demo</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg fill='none' stroke='%23111113' stroke-width='2'%3E%3Ccircle cx='20' cy='20' r='16'/%3E%3Cellipse cx='20' cy='20' rx='16' ry='4' transform='rotate(-28 20 20)'/%3E%3Cellipse cx='20' cy='20' rx='5.5' ry='16'/%3E%3Cpath d='M4 20h32'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&family=Inter+Tight:wght@400;500;600&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #2F6FAE;outline-offset:2px}
+button:not([disabled]):hover{filter:brightness(.97)}
+button[disabled],input[disabled]{cursor:default!important}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<template id="tpl">
+<div style="min-height:100vh;background:#FFFFFF;color:#111113;font-family:'Inter Tight',system-ui,sans-serif;font-size:14px;line-height:1.45;display:flex;flex-wrap:wrap;align-items:stretch">
+
+  <aside style="flex:1 1 212px;max-width:100%;box-sizing:border-box;padding:24px 16px;border-right:1px solid #ECECEE;display:flex;flex-direction:column;gap:26px">
+    <div style="display:flex;align-items:center;gap:10px">
+      <svg width="32" height="32" viewBox="0 0 40 40" role="img" aria-label="Armillary sphere"><g fill="none" stroke="#111113" stroke-width="1.3"><circle cx="20" cy="20" r="16"></circle><ellipse cx="20" cy="20" rx="16" ry="3.2"></ellipse><path d="M6.5 12.5 Q20 9 33.5 12.5 M6.5 27.5 Q20 31 33.5 27.5"></path><ellipse cx="20" cy="20" rx="16" ry="4" transform="rotate(-28 20 20)"></ellipse><ellipse cx="20" cy="20" rx="16" ry="5.6" transform="rotate(-28 20 20)"></ellipse><ellipse cx="20" cy="20" rx="5.5" ry="16"></ellipse><path d="M20 3v34"></path></g><circle cx="20" cy="20" r="1.8" fill="#111113"></circle></svg>
+      <span style="font-family:Newsreader,Georgia,serif;font-size:18px">O Esfero Armilar</span>
+    </div>
+    <nav aria-label="Sections" style="display:flex;flex-direction:column;gap:2px">
+      <sc-for list="{{nav}}" as="n" hint-placeholder-count="6">
+        <button onClick="{{n.pick}}" style="{{n.style}}">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{n.icon}}"></path></svg>
+          <span style="flex:1">{{n.label}}</span><span style="{{n.badge}}">{{n.count}}</span>
+        </button>
+      </sc-for>
+    </nav>
+    <button onClick="{{goSettings}}" aria-label="Account settings" style="{{setBtn}}">
+      <span style="width:28px;height:28px;border-radius:50%;background:#111113;color:#FFFFFF;display:grid;place-items:center;font-size:11px;font-weight:600;flex:none">{{me.ini}}</span>
+      <span style="flex:1;min-width:0"><span style="display:block;font-size:13px;color:#111113;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{me.name}}</span><span style="display:block;font-size:11px;color:#8E8E93">Account</span></span>
+      <span style="{{connMark}}"></span>
+    </button>
+  </aside>
+
+  <main style="flex:999 1 560px;min-width:0;box-sizing:border-box;padding:30px 36px 44px;display:flex;flex-direction:column;gap:24px">
+
+    <div style="display:flex;gap:10px;align-items:flex-start">
+      <div style="flex:1;position:relative">
+        <div style="display:flex;align-items:center;gap:10px;border:1px solid #E2E2E5;border-radius:12px;padding:0 6px 0 12px;background:#FFFFFF;color:#8E8E93">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{searchIcon}}"></path></svg>
+          <label for="sq" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Search</label>
+          <input id="sq" value="{{sq}}" onChange="{{sqType}}" onFocus="{{openSearch}}" placeholder="Search projects, agents, to-dos, mail, docs" autocomplete="off" style="flex:1;min-width:0;border:0;outline:none;background:none;font:inherit;font-size:14px;color:#111113;min-height:40px">
+          <sc-if value="{{search}}" hint-placeholder-val="{{false}}"><button onClick="{{closeSearch}}" aria-label="Close search" style="{{xBtn}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="{{xIcon}}"></path></svg></button></sc-if>
+          <sc-if value="{{noSearch}}" hint-placeholder-val="{{true}}"><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;padding-right:8px">⌘K</span></sc-if>
+        </div>
+        <sc-if value="{{search}}" hint-placeholder-val="{{false}}">
+          <div role="listbox" aria-label="Results" style="position:absolute;left:0;right:0;top:46px;z-index:40;background:#FFFFFF;border:1px solid #E2E2E5;border-radius:12px;box-shadow:0 16px 40px rgba(0,0,0,.08);padding:6px;max-height:380px;overflow:auto">
+            <sc-for list="{{results}}" as="r" hint-placeholder-count="6">
+              <button onClick="{{r.go}}" style="width:100%;display:flex;align-items:center;gap:10px;min-height:40px;padding:0 10px;border:0;border-radius:8px;background:none;font:inherit;font-size:14px;color:#111113;cursor:pointer;text-align:left">
+                <span style="color:#6E6E73;display:grid"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{r.icon}}"></path></svg></span>
+                <span style="flex:1">{{r.t}}</span>
+                <span style="font-size:11px;color:#8E8E93;width:74px">{{r.kind}}</span>
+                <span style="font-size:12px;color:#2F6FAE;width:130px;text-align:right">→ {{r.dest}}</span>
+              </button>
+            </sc-for>
+            <sc-if value="{{noResults}}" hint-placeholder-val="{{false}}"><div style="padding:12px;color:#8E8E93">—</div></sc-if>
+          </div>
+        </sc-if>
+      </div>
+      <button onClick="{{newAny}}" style="display:flex;align-items:center;gap:6px;min-height:42px;padding:0 16px;border-radius:12px;border:0;background:#111113;color:#FFFFFF;font:inherit;font-size:14px;font-weight:500;cursor:pointer">+ New</button>
+    </div>
+
+
+    <sc-if value="{{isToday}}" hint-placeholder-val="{{true}}">
+      <div style="display:flex;flex-direction:column;gap:28px">
+        <header style="display:flex;align-items:baseline;gap:14px">
+          <h1 style="margin:0;font-family:Newsreader,Georgia,serif;font-weight:300;font-size:44px;line-height:1"><span style="color:#2F6FAE">{{open}}</span> for you</h1>
+        </header>
+        <section style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px">
+          <sc-for list="{{decisions}}" as="d" hint-placeholder-count="4">
+            <div style="{{d.card}}">
+              <div style="display:flex;align-items:center;gap:10px">
+                <input type="checkbox" checked="{{false}}" disabled="{{d.beta}}" onChange="{{d.close}}" aria-label="Close {{d.t}}" style="{{tick}}">
+                <span style="{{d.iconBox}}"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="{{d.icon}}"></path></svg></span>
+                <span style="flex:1;font-weight:500;font-size:15px">{{d.t}}</span>
+                <sc-if value="{{d.beta}}" hint-placeholder-val="{{false}}"><span style="{{betaTag}}">Beta</span></sc-if>
+                <button onClick="{{d.expand}}" aria-label="Open {{d.pn}}" style="all:unset;cursor:pointer;{{d.mono}}">{{d.ini}}</button>
+              </div>
+              <div style="font-size:12px;color:#8E8E93">{{d.from}}</div>
+              <div style="font-size:13px;color:#4A4A50">{{d.why}}</div>
+              <sc-if value="{{d.open}}" hint-placeholder-val="{{true}}">
+                <div style="display:flex;flex-direction:column;gap:6px;padding-top:4px">
+                  <sc-for list="{{d.opts}}" as="o" hint-placeholder-count="2"><div style="display:flex;align-items:center;gap:10px"><button onClick="{{o.pick}}" disabled="{{o.off}}" style="{{o.style}}">{{o.label}}</button><span style="font-size:12px;color:#8E8E93">{{o.hint}}</span></div></sc-for>
+                </div>
+              </sc-if>
+              <sc-if value="{{d.done}}" hint-placeholder-val="{{false}}"><span style="font-size:13px;color:#6E6E73">✓ {{d.chosen}}</span></sc-if>
+            </div>
+          </sc-for>
+        </section>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:28px">
+          <section>
+            <h2 style="margin:0 0 6px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8E8E93;font-weight:500">To do</h2>
+            <sc-for list="{{todos}}" as="t" hint-placeholder-count="5">
+              <div style="display:flex;gap:12px;align-items:center;padding:7px 0;border-top:1px solid #ECECEE">
+                <label style="display:flex;gap:12px;align-items:center;flex:1;min-width:0;cursor:pointer;min-height:30px">
+                  <input type="checkbox" checked="{{t.done}}" onChange="{{t.toggle}}" style="width:17px;height:17px;accent-color:#111113;margin:0">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6E6E73" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{t.icon}}"></path></svg>
+                  <span style="{{t.style}}">{{t.t}}</span>
+                </label>
+                <span style="{{t.dStyle}}">{{t.d}}</span>
+                <span style="{{t.mono}}">{{t.ini}}</span>
+              </div>
+            </sc-for>
+            <form onSubmit="{{addTodo}}" style="display:flex;gap:8px;align-items:center;padding-top:8px;border-top:1px solid #ECECEE">
+              <label for="nt" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">New to-do</label>
+              <input id="nt" value="{{nt}}" onChange="{{ntType}}" placeholder="+ Add" autocomplete="off" style="flex:1;min-width:0;border:0;background:none;font:inherit;font-size:14px;color:#111113;min-height:34px;outline:none">
+              <label for="nd" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Due date</label>
+              <input id="nd" type="date" value="{{nd}}" onChange="{{ndType}}" style="border:1px solid #E2E2E5;border-radius:8px;padding:4px 6px;font:inherit;font-size:12px;color:#4A4A50;background:#FFFFFF">
+              <button type="submit" disabled="{{ntEmpty}}" aria-label="Add to-do" style="{{ntBtn}}">+</button>
+            </form>
+          </section>
+        </div>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{isProjects}}" hint-placeholder-val="{{false}}">
+      <div style="display:flex;flex-direction:column;gap:20px">
+
+        <sc-if value="{{hasExp}}" hint-placeholder-val="{{false}}">
+          <section aria-label="{{ex.n}}" style="border:1px solid #111113;border-radius:20px;display:flex;flex-wrap:wrap;overflow:hidden;min-height:580px">
+            <div style="flex:999 1 420px;min-width:0;display:flex;flex-direction:column">
+              <div style="display:flex;align-items:center;gap:12px;padding:16px 18px;border-bottom:1px solid #ECECEE">
+                <span style="{{ex.monoL}}">{{ex.ini}}</span>
+                <span style="flex:1;font-weight:600;font-size:16px">{{ex.n}}</span><sc-if value="{{ex.beta}}" hint-placeholder-val="{{false}}"><span style="{{betaTag}}">Beta · view only</span></sc-if><span style="{{ex.mark}}"></span>
+                <button onClick="{{collapse}}" aria-label="Collapse" style="{{iconBtn}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ex.collapseIcon}}"></path></svg></button>
+              </div>
+              <div style="flex:1;padding:18px;display:flex;flex-direction:column;gap:10px;background:#FAFAFA">
+                <sc-for list="{{ex.thread}}" as="m" hint-placeholder-count="4">
+                  <sc-if value="{{m.isDay}}" hint-placeholder-val="{{false}}"><div style="display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8E8E93;padding:4px 0"><span style="flex:1;height:1px;background:#ECECEE"></span>{{m.t}}<span style="flex:1;height:1px;background:#ECECEE"></span></div></sc-if>
+                  <sc-if value="{{m.isMsg}}" hint-placeholder-val="{{true}}">
+                    <div style="{{m.row}}">
+                      <div style="{{m.bubble}}">
+                        <sc-if value="{{m.hasWho}}" hint-placeholder-val="{{true}}"><div style="font-size:11px;opacity:.6;margin-bottom:2px">{{m.who}}</div></sc-if>
+                        <div style="display:flex;align-items:center;gap:8px">
+                          <sc-if value="{{m.hasIcon}}" hint-placeholder-val="{{true}}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="{{m.icon}}"></path></svg></sc-if>
+                          <span style="font-weight:500">{{m.t}}</span>
+                        </div>
+                        <sc-if value="{{m.hasInfo}}" hint-placeholder-val="{{true}}"><div style="font-size:12px;opacity:.75;margin-top:2px">{{m.info}}</div></sc-if>
+                      </div>
+                      <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#8E8E93">{{m.when}}</span>
+                    </div>
+                  </sc-if>
+                </sc-for>
+              </div>
+              <div style="padding:12px 18px 16px;border-top:1px solid #ECECEE;display:flex;flex-direction:column;gap:10px">
+                <div style="display:flex;gap:6px;flex-wrap:wrap">
+                  <sc-for list="{{ex.quick}}" as="c" hint-placeholder-count="3"><button onClick="{{c.pick}}" disabled="{{c.off}}" style="{{c.style}}">{{c.label}}</button></sc-for>
+                </div>
+                <form onSubmit="{{ex.send}}" style="display:flex;align-items:center;gap:8px;border:1px solid #E2E2E5;border-radius:999px;padding:5px 5px 5px 16px">
+                  <label for="dq" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Reply to {{ex.n}}</label>
+                  <input id="dq" value="{{ex.q}}" onChange="{{ex.type}}" disabled="{{ex.beta}}" placeholder="{{ex.ph}}" autocomplete="off" style="flex:1;min-width:0;background:none;border:0;color:#111113;font:inherit;font-size:14px;min-height:36px;outline:none">
+                  <button type="submit" disabled="{{ex.qEmpty}}" aria-label="Send" style="{{ex.sendBtn}}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button>
+                </form>
+              </div>
+            </div>
+            <div style="flex:1 1 250px;box-sizing:border-box;padding:20px;border-left:1px solid #ECECEE;display:flex;flex-direction:column;gap:22px">
+              <div style="display:flex;align-items:center;gap:14px">
+                <svg width="72" height="72" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18" fill="none" stroke="#ECECEE" stroke-width="3"></circle><circle cx="22" cy="22" r="18" fill="none" stroke="#111113" stroke-width="3" stroke-linecap="round" stroke-dasharray="{{ex.dash}}" transform="rotate(-90 22 22)"></circle><circle cx="22" cy="22" r="18" fill="none" stroke="#111113" stroke-width="7" stroke-linecap="round" stroke-dasharray="{{ex.dash}}" transform="rotate(-90 22 22)" opacity="0"><animate attributeName="opacity" values="0;0.09;0" dur="3.2s" repeatCount="indefinite"></animate></circle><text x="22" y="26" text-anchor="middle" fill="#111113" font-size="10" font-family="IBM Plex Mono, monospace">{{ex.pct}}%</text></svg>
+                <span style="font-size:14px;color:#4A4A50">{{ex.rep}}</span>
+              </div>
+              <div style="display:flex;gap:8px">
+                <button onClick="{{ex.newTask}}" disabled="{{ex.beta}}" style="{{ex.ghostB}}">+ Task</button>
+                <button onClick="{{ex.newAgent}}" disabled="{{ex.beta}}" style="{{ex.ghostB}}">+ Agent</button>
+              </div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap">
+                <sc-for list="{{ex.subs}}" as="s" hint-placeholder-count="3">
+                  <div title="{{s.l}}" style="display:flex"><span style="{{s.tile}}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{s.icon}}"></path></svg><span style="{{s.mark}}"></span></span></div>
+                </sc-for>
+              </div>
+              <sc-if value="{{ex.hasDocs}}" hint-placeholder-val="{{true}}">
+                <div style="display:flex;flex-direction:column;gap:2px">
+                  <sc-for list="{{ex.docs}}" as="d" hint-placeholder-count="2">
+                    <a href="{{d.url}}" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:8px;min-height:32px;color:#111113;text-decoration:none;font-size:13px"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6E6E73" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="{{d.icon}}"></path></svg><span style="flex:1">{{d.t}}</span><span style="color:#B4B4B8">↗</span></a>
+                  </sc-for>
+                </div>
+              </sc-if>
+              <div style="display:flex;flex-direction:column;gap:6px">
+                <sc-for list="{{ex.dl}}" as="i" hint-placeholder-count="3">
+                  <div style="{{i.chip}}"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="{{i.icon}}"></path></svg><span style="flex:1;font-size:12px">{{i.t}}</span><span style="font-family:'IBM Plex Mono',monospace;font-size:10px;opacity:.7">{{i.d}}</span></div>
+                </sc-for>
+              </div>
+            </div>
+          </section>
+        </sc-if>
+
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px">
+          <sc-for list="{{squares}}" as="p" hint-placeholder-count="6">
+            <button onClick="{{p.expand}}" aria-label="Open {{p.n}}" style="{{p.square}}">
+              <div style="display:flex;align-items:center;gap:10px;padding-bottom:10px;border-bottom:1px solid #ECECEE">
+                <span style="{{p.monoL}}">{{p.ini}}</span>
+                <span style="flex:1;font-weight:500;font-size:14px">{{p.n}}</span>
+                <sc-if value="{{p.beta}}" hint-placeholder-val="{{false}}"><span style="{{betaTag}}">Beta</span></sc-if>
+                <span style="{{p.mark}}"></span>
+              </div>
+              <div style="display:flex;align-items:center;gap:12px;background:#F1F1F3;border-radius:4px 14px 14px 14px;padding:10px 12px">
+                <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true" style="flex:none"><circle cx="22" cy="22" r="18" fill="none" stroke="#E2E2E5" stroke-width="3"></circle><circle cx="22" cy="22" r="18" fill="none" stroke="#111113" stroke-width="3" stroke-linecap="round" stroke-dasharray="{{p.dash}}" transform="rotate(-90 22 22)"></circle><circle cx="22" cy="22" r="18" fill="none" stroke="#111113" stroke-width="7" stroke-linecap="round" stroke-dasharray="{{p.dash}}" transform="rotate(-90 22 22)" opacity="0"><animate attributeName="opacity" values="0;0.09;0" dur="3.2s" repeatCount="indefinite"></animate></circle><text x="22" y="26" text-anchor="middle" fill="#111113" font-size="11" font-family="IBM Plex Mono, monospace">{{p.pct}}</text></svg>
+                <span style="font-size:14px">{{p.rep}}</span>
+              </div>
+              <sc-if value="{{p.hasLast}}" hint-placeholder-val="{{true}}">
+                <div style="display:flex;align-items:center;gap:8px;font-size:12px;color:#4A4A50;padding:0 2px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="{{p.lastIcon}}"></path></svg><span style="flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{p.lastT}}</span><span style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:#8E8E93">{{p.lastWhen}}</span></div>
+              </sc-if>
+              <sc-if value="{{p.hasAsk}}" hint-placeholder-val="{{true}}">
+                <div style="display:flex;align-items:center;gap:8px;border:1px solid #A9CDF0;background:#EAF3FD;border-radius:4px 14px 14px 14px;padding:8px 12px;color:#2F6FAE">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{p.askIcon}}"></path></svg>
+                  <span style="flex:1;font-size:13px">{{p.ask}}</span>
+                </div>
+              </sc-if>
+            </button>
+          </sc-for>
+          <button onClick="{{newProject}}" style="all:unset;cursor:pointer;box-sizing:border-box;aspect-ratio:1/1;border:1.5px dashed #D1D1D6;border-radius:18px;display:grid;place-items:center;color:#8E8E93;font-size:14px">+ Project</button>
+        </div>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{isAgents}}" hint-placeholder-val="{{false}}">
+      <div style="display:flex;flex-direction:column;gap:20px">
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:11px;color:#6E6E73">
+      <sc-for list="{{legendS}}" as="g" hint-placeholder-count="4"><span style="display:flex;align-items:center;gap:6px"><span style="{{g.mark}}"></span>{{g.l}}</span></sc-for>
+      <span style="display:flex;align-items:center;gap:6px"><span style="width:14px;height:10px;border-radius:3px;background:#EAF3FD;border:1px solid #A9CDF0"></span>Your action</span>
+      <span style="width:1px;height:14px;background:#E2E2E5"></span>
+      <sc-for list="{{legendR}}" as="g" hint-placeholder-count="9"><span style="display:flex;align-items:center;gap:4px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#4A4A50" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{g.icon}}"></path></svg>{{g.l}}</span></sc-for>
+        </div>
+        <div onPointerDown="{{panDown}}" onPointerMove="{{panMove}}" onPointerUp="{{panUp}}" onPointerLeave="{{panUp}}" aria-label="Org chart, drag to move" style="{{orgField}}">
+          <div style="{{panStyle}}"><div style="width:1000px;padding:24px 14px 22px;display:flex;flex-direction:column;align-items:center">
+            <div style="display:flex;align-items:center;gap:8px;border:1px solid #111113;border-radius:999px;padding:5px 14px 5px 5px;background:#FFFFFF">
+              <span style="width:30px;height:30px;border-radius:50%;background:#111113;color:#FFFFFF;display:grid;place-items:center;font-weight:600;font-size:12px">{{me.ini}}</span><span style="font-weight:600;font-size:13px">{{me.title}}</span>
+            </div>
+            <div style="width:1px;height:20px;background:#C9C9CE"></div>
+            <div style="position:relative;width:100%;display:grid;grid-template-columns:repeat(6,minmax(0,1fr))">
+              <div style="position:absolute;top:0;left:calc(100% / 12);right:calc(100% / 12);height:1px;background:#C9C9CE"></div>
+              <sc-for list="{{projects}}" as="p" hint-placeholder-count="6">
+                <div style="display:flex;flex-direction:column;align-items:center;padding:0 6px">
+                  <div style="width:1px;height:18px;background:#C9C9CE"></div>
+                  <button onClick="{{p.expand}}" style="{{p.card}}">
+                    <span style="{{p.monoL}}">{{p.ini}}</span>
+                    <span style="font-size:12px;font-weight:500">{{p.n}}</span>
+                    <span style="{{p.mark}}"></span>
+                  </button>
+                  <div style="width:1px;height:14px;background:#C9C9CE"></div>
+                  <div style="display:grid;grid-template-columns:repeat(2,40px);gap:8px;justify-content:center">
+                    <sc-for list="{{p.subs}}" as="s" hint-placeholder-count="3">
+                      <span title="{{s.l}}" style="{{s.tileL}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{s.icon}}"></path></svg><span style="{{s.mark}}"></span></span>
+                    </sc-for>
+                    <button onClick="{{p.newAgent}}" disabled="{{p.beta}}" aria-label="Add agent to {{p.n}}" style="width:40px;height:40px;border-radius:9px;border:1.5px dashed #D1D1D6;background:#FFFFFF;color:#8E8E93;font:inherit;font-size:16px;cursor:pointer">+</button>
+                  </div>
+                </div>
+              </sc-for>
+            </div>
+          </div></div>
+          <div style="position:absolute;right:12px;bottom:12px;display:flex;gap:4px;background:#FFFFFF;border:1px solid #E2E2E5;border-radius:999px;padding:3px">
+            <button onClick="{{zoomOut}}" disabled="{{zMin}}" aria-label="Zoom out" style="{{zOutS}}">−</button>
+            <button onClick="{{zoomReset}}" aria-label="Reset view" style="height:34px;padding:0 10px;border-radius:999px;border:0;background:none;font-family:'IBM Plex Mono',monospace;font-size:11px;color:#6E6E73;cursor:pointer">{{zoomPct}}</button>
+            <button onClick="{{zoomIn}}" disabled="{{zMax}}" aria-label="Zoom in" style="{{zInS}}">+</button>
+          </div>
+        </div>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{isCalendar}}" hint-placeholder-val="{{false}}">
+      <div style="display:flex;flex-direction:column;gap:20px">
+        <div style="overflow-x:auto;border:1px solid #ECECEE;border-radius:16px">
+          <div style="min-width:820px">
+            <div style="display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));border-bottom:1px solid #ECECEE">
+              <div></div>
+              <sc-for list="{{months}}" as="m" hint-placeholder-count="5"><div style="{{m.style}}">{{m.l}}</div></sc-for>
+            </div>
+            <sc-for list="{{lanes}}" as="l" hint-placeholder-count="6">
+              <div style="display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));border-bottom:1px solid #F1F1F3">
+                <div style="display:flex;align-items:center;gap:8px;padding:10px 12px"><span style="{{l.mono}}">{{l.ini}}</span><span style="font-size:13px;color:#4A4A50">{{l.n}}</span></div>
+                <sc-for list="{{l.cells}}" as="c" hint-placeholder-count="5">
+                  <div style="border-left:1px solid #F1F1F3;padding:7px;display:flex;flex-direction:column;gap:5px;min-height:46px">
+                    <sc-for list="{{c.items}}" as="i" hint-placeholder-count="1">
+                      <div style="{{i.chip}}"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="{{i.icon}}"></path></svg><span style="flex:1;font-size:12px">{{i.t}}</span><span style="font-family:'IBM Plex Mono',monospace;font-size:10px;opacity:.7">{{i.d}}</span></div>
+                    </sc-for>
+                  </div>
+                </sc-for>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{isInbox}}" hint-placeholder-val="{{false}}">
+      <div style="display:flex;flex-direction:column;gap:20px">
+        <div>
+          <sc-for list="{{threads}}" as="t" hint-placeholder-count="3">
+            <div style="display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid #ECECEE">
+              <input type="checkbox" checked="{{false}}" onChange="{{t.close}}" aria-label="Archive {{t.s}}" style="{{tick}}">
+              <span style="{{t.mono}}">{{t.ini}}</span>
+              <span style="{{t.iconC}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{t.icon}}"></path></svg></span>
+              <div style="flex:1;min-width:0"><div style="font-weight:500">{{t.f}}</div><div style="font-size:13px;color:#6E6E73;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{t.s}}</div></div>
+              <sc-if value="{{t.beta}}" hint-placeholder-val="{{false}}"><span style="{{betaTag}}">Beta</span></sc-if><button onClick="{{t.draft}}" disabled="{{t.drafted}}" aria-label="Draft reply" style="{{t.btn}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{t.btnIcon}}"></path></svg></button>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{isSettings}}" hint-placeholder-val="{{false}}">
+      <div style="display:flex;flex-direction:column;gap:16px;max-width:720px">
+        <h1 style="margin:0;font-family:Newsreader,Georgia,serif;font-weight:300;font-size:36px;line-height:1">Account</h1>
+
+        <section style="border:1px solid #ECECEE;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:12px">
+          <h2 style="margin:0 0 4px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8E8E93;font-weight:500">Profile</h2>
+          <div style="display:flex;align-items:center;gap:14px">
+            <span style="width:56px;height:56px;border-radius:50%;background:#111113;color:#FFFFFF;display:grid;place-items:center;font-size:20px;font-weight:600;flex:none">{{pf.ini}}</span>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;flex:1">
+              <div style="display:flex;flex-direction:column;gap:4px"><label for="pfn" style="{{lbl}}">Name</label><input id="pfn" value="{{pf.name}}" onChange="{{pf.setName}}" autocomplete="name" style="{{inp}}"></div>
+              <div style="display:flex;flex-direction:column;gap:4px"><label for="pft" style="{{lbl}}">Title</label><input id="pft" value="{{pf.title}}" onChange="{{pf.setTitle}}" autocomplete="organization-title" style="{{inp}}"></div>
+              <div style="display:flex;flex-direction:column;gap:4px"><label for="pfi" style="{{lbl}}">Initials</label><input id="pfi" value="{{pf.ini}}" onChange="{{pf.setIni}}" maxlength="3" style="{{inp}}"></div>
+              <div style="display:flex;flex-direction:column;gap:4px"><label for="pfz" style="{{lbl}}">Time zone</label><input id="pfz" value="{{pf.tz}}" onChange="{{pf.setTz}}" list="tzs" style="{{inp}}"><datalist id="tzs"><option value="Australia/Sydney"></option><option value="Europe/London"></option><option value="Europe/Lisbon"></option><option value="America/New_York"></option><option value="Asia/Tokyo"></option></datalist></div>
+            </div>
+          </div>
+          <div style="display:flex;gap:8px;justify-content:flex-end">
+            <button onClick="{{pf.reset}}" disabled="{{pf.clean}}" style="{{pf.resetBtn}}">Cancel</button>
+            <button onClick="{{pf.save}}" disabled="{{pf.clean}}" style="{{pf.saveBtn}}">Save</button>
+          </div>
+        </section>
+
+        <section style="border:1px solid #ECECEE;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:12px">
+          <h2 style="margin:0 0 4px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8E8E93;font-weight:500">Sign-in</h2>
+          <div style="display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid #F1F1F3;flex-wrap:wrap"><span style="flex:1">Signed in as</span><span style="font-weight:500">{{me.email}}</span></div>
+          <div style="display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid #F1F1F3;flex-wrap:wrap"><span style="flex:1">Method</span><span style="color:#4A4A50">{{me.method}}</span></div>
+          <sc-if value="{{me.canSignOut}}" hint-placeholder-val="{{true}}">
+            <div style="display:flex;justify-content:flex-end"><a href="/cdn-cgi/access/logout" style="min-height:36px;display:inline-flex;align-items:center;padding:0 16px;border-radius:999px;border:1px solid #E2E2E5;color:#111113;text-decoration:none;font-size:13px">Sign out</a></div>
+          </sc-if>
+        </section>
+
+        <section style="border:1px solid #ECECEE;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:12px">
+          <h2 style="margin:0 0 4px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8E8E93;font-weight:500">Claude usage today</h2>
+          <div style="display:flex;align-items:center;gap:12px">
+            <div style="flex:1;height:6px;border-radius:3px;background:#F1F1F3;overflow:hidden"><div style="{{usage.bar}}"></div></div>
+            <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#4A4A50">{{usage.label}}</span>
+          </div>
+          <div style="font-size:12px;color:#8E8E93">{{usage.note}}</div>
+        </section>
+
+        <section style="border:1px solid #ECECEE;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:12px">
+          <h2 style="margin:0 0 4px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8E8E93;font-weight:500">Connections</h2>
+          <sc-for list="{{conns}}" as="c" hint-placeholder-count="4">
+            <div style="display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid #F1F1F3;flex-wrap:wrap">
+              <span style="{{c.mark}}"></span>
+              <span style="flex:1;font-weight:500">{{c.n}}</span>
+              <span style="font-size:12px;color:#8E8E93">{{c.use}}</span>
+              <button onClick="{{c.toggle}}" style="{{c.btn}}">{{c.label}}</button>
+            </div>
+          </sc-for>
+        </section>
+
+        <section style="border:1px solid #ECECEE;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:12px">
+          <h2 style="margin:0 0 4px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8E8E93;font-weight:500">Data</h2>
+          <div style="display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid #F1F1F3;flex-wrap:wrap"><span style="flex:1">Download everything as a file</span><button onClick="{{exportData}}" style="{{ghostBtn}}">Export</button></div>
+          <div style="display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid #F1F1F3;flex-wrap:wrap"><span style="flex:1">Saved to</span><span style="color:#4A4A50">{{me.store}}</span></div>
+        </section>
+      </div>
+    </sc-if>
+
+    <sc-if value="{{isClosed}}" hint-placeholder-val="{{false}}">
+      <div style="display:flex;flex-direction:column;gap:20px">
+        <sc-if value="{{noClosed}}" hint-placeholder-val="{{false}}"><div style="color:#8E8E93">—</div></sc-if>
+        <div>
+          <sc-for list="{{closedList}}" as="c" hint-placeholder-count="3">
+            <div style="display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid #ECECEE">
+              <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#8E8E93;width:44px">{{c.at}}</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6E6E73" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{c.icon}}"></path></svg>
+              <span style="flex:1;color:#4A4A50">{{c.label}}</span>
+              <span style="{{c.mono}}">{{c.ini}}</span>
+              <button onClick="{{c.restore}}" style="display:flex;align-items:center;gap:6px;min-height:34px;padding:0 12px;border-radius:999px;border:1px solid #E2E2E5;background:none;font:inherit;font-size:13px;color:#111113;cursor:pointer"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{c.restoreIcon}}"></path></svg>Restore</button>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </sc-if>
+  </main>
+
+  <aside aria-label="Activity" style="flex:1 1 290px;max-width:100%;box-sizing:border-box;border-left:1px solid #ECECEE;background:#FAFAFA;padding:24px 18px;display:flex;flex-direction:column;gap:14px">
+    <sc-if value="{{hasReview}}" hint-placeholder-val="{{false}}">
+      <div role="region" aria-label="Assistant" style="border:1px solid #A9CDF0;background:#EAF3FD;border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:10px">
+        <div style="display:flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#2F6FAE"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="{{sparkIcon}}"></path></svg>Assistant</div>
+        <div style="display:flex;gap:8px;align-items:flex-start"><span style="{{rv.mono}}">{{rv.ini}}</span><span style="font-size:14px;color:#111113">{{rv.q}}</span></div>
+        <div style="display:flex;gap:6px"><button onClick="{{rv.yes}}" style="min-height:34px;padding:0 14px;border-radius:999px;border:0;background:#111113;color:#FFFFFF;font:inherit;font-size:13px;cursor:pointer">Yes · +5%</button><button onClick="{{rv.no}}" style="min-height:34px;padding:0 14px;border-radius:999px;border:1px solid #E2E2E5;background:#FFFFFF;color:#111113;font:inherit;font-size:13px;cursor:pointer">No</button></div>
+      </div>
+    </sc-if>
+    <h2 style="margin:0;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8E8E93;font-weight:500">Daily updates</h2>
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <sc-for list="{{feedDays}}" as="g" hint-placeholder-count="2">
+        <div style="font-size:11px;color:#8E8E93;padding-top:4px">{{g.day}}</div>
+        <sc-for list="{{g.items}}" as="f" hint-placeholder-count="4">
+          <div style="display:flex;gap:8px;align-items:center">
+            <input type="checkbox" checked="{{false}}" onChange="{{f.close}}" aria-label="Mark seen: {{f.t}}" style="{{tick}}">
+            <button onClick="{{f.open}}" aria-label="Open {{f.pn}}" style="{{f.bubble}}">
+              <span style="{{f.mono}}">{{f.ini}}</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="{{f.icon}}"></path></svg>
+              <span style="flex:1;min-width:0"><span style="display:block;font-size:11px;color:#8E8E93">{{f.who}} · {{f.when}}</span><span style="display:block">{{f.t}}</span></span>
+            </button>
+          </div>
+        </sc-for>
+      </sc-for>
+    </div>
+  </aside>
+  <sc-if value="{{hasToast}}" hint-placeholder-val="{{false}}">
+    <div role="status" style="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:70;display:flex;align-items:center;gap:12px;background:#111113;color:#FFFFFF;border-radius:999px;padding:6px 6px 6px 18px;font-size:13px;box-shadow:0 10px 30px rgba(0,0,0,.15)">
+      <span>{{toast}}</span>
+      <button onClick="{{undo}}" style="min-height:32px;padding:0 14px;border-radius:999px;border:0;background:#FFFFFF;color:#111113;font:inherit;font-size:13px;font-weight:500;cursor:pointer">Undo</button>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{creating}}" hint-placeholder-val="{{false}}">
+    <div style="position:fixed;inset:0;z-index:60;background:rgba(17,17,19,.18);display:flex;justify-content:center;align-items:flex-start;padding-top:8vh">
+      <div role="dialog" aria-label="Create" style="width:min(600px,94vw);background:#FFFFFF;border:1px solid #E2E2E5;border-radius:18px;box-shadow:0 24px 70px rgba(0,0,0,.14);display:flex;flex-direction:column">
+        <div style="display:flex;align-items:center;gap:6px;padding:12px 14px;border-bottom:1px solid #ECECEE">
+          <sc-for list="{{crTabs}}" as="c" hint-placeholder-count="3"><button onClick="{{c.pick}}" disabled="{{c.off}}" style="{{c.style}}">{{c.l}}</button></sc-for>
+          <span style="flex:1"></span>
+          <button onClick="{{cancelCreate}}" aria-label="Close" style="{{xBtn}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="{{xIcon}}"></path></svg></button>
+        </div>
+        <div style="padding:18px;display:flex;flex-direction:column;gap:16px">
+          <sc-if value="{{isCrProject}}" hint-placeholder-val="{{true}}">
+            <div style="display:flex;flex-direction:column;gap:12px">
+              <label for="cn" style="{{lbl}}">Name</label>
+              <input id="cn" value="{{cName}}" onChange="{{setName}}" placeholder="Project name" autocomplete="off" style="{{inp}}">
+              <div style="{{lbl}}">Team</div>
+              <div style="display:flex;gap:6px;flex-wrap:wrap"><sc-for list="{{crRoles}}" as="c" hint-placeholder-count="9"><button onClick="{{c.pick}}" disabled="{{c.off}}" style="{{c.style}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{c.icon}}"></path></svg>{{c.l}}</button></sc-for></div>
+              <div style="{{lbl}}">First deliverable</div>
+              <div style="display:flex;gap:8px">
+                <label for="cdl" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">First deliverable</label>
+                <input id="cdl" value="{{cDl}}" onChange="{{setDl}}" placeholder="Optional" autocomplete="off" style="{{fieldFlex}}">
+                <label for="cdd" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Deliverable date</label>
+                <input id="cdd" type="date" value="{{cDd}}" onChange="{{setDd}}" style="{{inp}}">
+              </div>
+            </div>
+          </sc-if>
+          <sc-if value="{{isCrTask}}" hint-placeholder-val="{{false}}">
+            <div style="display:flex;flex-direction:column;gap:12px">
+              <label for="ct" style="{{lbl}}">Task</label>
+              <input id="ct" value="{{cTitle}}" onChange="{{setTitle}}" placeholder="What needs doing" autocomplete="off" style="{{inp}}">
+              <div style="{{lbl}}">Project</div>
+              <div style="display:flex;gap:6px;flex-wrap:wrap"><sc-for list="{{crProjects}}" as="c" hint-placeholder-count="6"><button onClick="{{c.pick}}" disabled="{{c.off}}" style="{{c.style}}">{{c.l}}</button></sc-for></div>
+              <div style="{{lbl}}">Assign to</div>
+              <div style="display:flex;gap:6px;flex-wrap:wrap"><sc-for list="{{crWho}}" as="c" hint-placeholder-count="4"><button onClick="{{c.pick}}" disabled="{{c.off}}" style="{{c.style}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{c.icon}}"></path></svg>{{c.l}}</button></sc-for></div>
+              <div style="display:flex;align-items:center;gap:10px"><label for="cdue" style="{{lbl}}">Due</label><input id="cdue" type="date" value="{{cDue}}" onChange="{{setDue}}" style="{{inp}}"></div>
+            </div>
+          </sc-if>
+          <sc-if value="{{isCrAgent}}" hint-placeholder-val="{{false}}">
+            <div style="display:flex;flex-direction:column;gap:12px">
+              <div style="{{lbl}}">Project</div>
+              <div style="display:flex;gap:6px;flex-wrap:wrap"><sc-for list="{{crProjects}}" as="c" hint-placeholder-count="6"><button onClick="{{c.pick}}" disabled="{{c.off}}" style="{{c.style}}">{{c.l}}</button></sc-for></div>
+              <div style="{{lbl}}">Role</div>
+              <div style="display:flex;gap:6px;flex-wrap:wrap"><sc-for list="{{crAgentRoles}}" as="c" hint-placeholder-count="9"><button onClick="{{c.pick}}" disabled="{{c.off}}" style="{{c.style}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{c.icon}}"></path></svg>{{c.l}}</button></sc-for></div>
+            </div>
+          </sc-if>
+        </div>
+        <div style="display:flex;justify-content:flex-end;gap:8px;padding:12px 18px 16px;border-top:1px solid #ECECEE">
+          <button onClick="{{cancelCreate}}" style="{{ghostBtn}}">Cancel</button>
+          <button onClick="{{doCreate}}" disabled="{{crInvalid}}" style="{{crBtn}}">Create</button>
+        </div>
+      </div>
+    </div>
+  </sc-if>
+</div>
+</template>
+<script>
+/* O Esfero Armilar v0.5 · single file · state: claude.ai db (falls back to this browser) · chat: Claude (live projects) */
+
+const SVGNS='http://www.w3.org/2000/svg';
+const EV={onclick:'click',onchange:'input',onsubmit:'submit',onfocus:'focus',onpointerdown:'pointerdown',onpointermove:'pointermove',onpointerup:'pointerup',onpointerleave:'pointerleave'};
+const WHOLE=/^\{\{([^}]+)\}\}$/;
+let muted=false,queued=false,comp,rootEl,tplEl,db=null,saveBusy=false,lastSaved='',saveTimer=null;
+function look(p,sc){p=p.trim();if(p==='true')return true;if(p==='false')return false;if(/^-?\d+(\.\d+)?$/.test(p))return +p;let v=sc;for(const k of p.split('.')){if(v==null)return undefined;v=v[k];}return v;}
+function interp(s,sc){return s.replace(/\{\{([^}]+)\}\}/g,(m,p)=>{const v=look(p,sc);return v==null?'':String(v);});}
+function render(src,sc,parent,svg){
+  for(const n of src.childNodes){
+    if(n.nodeType===3){parent.appendChild(document.createTextNode(interp(n.nodeValue,sc)));continue;}
+    if(n.nodeType!==1)continue;
+    const tag=n.localName;
+    if(tag==='sc-for'){const list=look(WHOLE.exec(n.getAttribute('list'))[1],sc)||[];const as=n.getAttribute('as');list.forEach((it,i)=>render(n,{...sc,[as]:it,$index:i},parent,svg));continue;}
+    if(tag==='sc-if'){if(look(WHOLE.exec(n.getAttribute('value'))[1],sc))render(n,sc,parent,svg);continue;}
+    const isSvg=svg||tag==='svg';
+    const el=isSvg?document.createElementNS(SVGNS,tag):document.createElement(tag);
+    for(const a of n.attributes){
+      const name=a.name,val=a.value;
+      if(name.startsWith('hint-')||name==='autofocus')continue;
+      const w=WHOLE.exec(val);
+      if(EV[name]){const fn=w&&look(w[1],sc);if(typeof fn==='function')el.addEventListener(EV[name],e=>{if(!muted)fn(e);});continue;}
+      if(w){const v=look(w[1],sc);
+        if(name==='value'){el.value=v==null?'':v;continue;}
+        if(name==='checked'){el.checked=!!v;continue;}
+        if(name.startsWith('aria-')){el.setAttribute(name,String(v));continue;}
+        if(v===false||v==null)continue;
+        el.setAttribute(name,v===true?'':String(v));continue;}
+      el.setAttribute(name,interp(val,sc));
+    }
+    render(n,sc,el,isSvg);
+    parent.appendChild(el);
+  }
+}
+const KEEP=['profile','chosen','drafted','msgs','closed','added','newP','newSubs','subSt','newDL','conn','pctAdj','reviewed'];
+function snapshot(){const o={};KEEP.forEach(k=>o[k]=comp.state[k]);o.msgs=Object.fromEntries(Object.entries(o.msgs||{}).map(([k,v])=>[k,(v||[]).filter(m=>!m.pending).slice(-60)]));return JSON.stringify(o);}
+function save(){
+  const json=snapshot();
+  try{localStorage.setItem('oea-demo-state',json);}catch(e){}
+  if((!db&&!api)||json===lastSaved)return;
+  clearTimeout(saveTimer);
+  saveTimer=setTimeout(function flush(){
+    const j=snapshot();if(j===lastSaved)return;
+    if(saveBusy){saveTimer=setTimeout(flush,800);return;}
+    saveBusy=true;(db?db.doc('state/main').set({json:j,at:Date.now()}):fetch('/api/state',{method:'PUT',headers:{'content-type':'application/json'},body:JSON.stringify({json:j})}).then(r=>{if(!r.ok)throw 0;})).then(()=>{lastSaved=j;}).catch(()=>{}).finally(()=>{saveBusy=false;});
+  },900);
+}
+function paint(){
+  queued=false;
+  const a=document.activeElement,id=a&&a.id,ss=a&&a.selectionStart,se=a&&a.selectionEnd;
+  const vals=comp.renderVals();
+  const frag=document.createDocumentFragment();render(tplEl.content,vals,frag,false);
+  rootEl.replaceChildren(frag);
+  if(id){const el=document.getElementById(id);if(el){muted=true;try{el.focus();if(ss!=null&&el.setSelectionRange)el.setSelectionRange(ss,se);}catch(e){}muted=false;}}
+  save();
+  try{const hv=comp.state.view==='settings'?'connections':comp.state.view;if(location.hash.slice(1)!==hv)history.replaceState(null,'','#'+hv);}catch(e){}
+}
+function schedule(){if(!queued){queued=true;requestAnimationFrame(paint);}}
+class DCLogic{constructor(p){this.props=p||{};this.state={};}setState(o){Object.assign(this.state,typeof o==='function'?o(this.state):o);schedule();}forceUpdate(){schedule();}}
+let api=false;
+async function cloud(){
+  if(window.claude&&typeof window.claude.use==='function'){
+    try{const sample=await window.claude.use('sample');
+      if(sample)comp.props.ask=(prompt,onText)=>sample(prompt,{cache:false,modelTier:'quick',onText:({text})=>onText(text)}).then(r=>r.text);}catch(e){}
+    try{
+      comp.props.account={email:'Your claude.ai account',method:'claude.ai',canSignOut:false,store:'claude.ai'};schedule();
+      db=await window.claude.use('db');if(!db)return;
+      const snap=await db.doc('state/main').get();
+      if(snap.exists){const d=snap.data();if(d&&typeof d.json==='string'){try{Object.assign(comp.state,JSON.parse(d.json));lastSaved=d.json;}catch(e){}}}
+      schedule();
+      db.collection('updates').orderBy('date','desc').limit(200).onSnapshot(q=>{comp.props.updates=q.docs.map(x=>Object.assign({id:x.id},x.data()));schedule();},()=>{});
+    }catch(e){db=null;}
+    return;
+  }
+  // Cloudflare: same page, talks to the Worker API
+  try{
+    const r=await fetch('/api/state',{credentials:'same-origin'});if(!r.ok)return;
+    const d=await r.json();api=true;
+    if(typeof d.json==='string'){try{Object.assign(comp.state,JSON.parse(d.json));lastSaved=d.json;}catch(e){}}
+    const refreshUsage=()=>fetch('/api/usage').then(r=>r.ok?r.json():null).then(u=>{if(u){comp.props.usage=u;schedule();}}).catch(()=>{});
+    fetch('/api/me').then(r=>r.ok?r.json():null).then(m=>{comp.props.account={email:(m&&m.email)||'—',method:'Cloudflare Access',canSignOut:true,store:'Cloudflare D1 · Sydney'};schedule();}).catch(()=>{});
+    refreshUsage();setInterval(refreshUsage,120000);
+    comp.props.ask=(prompt)=>fetch('/api/ask',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({prompt})}).then(r=>r.json()).then(j=>{refreshUsage();if(j.error)throw {code:j.error};return j.text;});
+    const pull=()=>fetch('/api/updates').then(r=>r.ok?r.json():null).then(j=>{if(j&&Array.isArray(j.updates)){comp.props.updates=j.updates;schedule();}}).catch(()=>{});
+    pull();setInterval(pull,60000);schedule();
+  }catch(e){}
+}
+
+class Component extends DCLogic {
+  constructor(p){super(p);const seeded={'todo-5':{label:'GitHub → LinkedIn',ic:'link',pid:'oea',kind:'Done',at:'00:40'},'mail-2':{label:'Pages build succeeded',ic:'inbox',pid:'tw',kind:'Email',at:'00:52'}};
+    this.state={profile:{name:'Shaun Ji-Thompson',title:'CEO',ini:'SJ',tz:'Australia/Sydney'},pfd:null,newP:[],newSubs:{},subSt:{},newDL:[],creating:!!p.startCreate,cK:p.startCreate||'project',cName:'',cRoles:{},cDl:'',cDd:'2026-12-15',cTitle:p.startCreate==='task'?'Fix atlas labels':'',cPid:p.startCreate==='task'?'tw':'',cWho:p.startCreate==='task'?'build':'',cDue:'2026-12-05',cRole:'',added:[],nt:'',nd:'',sq:p.startSearch||'',search:!!p.startSearch,conn:{gmail:1,gcal:1,drive:1,github:0},view:p.startView||'today',sel:p.startOpen||null,exp:p.startExp||null,chosen:{},drafted:{},dq:'',msgs:{},px:-20,py:10,z:.9,pctAdj:{},reviewed:{'todo-5':'no','mail-2':'no'},toast:'',toastId:0,closed:seeded};}
+  renderVals(){
+    const s=this.state, G='#2F6FAE', GB='#A9CDF0', GF='#EAF3FD';
+    const I={design:'M4 20l4-1 10-10-3-3L5 16l-1 4z M13 7l3 3',research:'M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13z M20 20l-4.8-4.8',build:'M8 7l-5 5 5 5 M16 7l5 5-5 5',write:'M4 6h16 M4 12h16 M4 18h10',scout:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M15.5 8.5l-2 5-5 2 2-5 5-2z',analyst:'M5 20v-8 M12 20V5 M19 20v-5',legal:'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z',plan:'M4 5h16v15H4z M4 10h16 M9 3v4 M15 3v4',inbox:'M3 13h5l2 3h4l2-3h5 M5.5 5h13L21 13v6H3v-6l2.5-8z',
+      decide:'M12 21v-8 M12 13L6 5 M12 13l6-8',access:'M8 11a4 4 0 1 0 0 8 4 4 0 0 0 0-8z M11 12l9-9 M17 6l3 3',approve:'M5 12.5l4.5 4.5L19 7',review:'M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z M12 9.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z',clock:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M12 7v5l3 2',link:'M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1 M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1',submit:'M12 19V5 M6 11l6-6 6 6',
+      close:'M6 6l12 12 M18 6L6 18',expand:'M14 4h6v6 M10 20H4v-6 M20 4l-7 7 M4 20l7-7',collapse:'M4 14h6v6 M20 10h-6V4 M14 10l7-7 M10 14l-7 7',restore:'M3 12a9 9 0 1 0 3-6.7 M3 4v5h5',spark:'M12 3v4 M12 17v4 M3 12h4 M17 12h4 M6 6l2.5 2.5 M15.5 15.5L18 18 M6 18l2.5-2.5 M15.5 8.5L18 6',
+      today:'M12 3v2 M12 19v2 M3 12h2 M19 12h2 M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z',projects:'M4 4h7v7H4z M13 4h7v7h-7z M4 13h7v7H4z M13 13h7v7h-7z',agents:'M10 3h4v4h-4z M3 15h4v4H3z M10 15h4v4h-4z M17 15h4v4h-4z M12 7v8 M5 15v-4h14v4',closed:'M3 4h18v4H3z M5 8v12h14V8 M10 12h4',doc:'M6 3h9l4 4v14H6z M14 3v5h5',integrate:'M9 2v6 M15 2v6 M6 8h12v4a6 6 0 0 1-12 0V8z M12 18v4',qa:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M8 12l3 3 5-6',data:'M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3z M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6 M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3',outreach:'M22 2L11 13 M22 2l-7 20-4-9-9-4 20-7z',finance:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .8 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5 M12 6.5v11',ops:'M13 2L4 14h7l-1 8 9-12h-7l1-8z',search:'M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13z M20 20l-4.8-4.8',manager:'M12 4a4 4 0 1 0 0 8 4 4 0 0 0 0-8z M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6'};
+    const RL={design:'Design',research:'Research',build:'Build',write:'Write',scout:'Scout',analyst:'Analyse',legal:'Legal',plan:'Plan',inbox:'Inbox',integrate:'Integrations',qa:'QA',data:'Data',outreach:'Outreach',finance:'Finance',ops:'Automation',manager:'Manager'};
+    const SL={work:'Working',you:'Waiting on you',block:'Blocked',idle:'Idle'};
+    const TL={work:'#2E9E5B',you:'#E0A020',block:'#D64545',idle:'#D1D1D6'};
+    const mark=st=>`width:8px;height:8px;border-radius:50%;background:${TL[st]};flex:none;display:inline-block`;
+    const mono=(z,on)=>`width:${z}px;height:${z}px;border-radius:${Math.round(z/4)}px;flex:none;display:grid;place-items:center;background:${on?'#111113':'#F1F1F3'};color:${on?'#FFFFFF':'#4A4A50'};border:1px solid #E2E2E5;font-size:${Math.round(z*.38)}px;font-weight:600;letter-spacing:.02em`;
+    const tile=(z,st)=>`position:relative;width:${z}px;height:${z}px;border-radius:9px;display:grid;place-items:center;flex:none;background:#F7F7F8;border:1px solid #E2E2E5;color:${st==='idle'?'#8E8E93':'#111113'}`;
+    const sub=st=>mark(st)+';position:absolute;top:-3px;right:-3px;box-shadow:0 0 0 2px #FFFFFF';
+    const pad=n=>String(n).padStart(2,'0');
+    const d0=new Date(), TODAY=d0.getFullYear()+'-'+pad(d0.getMonth()+1)+'-'+pad(d0.getDate());
+    const yd=new Date(d0.getTime()-864e5), YEST=yd.getFullYear()+'-'+pad(yd.getMonth()+1)+'-'+pad(yd.getDate());
+    const MO=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+    const fmt=d=>!d?'':d===TODAY?'TODAY':d<TODAY?'LATE':(+d.slice(8))+' '+MO[+d.slice(5,7)-1];
+    const dayLabel=d=>d===TODAY?'Today':d===YEST?'Yesterday':(+d.slice(8))+' '+MO[+d.slice(5,7)-1].charAt(0)+MO[+d.slice(5,7)-1].slice(1).toLowerCase();
+    const now=()=>{const d=new Date();return pad(d.getHours())+':'+pad(d.getMinutes());};
+    const KEEPK=['profile','chosen','closed','added','newP','newSubs','subSt','newDL','msgs','drafted','conn','pctAdj','reviewed'];
+    const mut=(patch,label)=>{const snap={};KEEPK.forEach(k=>snap[k]=s[k]);this.hist=(this.hist||[]).concat([snap]).slice(-30);const id=(s.toastId||0)+1;this.setState({...patch,toast:label,toastId:id});setTimeout(()=>{if(this.state.toastId===id)this.setState({toast:''});},6000);};
+    const close=(k,label,ic,pid,kind)=>()=>mut({closed:{...s.closed,[k]:{label,ic,pid,kind,at:now()}}},'Closed · '+label);
+    const isC=k=>!!s.closed[k];
+    let P0=[
+      {id:'ads',ini:'AD',n:'Ads venture',st:'you',pct:30,rep:'Market scan done',next:'Interview script',due:'5 DEC',subs:[['analyst','work'],['plan','work'],['scout','idle'],['outreach','idle']]},
+      {id:'travel',ini:'TA',n:'Travel app',st:'you',pct:45,rep:'MVP ready',next:'“I’m lost” screen',due:'3 DEC',subs:[['design','work'],['research','work'],['write','you'],['build','work'],['qa','work']]},
+      {id:'tw',ini:'TW',n:'Two Worlds',st:'block',pct:70,rep:'Fixes ready',next:'Atlas fixes',due:'2 DEC',subs:[['build','block'],['write','work'],['qa','idle']]},
+      {id:'grants',ini:'GR',n:'Grants',st:'you',pct:25,rep:'7 found · 2 drafted',next:'Art Music Fund',due:'15 FEB',subs:[['scout','work'],['write','work'],['legal','idle'],['finance','idle']]},
+      {id:'oea',ini:'OE',n:'O Esfero',st:'block',pct:20,rep:'v0.1 build ready',next:'Live build',due:'JAN',subs:[['design','work'],['build','work'],['inbox','idle'],['integrate','block'],['ops','idle']]},
+      {id:'antler',ini:'AN',n:'Antler',st:'idle',pct:0,rep:'Paused · Feb',next:'Cohort starts',due:'FEB',subs:[['scout','idle'],['legal','idle']]}];
+    const HIDE={ads:1,antler:1};P0=P0.filter(p=>!HIDE[p.id]);
+    const LIVE={travel:1,tw:1,oea:1};
+    const P=[...P0,...s.newP].map(p=>({...p,pct:Math.min(100,p.pct+(s.pctAdj[p.id]||0)),live:!!LIVE[p.id]||p.id.charAt(0)==='n',subs:[...p.subs,...(s.newSubs[p.id]||[])].map(([r,st])=>[r,s.subSt[p.id+':'+r]||st])}));
+    const B=Object.fromEntries(P.map(p=>[p.id,p]));
+    const all=P.flatMap(p=>p.subs);
+    let D=[{id:'d1',pid:'tw',ic:'access',t:'Repo access',why:'4 fixes and a PR are ready but can’t ship until GitHub is connected.',raised:'13:21',opts:['Grant','Later'],hints:['Connect GitHub · caretaker opens the PR','Two Worlds stays blocked']},
+      {id:'d2',pid:'ads',ic:'decide',t:'Wedge',why:'Google Buyer Direct now books direct deals — pick where to start.',raised:'13:06',opts:['Deals','Newsletters'],hints:['Build the deal-finding layer','Start with newsletters and podcasts']},
+      {id:'d3',pid:'grants',ic:'decide',t:'Ensemble',why:'Both music grants need a partner ensemble.',raised:'11:55',opts:['Add','Later'],hints:['Partner added to both applications','Art Music Fund closes 15 Feb']},
+      {id:'d4',pid:'travel',ic:'approve',t:'“Read the menu”',why:'The copy guide bans “Scan”; this renames the menu button.',raised:'13:10',opts:['Approve','Keep'],hints:['Button becomes “Read the menu”','Stays “Scan menu”']}];
+    D=D.filter(d=>!HIDE[d.pid]);
+    const liveD=D.filter(d=>!isC('dec-'+d.id));
+    const openD=liveD.filter(d=>!s.chosen[d.id]);
+    const open=openD.length;
+    const addMsgs=(pid,arr)=>({...s.msgs,[pid]:[...(s.msgs[pid]||[]),...arr]});
+    const choose=(d,o)=>mut({chosen:{...s.chosen,[d.id]:o},msgs:addMsgs(d.pid,[{me:1,t:o,when:now(),date:TODAY},{t:'On it',ic:'approve',when:now(),date:TODAY}])},B[d.pid].n+' · '+o);
+    let DL0=[['ads','write','Script',0,'5 Dec'],['ads','decide','Wedge memo',0,'Dec'],['ads','research','Interviews',1,'Jan'],['travel','design','Lost screen',0,'3 Dec'],['travel','build','Beta',1,'Jan'],['travel','research','User test',2,'Feb'],['tw','build','Atlas fixes',0,'2 Dec'],['tw','build','Checkout',0,'Dec'],['grants','submit','Art Music',2,'15 Feb',1],['grants','submit','Creative Aus',3,'2 Mar',1],['grants','submit','Create NSW',4,'Apr',1],['oea','build','Live build',1,'Jan'],['antler','plan','Cohort',2,'Feb',1],['antler','plan','Ends',4,'Apr']];
+    DL0=DL0.filter(x=>!HIDE[x[0]]);
+    const DL=[...DL0,...s.newDL];
+    const chip=y=>`display:flex;align-items:center;gap:6px;border-radius:8px;padding:5px 7px;background:${y?GF:'#F7F7F8'};border:1px solid ${y?GB:'#E2E2E5'};color:${y?G:'#111113'}`;
+    let U0=[['ads','analyst','Scan done','Google Buyer Direct now books direct deals','2026-11-28','13:05'],['travel','design','MVP built','Phone-size · chat → itinerary','2026-11-28','11:40'],['travel','build','4 bugs fixed','Build v9','2026-11-28','13:05'],['tw','build','PR blocked','Italics + atlas label fix ready; needs GitHub','2026-11-28','13:20'],['grants','scout','7 grants','2 open now','2026-11-28','11:50'],['grants','write','2 drafts','Art Music Fund · Creative Australia','2026-11-28','11:52'],['oea','design','All tabs designed','Today · Projects · Company · Calendar · Inbox','2026-11-28','01:44'],['oea','build','v0.1 build ready','Single file · Cloudflare-ready','2026-11-28','01:58'],['antler','plan','Paused','Back in February','2026-11-27','09:00']]
+      .map(([pid,role,t,info,date,at],i)=>({id:'u0-'+i,pid,role,t,info,date,at}));
+    U0=U0.filter(u=>!HIDE[u.pid]);
+    const ext=Array.isArray(this.props.updates)?this.props.updates.filter(u=>u&&B[u.pid]&&typeof u.t==='string'):[];
+    const UPD=[...U0,...ext.map(u=>({id:String(u.id),pid:u.pid,role:RL[u.role]?u.role:'manager',t:u.t,info:u.info||'',date:u.date||TODAY,at:u.at||''}))].sort((a,b)=>(a.date+a.at)<(b.date+b.at)?-1:1);
+    let T=[['Non-compete','antler','review','2027-01-15'],['ABN','grants','legal','2026-11-30'],['Interview script','ads','write','2026-12-05'],['Lost screen','travel','design','2026-12-03'],['Score checkout','tw','build','2026-11-28'],['GitHub → LinkedIn','oea','link','2026-11-27']].concat(s.added);
+    let TH=[['Investment NSW','MVP Ventures round open','grants','submit',1],['Antler Australia','Cohort pre-reading','antler','review'],['GitHub','Pages build succeeded','tw','approve'],['Conductor','Darial recording?','grants','write',1]];
+    T=T.filter(x=>!HIDE[x[1]]);TH=TH.filter(x=>!HIDE[x[2]]);
+    const DOCS={travel:[['Roadmap','https://claude.ai/artifact/31HerAEPNdRtQPh5FUxjth'],['MVP mock-up','https://claude.ai/artifact/Pm797R47BJ3Jee5Ju8n6Z2']],tw:[['Roadmap','https://claude.ai/artifact/1uGsrmY4UHyZmavBNRmgys']],grants:[['Drafts','https://claude.ai/artifact/VywbKExizFM1uCQbj2stry'],['Tracker','https://claude.ai/artifact/7utxsKLqhPFT1j4fDAn9aT']],oea:[['Mock-up','https://claude.ai/artifact/YAjL5vjH58Mqs2BQw1VDFi'],['States spec','https://claude.ai/artifact/5kyS5Qu91mAJUrcLeCN9Vo']]};
+    const go=(view,extra)=>()=>this.setState({search:false,view,...(extra||{})});
+    const SRall=[...P.map(p=>({t:p.n,kind:'Project',dest:'Project chat',icon:I.projects,go:go('projects',{exp:p.id,sel:p.id})})),
+      ...P.flatMap(p=>p.subs.map(([r])=>({t:RL[r]+' · '+p.n,kind:'Agent',dest:'Company',icon:I[r],go:go('agents')}))),
+      ...openD.map(d=>({t:d.t,kind:'Request',dest:'Today',icon:I[d.ic],go:go('today')})),
+      ...UPD.map(u=>({t:u.t+' · '+B[u.pid].n,kind:'Update',dest:'Project chat',icon:I[u.role],go:go('projects',{exp:u.pid,sel:u.pid})})),
+      ...T.filter((x,i)=>!isC('todo-'+i)).map(x=>({t:x[0],kind:'To do',dest:'Today',icon:I[x[2]],go:go('today')})),
+      ...TH.map(x=>({t:x[1],kind:'Mail',dest:'Inbox',icon:I.inbox,go:go('inbox')})),
+      ...DL.map(x=>({t:x[2],kind:'Deliverable',dest:'Calendar',icon:I[x[1]],go:go('calendar')})),
+      ...Object.entries(DOCS).flatMap(([pid,ds])=>ds.map(([t,url])=>({t:B[pid].n+' · '+t,kind:'Doc',dest:'Opens doc ↗',icon:I.doc,go:()=>{try{window.open(url,'_blank')}catch(e){}this.setState({search:false});}}))),
+      ...[['today','Today'],['projects','Projects'],['agents','Company'],['calendar','Calendar'],['inbox','Inbox'],['closed','Closed'],['settings','Account']].map(([v,l])=>({t:l,kind:'Page',dest:l,icon:I[v==='calendar'?'plan':v==='settings'?'link':v],go:go(v)}))];
+    const qq=s.sq.trim().toLowerCase();
+    const SR=(qq?SRall.filter(r=>(r.t+' '+r.kind).toLowerCase().includes(qq)):SRall.filter(r=>r.kind==='Project'||r.kind==='Request')).slice(0,8);
+    const chipS=on=>`min-height:34px;padding:0 12px;border-radius:999px;border:1px solid ${on?'#111113':'#E2E2E5'};background:${on?'#111113':'#FFFFFF'};color:${on?'#FFFFFF':'#4A4A50'};font:inherit;font-size:13px;display:inline-flex;align-items:center;gap:6px;cursor:pointer`;
+    const cp=s.cPid&&B[s.cPid];
+    const crBad=s.cK==='project'?!(s.cName.trim()&&Object.values(s.cRoles).some(Boolean)):s.cK==='task'?!(s.cTitle.trim()&&cp&&cp.live&&s.cWho):!(cp&&cp.live&&s.cRole);
+    const expand=pid=>()=>this.setState({view:'projects',exp:pid,sel:pid});
+    const zs=z=>this.setState({z:Math.min(1.6,Math.max(.5,Math.round(z*10)/10))});
+    const tick='width:18px;height:18px;accent-color:#111113;margin:0;cursor:pointer;flex:none';
+    const betaTag='font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#8E8E93;border:1px solid #E2E2E5;border-radius:999px;padding:1px 7px;flex:none';
+    const ghost=off=>`min-height:36px;padding:0 14px;border-radius:999px;border:1px solid #E2E2E5;background:#FFFFFF;font:inherit;font-size:13px;color:#111113;cursor:pointer;opacity:${off?.4:1}`;
+    const lastU=pid=>{const l=UPD.filter(u=>u.pid===pid&&!isC('upd-'+u.id));return l.length?l[l.length-1]:null;};
+    const proj=p=>{const d=openD.find(x=>x.pid===p.id),lu=lastU(p.id),st=p.subs.some(x=>x[1]==='block')?'block':(d||p.subs.some(x=>x[1]==='you'))?'you':p.subs.some(x=>x[1]==='work')?'work':'idle';return {...p,st,beta:!p.live,mark:mark(st),mono:mono(24,false),monoL:mono(34,s.exp===p.id),
+      dash:`${(p.pct*1.131).toFixed(1)} 113.1`,hasAsk:!!d,ask:d?d.t:'',askIcon:d?I[d.ic]:'',
+      hasLast:!!lu,lastIcon:lu?I[lu.role]:'',lastT:lu?RL[lu.role]+': '+lu.t:'',lastWhen:lu?(lu.date===TODAY?lu.at:dayLabel(lu.date)):'',
+      square:`all:unset;cursor:pointer;box-sizing:border-box;aspect-ratio:1/1;min-width:0;display:flex;flex-direction:column;gap:10px;padding:14px;border-radius:18px;background:#FFFFFF;border:1px solid ${s.sel===p.id?'#111113':'#ECECEE'};overflow:hidden`,
+      card:`width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 6px;border-radius:12px;border:1px solid ${d?GB:'#E2E2E5'};background:${d?GF:'#FFFFFF'};color:#111113;font:inherit;cursor:pointer`,
+      expand:expand(p.id),newAgent:()=>{if(p.live)this.setState({creating:true,cK:'agent',cPid:p.id,cRole:''});},
+      subs:p.subs.map(([r,st])=>({l:RL[r]+' · '+SL[st],icon:I[r],mark:sub(st),tile:tile(30,st),tileL:tile(40,st)}))};};
+    const projects=P.map(proj);
+    const askClaude=(p,text)=>{
+      const st=this.state, base=st.msgs[p.id]||[], me={me:1,t:text,when:now(),date:TODAY};
+      if(!p.live)return;
+      if(typeof this.props.ask!=='function'){mut({dq:'',msgs:{...st.msgs,[p.id]:[...base,me,{t:'Noted',ic:'approve',when:now(),date:TODAY}]}},'Sent');return;}
+      this.setState({dq:'',msgs:{...st.msgs,[p.id]:[...base,me,{t:'…',ic:'manager',when:now(),date:TODAY,pending:1}]}});
+      const d=openD.find(x=>x.pid===p.id);
+      const ctx=['You are the manager agent for the project "'+p.n+'" inside Shaun’s personal dashboard, O Esfero Armilar. Shaun is the CEO; you report to him.',
+        'Team (role · status): '+p.subs.map(([r,x])=>RL[r]+' · '+SL[x]).join(', ')+'.',
+        'Progress: '+p.pct+'%. Next deliverable: '+p.next+(p.due?' ('+p.due+')':'')+'.',
+        'Latest updates from your team: '+UPD.filter(u=>u.pid===p.id).slice(-6).map(u=>u.date+' '+u.at+' '+RL[u.role]+': '+u.t+(u.info?' — '+u.info:'')).join(' | ')+'.',
+        d?'Open request to Shaun: '+d.t+' — '+d.why+' Options: '+d.opts.join(' / ')+'.':'No open request to Shaun.',
+        'Docs: '+((DOCS[p.id]||[]).map(x=>x[0]).join(', ')||'none')+'.',
+        'Reply in first person as the manager, 1–3 short sentences, plain text, no markdown. Do not claim work that the updates do not show. If something needs access you lack (e.g. GitHub), say so plainly.'].join('\n');
+      const thread=base.slice(-10).map(m=>(m.me?'Shaun: ':'You: ')+m.t).join('\n');
+      const prompt=ctx+'\n\nConversation so far:\n'+(thread||'(none)')+'\n\nShaun: '+text+'\nYou:';
+      const put=(t,done)=>{const arr=[...(this.state.msgs[p.id]||[])];const i=arr.findIndex(m=>m.pending);if(i<0)return;arr[i]=done?{t,ic:'manager',when:now(),date:TODAY}:{...arr[i],t};this.setState({msgs:{...this.state.msgs,[p.id]:arr}});};
+      Promise.resolve(this.props.ask(prompt,t=>put(t,false))).then(t=>put((t||'').trim()||'—',true)).catch(e=>put(e&&e.code==='not_granted'?'Claude access wasn’t granted — allow it to chat.':e&&e.code==='daily_cap'?'Daily Claude limit reached — resets tomorrow.':e&&e.code==='rate_limited'?'Too many messages — wait a minute.':'Couldn’t reach Claude — try again.',true));
+    };
+    let ex={};
+    if(s.exp&&B[s.exp]){const p=B[s.exp],d=liveD.find(x=>x.pid===p.id),pv=proj(p),beta=!p.live;
+      const th=[];let lastDay='';
+      const day=dt=>{if(dt&&dt!==lastDay){lastDay=dt;th.push({isDay:true,isMsg:false,t:dayLabel(dt)});}};
+      const B0='background:#FFFFFF;border:1px solid #ECECEE;border-radius:4px 14px 14px 14px;padding:9px 12px';
+      const row='display:flex;align-items:center;gap:8px;max-width:85%';
+      UPD.filter(u=>u.pid===p.id).forEach(u=>{day(u.date);th.push({isDay:false,isMsg:true,hasWho:true,who:RL[u.role]+' · update',t:u.t,info:u.info,hasInfo:!!u.info,icon:I[u.role],hasIcon:true,when:u.at,row,bubble:B0});});
+      if(d){day(TODAY);th.push({isDay:false,isMsg:true,hasWho:true,who:'Manager · request',t:d.t+'?',info:d.why,hasInfo:true,icon:I[d.ic],hasIcon:true,when:d.raised,row,bubble:`background:${GF};border:1px solid ${GB};color:${G};border-radius:4px 14px 14px 14px;padding:9px 12px`});}
+      (s.msgs[p.id]||[]).forEach(m=>{day(m.date||TODAY);th.push({isDay:false,isMsg:true,hasWho:!m.me,who:'Manager',t:m.t,info:'',hasInfo:false,icon:I[m.ic||'manager'],hasIcon:!m.me,when:m.when,
+        row:`display:flex;align-items:center;gap:8px;max-width:85%;${m.me?'align-self:flex-end;flex-direction:row-reverse':''}`,
+        bubble:m.me?'background:#111113;color:#FFFFFF;border-radius:14px 4px 14px 14px;padding:9px 12px':B0+(m.pending?';color:#8E8E93':'')});});
+      const qs=(label,fn,pri)=>({label,pick:fn,off:beta,style:`min-height:36px;padding:0 14px;border-radius:999px;font:inherit;font-size:13px;cursor:pointer;border:1px solid ${pri?'#111113':'#E2E2E5'};background:${pri?'#111113':'#FFFFFF'};color:${pri?'#FFFFFF':'#111113'};opacity:${beta?.4:1}`});
+      const quick=d&&!s.chosen[d.id]?[qs('Y · '+d.opts[0],()=>{if(!beta)choose(d,d.opts[0]);},1),qs('N · '+d.opts[1],()=>{if(!beta)choose(d,d.opts[1]);},0)]:[qs('Status?',()=>askClaude(p,'What’s the status?'),0),qs('Next?',()=>askClaude(p,'What’s next, and what do you need from me?'),0)];
+      ex={...pv,beta,stl:SL[p.st],qEmpty:beta||!s.dq.trim(),sendBtn:`width:36px;height:36px;border-radius:50%;border:0;display:grid;place-items:center;flex:none;cursor:pointer;background:${!beta&&s.dq.trim()?'#111113':'#F1F1F3'};color:${!beta&&s.dq.trim()?'#FFFFFF':'#B4B4B8'}`,collapseIcon:I.collapse,thread:th,quick,q:s.dq,
+        ph:beta?'Beta · view only':'Message the manager…',ghostB:ghost(beta),
+        type:e=>this.setState({dq:e.target.value}),
+        send:e=>{e.preventDefault();const t=this.state.dq.trim();if(!t||beta)return;askClaude(p,t);},
+        newTask:()=>{if(!beta)this.setState({creating:true,cK:'task',cPid:p.id,cWho:''});},newAgent:()=>{if(!beta)this.setState({creating:true,cK:'agent',cPid:p.id,cRole:''});},
+        docs:(DOCS[p.id]||[]).map(([t,url])=>({t,url,icon:I.doc})),hasDocs:!!DOCS[p.id],dl:DL.filter(x=>x[0]===p.id).map(([,ic,t,,d2,y])=>({t,d:d2,icon:I[ic],chip:chip(y)}))};}
+    const feedU=UPD.filter(u=>!isC('upd-'+u.id)).slice().reverse();
+    const days=[];feedU.forEach(u=>{let g=days.find(x=>x.k===u.date);if(!g){g={k:u.date,day:dayLabel(u.date),items:[]};days.push(g);}g.items.push(u);});
+    const closedKeys=Object.keys(s.closed);
+    const rvKey=closedKeys.slice().reverse().find(k=>{const c=s.closed[k];return c.pid&&B[c.pid]&&!s.reviewed[k];});
+    const rv=rvKey?(()=>{const c=s.closed[rvKey],p=B[c.pid];return {q:'Did “'+c.label+'” move '+p.n+' forward?',ini:p.ini,mono:mono(24,false),
+      yes:()=>mut({pctAdj:{...s.pctAdj,[p.id]:(s.pctAdj[p.id]||0)+5},reviewed:{...s.reviewed,[rvKey]:'yes'},msgs:addMsgs(p.id,[{t:'Progress +5% · '+c.label,ic:'approve',when:now(),date:TODAY}])},p.n+' +5%'),
+      no:()=>mut({reviewed:{...s.reviewed,[rvKey]:'no'}},'No change')};})():null;
+    const V=[['today','Today',open,1],['projects','Projects',''],['agents','Company',''],['calendar','Calendar',''],['inbox','Inbox',TH.filter((x,i)=>!isC('mail-'+i)).length],['closed','Closed','']];
+    return {
+      open, clock:I.clock, searchIcon:I.search, linkIcon:I.link, tick, betaTag, sparkIcon:I.spark,
+      toast:s.toast, hasToast:!!s.toast, undo:()=>{const h=this.hist||[];const snap=h.pop();if(snap)this.setState({...snap,toast:''});else this.setState({toast:''});},
+      hasReview:!!rv, rv:rv||{},
+      isSettings:s.view==='settings', goSettings:()=>this.setState({view:'settings',pfd:null}),
+      me:(()=>{const pr=s.profile||{},acc=this.props.account||{};return {name:pr.name||'Me',ini:(pr.ini||'?').toUpperCase(),title:pr.title||'CEO',email:acc.email||'—',method:acc.method||'Preview',canSignOut:!!acc.canSignOut,store:acc.store||'This browser'};})(),
+      pf:(()=>{const pr=s.profile||{},d=s.pfd||pr,clean=!s.pfd||JSON.stringify(s.pfd)===JSON.stringify(pr);const ed=k=>e=>this.setState({pfd:{...(this.state.pfd||this.state.profile),[k]:k==='ini'?e.target.value.toUpperCase().slice(0,3):e.target.value}});
+        return {name:d.name,title:d.title,ini:(d.ini||'').toUpperCase(),tz:d.tz,clean,setName:ed('name'),setTitle:ed('title'),setIni:ed('ini'),setTz:ed('tz'),
+          reset:()=>this.setState({pfd:null}),save:()=>{if(clean)return;const n={...d,name:(d.name||'').trim()||pr.name,ini:(d.ini||'').trim().toUpperCase()||pr.ini};mut({profile:n,pfd:null},'Profile saved');},
+          saveBtn:`min-height:36px;padding:0 18px;border-radius:999px;border:0;font:inherit;font-size:13px;font-weight:500;cursor:pointer;background:${clean?'#F1F1F3':'#111113'};color:${clean?'#B4B4B8':'#FFFFFF'}`,
+          resetBtn:`min-height:36px;padding:0 14px;border-radius:999px;border:1px solid #E2E2E5;background:#FFFFFF;font:inherit;font-size:13px;cursor:pointer;color:#111113;opacity:${clean?.4:1}`};})(),
+      usage:(()=>{const u=this.props.usage;if(!u)return {bar:'height:100%;width:0;background:#111113',label:'—',note:'Shown on the Cloudflare version.'};const pct=Math.min(100,Math.round(100*(u.asks||0)/(u.max_asks||100)));
+        return {bar:`height:100%;width:${pct}%;background:${pct>=90?'#D64545':'#111113'}`,label:(u.asks||0)+' / '+(u.max_asks||100)+' calls',note:'Resets at midnight UTC (11 am Sydney). Hard limit; replies stop until reset.'};})(),
+      exportData:()=>{try{const o={};KEEPK.forEach(k=>o[k]=this.state[k]);const b=new Blob([JSON.stringify({exported:new Date().toISOString(),...o},null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='o-esfero-armilar-'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();this.setState({toast:'Exported'});}catch(e){this.setState({toast:'Export not available here'});}},
+      setBtn:`display:flex;align-items:center;gap:10px;min-height:38px;padding:0 10px;border-radius:9px;border:0;font:inherit;font-size:14px;cursor:pointer;text-align:left;color:${s.view==='settings'?'#111113':'#6E6E73'};background:${s.view==='settings'?'#F1F1F3':'transparent'}`,
+      connMark:mark(Object.values(s.conn).every(Boolean)?'work':'block'),
+      conns:[['gmail','Gmail','Inbox'],['gcal','Google Calendar','Calendar'],['drive','Google Drive','Docs'],['github','GitHub','Two Worlds · O Esfero']].map(([k,n,use])=>{const on=!!s.conn[k];return {n,use,mark:mark(on?'work':'block'),label:on?'Disconnect':'Connect',
+        toggle:()=>mut({conn:{...s.conn,[k]:on?0:1}},n+(on?' disconnected':' connected')),
+        btn:`min-height:34px;padding:0 14px;border-radius:999px;font:inherit;font-size:13px;cursor:pointer;border:1px solid ${on?'#E2E2E5':'#111113'};background:${on?'#FFFFFF':'#111113'};color:${on?'#4A4A50':'#FFFFFF'}`};}),
+      search:s.search, noSearch:!s.search, sq:s.sq,
+      ghostBtn:ghost(false),
+      lbl:'font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8E8E93;font-weight:500',
+      inp:'border:1px solid #E2E2E5;border-radius:10px;padding:0 12px;min-height:40px;font:inherit;font-size:14px;color:#111113;background:#FFFFFF;outline:none',
+      fieldFlex:'flex:1;min-width:0;border:1px solid #E2E2E5;border-radius:10px;padding:0 12px;min-height:40px;font:inherit;font-size:14px;color:#111113;background:#FFFFFF;outline:none',
+      cName:s.cName,cDl:s.cDl,cDd:s.cDd,cTitle:s.cTitle,cDue:s.cDue,
+      creating:s.creating,isCrProject:s.cK==='project',isCrTask:s.cK==='task',isCrAgent:s.cK==='agent',
+      newAny:()=>this.setState({creating:true,search:false}),newProject:()=>this.setState({creating:true,cK:'project'}),cancelCreate:()=>this.setState({creating:false}),
+      crTabs:[['project','Project'],['task','Task'],['agent','Agent']].map(([k,l])=>({l,off:false,pick:()=>this.setState({cK:k}),style:chipS(s.cK===k)})),
+      setName:e=>this.setState({cName:e.target.value}),setDl:e=>this.setState({cDl:e.target.value}),setDd:e=>this.setState({cDd:e.target.value}),setTitle:e=>this.setState({cTitle:e.target.value}),setDue:e=>this.setState({cDue:e.target.value}),
+      crRoles:Object.keys(RL).filter(r=>r!=='manager').map(r=>({l:RL[r],icon:I[r],off:false,pick:()=>this.setState({cRoles:{...s.cRoles,[r]:!s.cRoles[r]}}),style:chipS(!!s.cRoles[r])})),
+      crProjects:P.map(p=>({l:p.live?p.n:p.n+' · Beta',icon:'',off:!p.live,pick:()=>{if(p.live)this.setState({cPid:p.id,cWho:''});},style:chipS(s.cPid===p.id)+(p.live?'':';opacity:.4')})),
+      crWho:[['me','Me','manager']].concat(cp?cp.subs.map(([r])=>[r,RL[r],r]):[]).filter((x,i,a)=>a.findIndex(y=>y[0]===x[0])===i).map(([k,l,ic])=>({l,icon:I[ic],off:!cp,pick:()=>this.setState({cWho:k}),style:chipS(s.cWho===k)+(cp?'':';opacity:.4')})),
+      crAgentRoles:Object.keys(RL).filter(r=>r!=='manager').map(r=>{const has=!!cp&&cp.subs.some(x=>x[0]===r);return {l:RL[r],icon:I[r],off:!cp||has,pick:()=>this.setState({cRole:r}),style:chipS(s.cRole===r)+(!cp||has?';opacity:.35':'')};}),
+      crInvalid:crBad, crBtn:`min-height:36px;padding:0 18px;border-radius:999px;border:0;font:inherit;font-size:13px;font-weight:500;cursor:pointer;background:${crBad?'#F1F1F3':'#111113'};color:${crBad?'#B4B4B8':'#FFFFFF'}`,
+      doCreate:()=>{if(crBad)return;
+        if(s.cK==='project'){const id='n'+(s.newP.length+1)+'-'+Date.now().toString(36),roles=Object.keys(RL).filter(r=>s.cRoles[r]),nm=s.cName.trim();
+          const np={id,ini:nm.replace(/[^A-Za-z ]/g,'').split(' ').filter(Boolean).map(w=>w[0]).join('').slice(0,2).toUpperCase()||'NP',n:nm,st:'idle',pct:0,rep:'Just created',next:s.cDl.trim()||'—',due:s.cDl.trim()?fmt(s.cDd):'',subs:roles.map(r=>[r,'idle'])};
+          const m=Math.round((Date.parse(s.cDd)-Date.parse('2026-12-01'))/2.63e9);
+          mut({creating:false,cName:'',cRoles:{},cDl:'',newP:[...s.newP,np],newDL:s.cDl.trim()&&m>=0&&m<=4?[...s.newDL,[id,'plan',s.cDl.trim(),m,fmt(s.cDd)]]:s.newDL,view:'projects',exp:id,sel:id},'Project created · '+nm);}
+        else if(s.cK==='task'){const t=s.cTitle.trim();
+          if(s.cWho==='me')mut({creating:false,cTitle:'',added:[...s.added,[t,s.cPid,'plan',s.cDue]],view:'today'},'Task added · '+t);
+          else mut({creating:false,cTitle:'',subSt:{...s.subSt,[s.cPid+':'+s.cWho]:'work'},msgs:addMsgs(s.cPid,[{me:1,t:'→ '+RL[s.cWho]+': '+t,when:now(),date:TODAY},{t:'Assigned to '+RL[s.cWho]+' · due '+fmt(s.cDue),ic:s.cWho,when:now(),date:TODAY}]),view:'projects',exp:s.cPid,sel:s.cPid},'Task assigned · '+RL[s.cWho]);}
+        else{const l=s.newSubs[s.cPid]||[];mut({creating:false,cRole:'',newSubs:{...s.newSubs,[s.cPid]:[...l,[s.cRole,'idle']]},view:'projects',exp:s.cPid,sel:s.cPid},RL[s.cRole]+' agent added');}},
+      openSearch:()=>{if(!this.state.search)this.setState({search:true});}, closeSearch:()=>this.setState({search:false,sq:''}), sqType:e=>this.setState({sq:e.target.value,search:true}),
+      results:SR, noResults:SR.length===0, xIcon:I.close,
+      xBtn:'width:30px;height:30px;flex:none;border-radius:50%;border:0;background:none;color:#8E8E93;display:grid;place-items:center;cursor:pointer',
+      iconBtn:'width:32px;height:32px;flex:none;border-radius:50%;border:1px solid #E2E2E5;background:#FFFFFF;color:#111113;display:grid;place-items:center;cursor:pointer',
+      isToday:s.view==='today',isProjects:s.view==='projects',isAgents:s.view==='agents',isCalendar:s.view==='calendar',isInbox:s.view==='inbox',isClosed:s.view==='closed',
+      orgField:`position:relative;height:540px;overflow:hidden;border:1px solid #ECECEE;border-radius:16px;background-color:#FAFAFA;background-image:radial-gradient(#D9D9DD 1px,transparent 1px);background-size:20px 20px;background-position:${s.px}px ${s.py}px;cursor:${this.drag?'grabbing':'grab'};touch-action:none;user-select:none`,
+      panStyle:`position:absolute;left:0;top:0;transform:translate(${s.px}px,${s.py}px) scale(${s.z});transform-origin:0 0`,
+      panDown:e=>{this.drag={x:e.clientX,y:e.clientY,ox:s.px,oy:s.py};this.forceUpdate();},
+      panMove:e=>{const d=this.drag;if(d)this.setState({px:d.ox+e.clientX-d.x,py:d.oy+e.clientY-d.y});},
+      panUp:()=>{if(this.drag){this.drag=null;this.forceUpdate();}},
+      zoomIn:()=>zs(s.z+.1),zoomOut:()=>zs(s.z-.1),zoomReset:()=>this.setState({px:-20,py:10,z:.9}),zoomPct:Math.round(s.z*100)+'%',zMin:s.z<=.5,zMax:s.z>=1.6,zOutS:`width:34px;height:34px;border-radius:50%;border:0;background:none;font:inherit;font-size:18px;cursor:pointer;color:#111113;opacity:${s.z<=.5?.35:1}`,zInS:`width:34px;height:34px;border-radius:50%;border:0;background:none;font:inherit;font-size:18px;cursor:pointer;color:#111113;opacity:${s.z>=1.6?.35:1}`,
+      nav:V.map(([k,l,c,y])=>({label:l,count:c,icon:I[k==='calendar'?'plan':k],pick:()=>this.setState({view:k}),
+        badge:`font-size:11px;min-width:20px;text-align:center;border-radius:999px;padding:1px 6px;${y&&c?`background:#DCEBFA;color:${G};font-weight:600`:'color:#8E8E93'}`,
+        style:`display:flex;align-items:center;gap:10px;min-height:38px;padding:0 10px;border-radius:9px;border:0;font:inherit;font-size:14px;cursor:pointer;text-align:left;color:${s.view===k?'#111113':'#6E6E73'};background:${s.view===k?'#F1F1F3':'transparent'}`})),
+      legendS:Object.keys(SL).map(k=>({l:SL[k],mark:mark(k)})),
+      legendR:Object.keys(RL).filter(r=>r!=='manager').map(k=>({l:RL[k],icon:I[k]})),
+      projects, squares:projects.filter(p=>p.id!==s.exp), hasExp:!!ex.id, ex, collapse:()=>this.setState({exp:null}),
+      decisions:liveD.map(d=>{const p=B[d.pid],ch=s.chosen[d.id],beta=!p.live;return {t:d.t,pn:p.n,ini:p.ini,mono:mono(24,false),icon:I[d.ic],open:!ch,done:!!ch,chosen:ch||'',beta,
+        from:p.n+' manager · '+d.raised,why:d.why,
+        close:()=>{if(!beta)close('dec-'+d.id,d.t,d.ic,d.pid,'Request')();},expand:expand(d.pid),
+        iconBox:`width:32px;height:32px;border-radius:50%;display:grid;place-items:center;flex:none;border:1px solid ${ch?'#E2E2E5':GB};background:${ch?'transparent':GF};color:${ch?'#8E8E93':G}`,
+        card:`display:flex;flex-direction:column;gap:8px;padding:14px;border-radius:16px;background:#FFFFFF;border:1px solid #ECECEE;opacity:${ch?.55:1}`,
+        opts:d.opts.map((o,i)=>({label:o,hint:d.hints[i],off:beta,pick:()=>{if(!beta)choose(d,o);},
+          style:`min-height:34px;min-width:92px;padding:0 14px;border-radius:999px;font:inherit;font-size:13px;cursor:pointer;flex:none;border:1px solid ${i?'#E2E2E5':'#111113'};background:${i?'transparent':'#111113'};color:${i?'#4A4A50':'#FFFFFF'};font-weight:${i?400:500};opacity:${beta?.4:1}`}))};}),
+      todos:T.map(([t,pid,ic,d],i)=>({k:'todo-'+i,t,d:fmt(d),iso:d||'9999',ini:B[pid]?B[pid].ini:'·',mono:mono(22,false),icon:I[ic],done:false,toggle:close('todo-'+i,t,ic,pid,'Done'),
+        dStyle:`font-family:'IBM Plex Mono',monospace;font-size:11px;width:46px;text-align:right;color:${d&&d<TODAY?'#D64545':d===TODAY?'#111113':'#8E8E93'}`,
+        style:'color:#111113'})).filter(x=>!isC(x.k)).sort((a,b)=>a.iso<b.iso?-1:1),
+      nt:s.nt,nd:s.nd||TODAY,ntEmpty:!s.nt.trim(),ntType:e=>this.setState({nt:e.target.value}),ndType:e=>this.setState({nd:e.target.value}),
+      ntBtn:`width:34px;height:34px;border-radius:50%;border:0;font:inherit;font-size:18px;cursor:pointer;background:${s.nt.trim()?'#111113':'#F1F1F3'};color:${s.nt.trim()?'#FFFFFF':'#B4B4B8'}`,
+      addTodo:e=>{e.preventDefault();const t=s.nt.trim();if(!t)return;mut({nt:'',added:[...s.added,[t,'','plan',s.nd||TODAY]]},'Added · '+t);},
+      months:['Dec','Jan','Feb','Mar','Apr'].map((l,i)=>({l,style:`padding:10px 12px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;border-left:1px solid #ECECEE;color:${i?'#8E8E93':'#111113'}`})),
+      lanes:P.map(p=>({n:p.n,ini:p.ini,mono:mono(22,false),cells:[0,1,2,3,4].map(m=>({items:DL.filter(x=>x[0]===p.id&&x[3]===m).map(([,ic,t,,d,y])=>({t,d,icon:I[ic],chip:chip(y)}))}))})),
+      threads:TH.map(([f,sb,pid,ic,y],i)=>{const beta=!B[pid].live;return {k:'mail-'+i,beta,drafted:!!s.drafted[i]||beta,f,s:sb,ini:B[pid].ini,mono:mono(28,false),icon:I[ic],btnIcon:s.drafted[i]?I.approve:I.write,
+          iconC:`display:grid;place-items:center;color:${y&&!s.drafted[i]?G:'#8E8E93'}`,
+          btn:`width:38px;height:38px;border-radius:50%;display:grid;place-items:center;cursor:pointer;background:none;border:1px solid #E2E2E5;color:${s.drafted[i]||beta?'#B4B4B8':'#111113'}`,
+          draft:()=>{if(!beta)mut({drafted:{...s.drafted,[i]:true}},'Reply drafted');},close:close('mail-'+i,sb,'inbox',pid,'Email')};}).filter(x=>!isC(x.k)),
+      closedList:closedKeys.map(k=>{const c=s.closed[k];return {label:c.label,kind:c.kind,at:c.at,icon:I[c.ic]||I.closed,ini:B[c.pid]?B[c.pid].ini:'·',mono:mono(22,false),restoreIcon:I.restore,
+        restore:()=>{const n={...s.closed};delete n[k];mut({closed:n},'Restored · '+c.label);}};}).reverse(),
+      noClosed:closedKeys.length===0,
+      feedDays:days.map(g=>({day:g.day,items:g.items.map(u=>({t:u.t,who:RL[u.role],when:u.at,icon:I[u.role],ini:B[u.pid].ini,pn:B[u.pid].n,mono:mono(24,false),open:expand(u.pid),close:close('upd-'+u.id,u.t,u.role,u.pid,'Update'),
+        bubble:'flex:1;min-width:0;display:flex;align-items:center;gap:8px;padding:6px 10px 6px 6px;border-radius:14px;font:inherit;font-size:13px;cursor:pointer;background:#FFFFFF;border:1px solid #ECECEE;color:#111113;text-align:left'}))}))
+    };
+  }
+}
+
+
+
+{
+  if(/[?&]reset/.test(location.search)){try{localStorage.removeItem('oea-demo-state');}catch(e){}}
+  tplEl=document.getElementById('tpl');rootEl=document.getElementById('app');
+  const views=['today','projects','agents','calendar','inbox','closed','settings'];
+  const toView=x=>x==='connections'?'settings':x;
+  const h=toView(location.hash.slice(1));
+  comp=new Component({startView:views.includes(h)?h:'today'});
+  try{const s=JSON.parse(localStorage.getItem('oea-demo-state')||'null');if(s)Object.assign(comp.state,s);}catch(e){}
+  window.addEventListener('keydown',e=>{
+    if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();const q=document.getElementById('sq');if(q)q.focus();}
+    if(e.key==='Escape')comp.setState({search:false,creating:false});
+    if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='z'&&!/INPUT|TEXTAREA/.test((document.activeElement||{}).tagName||'')){e.preventDefault();comp.renderVals().undo();}
+  });
+  window.addEventListener('hashchange',()=>{const v=toView(location.hash.slice(1));if(views.includes(v)&&v!==comp.state.view)comp.setState({view:v});});
+  paint();
+  /* demo: no cloud, no Claude; saves only in this browser */
+}
+
+</script>
+</body>
+</html>

@@ -19,7 +19,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200;0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,200;1,6..72,300;1,6..72,400&family=Inter+Tight:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/base.css?v=de47292b">
 <link rel="stylesheet" href="css/map.css?v=cd27cc55">
-<link rel="stylesheet" href="css/home.css?v=7cc114df">
+<link rel="stylesheet" href="css/home.css?v=2bdb3010">
 </head>
 <body data-side="technology">
 <a class="skip" href="#content">Skip to content</a>
@@ -54,24 +54,47 @@
     <div class="wrap sec">
       <div class="sec-top">
         <div><h2 id="tech-h" class="music">Technology</h2></div>
-        <p>Things I’m building.</p>
+        <p>Products I’m building.</p>
       </div>
-      <ul class="tech-list">
-        <li class="tech-card">
-          <div class="tech-screen" aria-hidden="true"><span class="ts-bar"></span><span class="ts-msg ts-in">Where are you headed?</span><span class="ts-msg ts-out">Lisbon, five days</span><span class="ts-msg ts-in">Here’s a gentle first day.</span></div>
-          <span class="label tech-k">In progress · Web app</span>
-          <h3 class="tech-t">Travel Guide App</h3>
-          <p class="tech-s">A travel companion for older travellers in big cities.</p>
-          <span class="label tech-demo">Demo soon</span>
-        </li>
-        <li class="tech-card">
-          <div class="tech-screen ts-grid" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
-          <span class="label tech-k">In progress · Dashboard</span>
-          <h3 class="tech-t">O Esfero Armilar</h3>
-          <p class="tech-s">My own dashboard for projects, decisions and agents.</p>
-          <span class="label tech-demo">Demo soon</span>
-        </li>
-      </ul>
+
+      <article class="product" aria-labelledby="p-travel">
+        <div class="p-txt">
+          <span class="label p-k">In development · Web app</span>
+          <h3 id="p-travel" class="p-name">Travel Guide App</h3>
+          <p class="p-line">Big cities, one step at a time.</p>
+          <p class="p-for">A travel companion for older travellers.</p>
+          <ul class="p-feats">
+            <li><span class="p-n">01</span>Plans the day in a few taps</li>
+            <li><span class="p-n">02</span>Takes you there, step by step</li>
+            <li><span class="p-n">03</span>Reads the menu with you</li>
+          </ul>
+          <div class="p-cta"><a class="p-btn" href="demos/travel-guide.html" target="_blank" rel="noopener">See the screens ↗</a></div>
+        </div>
+        <div class="p-vis p-phones" aria-label="Travel Guide App screens: planning chat, the next stop, the menu" role="img">
+          <div class="p-phone"><iframe src="demos/travel-guide.html?s=plan" title="Planning chat" tabindex="-1" loading="lazy" scrolling="no"></iframe></div>
+          <div class="p-phone"><iframe src="demos/travel-guide.html?s=home" title="Up next" tabindex="-1" loading="lazy" scrolling="no"></iframe></div>
+          <div class="p-phone"><iframe src="demos/travel-guide.html?s=menu" title="Menu picks" tabindex="-1" loading="lazy" scrolling="no"></iframe></div>
+        </div>
+      </article>
+
+      <article class="product" aria-labelledby="p-oea">
+        <div class="p-txt">
+          <span class="label p-k">In development · Dashboard</span>
+          <h3 id="p-oea" class="p-name">O Esfero Armilar</h3>
+          <p class="p-line">Every project, one screen.</p>
+          <p class="p-for">My own dashboard for projects and the AI agents working on them.</p>
+          <ul class="p-feats">
+            <li><span class="p-n">01</span>Decisions first, each in one tap</li>
+            <li><span class="p-n">02</span>Agents report in daily</li>
+            <li><span class="p-n">03</span>Calendar, inbox and docs together</li>
+          </ul>
+          <div class="p-cta"><a class="p-btn" href="demos/o-esfero-armilar.html" target="_blank" rel="noopener">Open the demo ↗</a></div>
+        </div>
+        <div class="p-vis p-desk" aria-label="O Esfero Armilar: today’s decisions, to-dos and daily updates" role="img">
+          <div class="p-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="p-screen"><iframe src="demos/o-esfero-armilar.html" title="O Esfero Armilar demo" tabindex="-1" loading="lazy" scrolling="no"></iframe></div>
+        </div>
+      </article>
     </div>
   </section>
 </div>
@@ -385,6 +408,17 @@
     // Phones have no hover: roll once it scrolls into view.
     if (!matchMedia('(hover: hover)').matches && 'IntersectionObserver' in window) new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? play() : stop()), { threshold: .6 }).observe(r);
   });
+}
+</script>
+<script>
+// Product previews: draw each embedded screen at its real size, then scale it to fit its frame.
+{
+  const fit = () => document.querySelectorAll('.p-phone, .p-screen').forEach(box => {
+    const f = box.querySelector('iframe'), w = box.classList.contains('p-phone') ? 390 : 1440;
+    f.style.transform = 'scale(' + (box.clientWidth / w) + ')';
+  });
+  addEventListener('resize', fit); fit();
+  document.querySelectorAll('.switch button, [data-pick]').forEach(b => b.addEventListener('click', () => requestAnimationFrame(fit)));
 }
 </script>
 </body>
