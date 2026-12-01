@@ -7,14 +7,14 @@
 .zoom button:hover, .zoom button[aria-pressed="true"] { background: var(--paper); color: var(--ink); }
 .pin { position: absolute; width: 44px; height: 44px; margin: -22px 0 0 -22px; padding: 0; border: 0; background: transparent; pointer-events: none; display: flex; align-items: center; justify-content: center; }
 .pin i { display: block; width: 12px; height: 12px; border-radius: 50%; background: var(--paper); transition: width .35s ease, height .35s ease, background-color .35s ease, box-shadow .35s ease; }
-.pin.hot i { width: 16px; height: 16px; box-shadow: 0 0 0 8px rgba(241,238,231,.14); }
+.pin.hot i { width: 16px; height: 16px; box-shadow: 0 0 0 8px rgba(244,236,221,.14); }
 .pin-label { position: absolute; transform: translate(20px, -50%); padding: 5px 12px; border-radius: 999px; background: var(--paper); color: var(--ink); font-size: 13px; white-space: nowrap; pointer-events: none; opacity: 0; }
 .pin:focus-visible + .pin-label { opacity: 1; }
 @media (max-width: 700px) { .map { height: 380px; } }
 .map-cap { margin: 10px 0 0; font-size: 12px; color: #6B6F6C; } .map-cap a { border-bottom: 1px solid currentColor; }
 
 /* map: one dot per article, styled by kind */
-.pin[aria-pressed="true"] i { width: 16px; height: 16px; background: var(--paper); box-shadow: 0 0 0 8px rgba(241,238,231,.16); }
+.pin[aria-pressed="true"] i { width: 16px; height: 16px; background: var(--paper); box-shadow: 0 0 0 8px rgba(244,236,221,.16); }
 .pin.k-music::before { content: ""; position: absolute; width: 20px; height: 20px; box-sizing: border-box; border: 2px solid var(--cream); border-radius: 50%; transition: width .35s ease, height .35s ease; }
 .pin.k-music[aria-pressed="true"]::before, .pin.k-music.hot::before { width: 28px; height: 28px; }
 .pin.k-music:not(.k-been):not(.k-next) i { width: 0; height: 0; box-shadow: none; }
@@ -38,7 +38,7 @@
 .peek.show { opacity: 1; transform: translate(22px, -50%); pointer-events: auto; }
 .peek.left { transform: translate(calc(-100% - 22px), -50%) scale(.96); } .peek.left.show { transform: translate(calc(-100% - 22px), -50%); }
 .peek.below { transform: translate(-50%, 26px) scale(.96); } .peek.below.show { transform: translate(-50%, 26px); }
-.peek-imgs { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #DDD7CB; }
+.peek-imgs { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #E3D8C2; }
 .peek-imgs img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transform: scale(1.08); transition: opacity .6s ease, transform 2.6s ease; }
 .peek-imgs img.on { opacity: 1; transform: none; }
 .peek-dots { position: absolute; left: 10px; right: 10px; top: 10px; display: flex; gap: 3px; }
