@@ -17,8 +17,8 @@
   --cream: #EEE2C9;        /* warm cream highlight (score cards, buy panels, music marks) */
   --cream-ink: #2A2416;    /* text on cream (12:1) */
   --cream-soft: #6A5D45;   /* secondary text on cream (5:1) */
-  --oxide: #1C6E67;        /* turquoise, text on paper (5.2:1); on black only for dots/large type (3.2:1) */
-  --oxide-light: #4FC1B6;  /* turquoise, text and marks on black (8.9:1) */
+  --oxide: #5A6430;        /* olive, text on paper (5.4:1); on black only for dots/large type (3.1:1) */
+  --oxide-light: #A8B060;  /* olive, text and marks on black (8.4:1) */
 
   /* type: Newsreader display, Inter Tight for everything else, IBM Plex Mono once per page (.mono-keep) */
   --serif: 'Newsreader', Georgia, serif;

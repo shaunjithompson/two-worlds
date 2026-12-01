@@ -3,7 +3,7 @@
 /* VOICE: a travel magazine feature — quiet, photographic, generous air.
    IDEA: the printed photo essay: full-bleed opener, display title cut into the photo, numbered plates.
    PICTURE: Shaun's photographs, never cropped; the dot map as the one drawn figure.
-   COLOUR/TYPE: ink ground, paper type, cool cream and turquoise as the only accents; Newsreader, Inter Tight, Plex Mono.
+   COLOUR/TYPE: ink ground, paper type, warm cream and olive as the only accents; Newsreader, Inter Tight, Plex Mono.
    LAYOUT: one calm column up to 1240px; plates alternate wide, offset and paired. */
 * { min-width: 0; }
 html { scroll-behavior: smooth; }
@@ -69,8 +69,8 @@ h1 em { font-style: italic; font-weight: 200; }
 .city { font-size: clamp(13px, 1.5vw, 16px); line-height: 1.25; color: var(--paper); transform: translate(12px, -50%); }
 .city.left { transform: translate(calc(-100% - 12px), -50%); }
 .city.ctx { color: var(--mute); }
-.pin { position: absolute; width: 16px; height: 16px; margin: -8px 0 0 -8px; border-radius: 50%; background: var(--oxide-light); box-shadow: 0 0 0 clamp(4px, 0.8vw, 9px) rgba(79,193,182,.25); }
-@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(79,193,182,.4); } 100% { box-shadow: 0 0 0 20px rgba(79,193,182,0); } }
+.pin { position: absolute; width: 16px; height: 16px; margin: -8px 0 0 -8px; border-radius: 50%; background: var(--oxide-light); box-shadow: 0 0 0 clamp(4px, 0.8vw, 9px) rgba(168,176,96,.25); }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(168,176,96,.4); } 100% { box-shadow: 0 0 0 20px rgba(168,176,96,0); } }
 .pin::after { content: ''; position: absolute; inset: 0; border-radius: 50%; animation: pulse 2.2s ease-out 3; }
 .pin-label { transform: translate(18px, -150%); padding: 4px 11px; border-radius: 999px; background: var(--paper); color: var(--ink); font-size: clamp(11px, 1.2vw, 13px); }
 .map-note { margin: 14px 0 0; font-family: var(--sans); font-size: 11px; line-height: 1.6; color: var(--mute); }
@@ -139,7 +139,7 @@ h1 em { font-style: italic; font-weight: 200; }
 .stopdot::before { content: ''; position: absolute; inset: -18px; border-radius: 50%; }
 .dot.stopdot:hover, .dot.stopdot:focus-visible { background: var(--oxide-light); }
 .dot.stopdot.on { background: var(--oxide-light); }
-.pin.stopdot.on { box-shadow: 0 0 0 14px rgba(79,193,182,.28); }
+.pin.stopdot.on { box-shadow: 0 0 0 14px rgba(168,176,96,.28); }
 .dot.capital { width: 15px; height: 15px; margin: -7.5px 0 0 -7.5px; background: radial-gradient(circle, var(--paper) 30%, #121417 34%); border: 2px solid var(--paper); }
 .dot.capital.on, .dot.capital:hover, .dot.capital:focus-visible { background: radial-gradient(circle, var(--oxide-light) 30%, #121417 34%); border-color: var(--oxide-light); }
 .city.cap { font-size: clamp(15px, 1.8vw, 19px); font-weight: 500; color: var(--paper); }
@@ -215,7 +215,7 @@ h1 em { font-style: italic; font-weight: 200; }
 .chapter .go { grid-column: 3; grid-row: 1 / span 2; align-self: center; color: var(--mute); white-space: nowrap; }
 .chapter a.go { color: var(--oxide-light); text-decoration: none; }
 .chapter.open h3 { font-style: italic; color: #8A8780; }
-.chapter:target { background: linear-gradient(to right, rgba(79,193,182,.08), transparent 60%); }
+.chapter:target { background: linear-gradient(to right, rgba(168,176,96,.08), transparent 60%); }
 @media (max-width: 560px) { .chapter { grid-template-columns: 36px minmax(0, 1fr); } .chapter .go { grid-column: 2; grid-row: auto; } }
 /* Paper theme (body class "paper"): black and paper swapped, for journey summary pages. */
 body.paper { background: var(--paper); color: #1C1F21; }
@@ -231,7 +231,7 @@ body.paper { background: var(--paper); color: #1C1F21; }
 .paper .deck, .paper .chapters ol, .paper .chapter, .paper .fb, .paper .fine { border-color: #DED2BC; }
 .paper .facts dt, .paper .sec-head .mono, .paper .chapter .meta, .paper .chapter .native, .paper .leg .mono, .paper .more .mono, .paper .fb .intro, .paper .fb label, .paper .fine, .paper .fb .status { color: var(--ink-soft); }
 .paper .chapter .num { color: #A4A8AD; }
-.paper .chapter:target { background: linear-gradient(to right, rgba(28,110,103,.08), transparent 60%); }
+.paper .chapter:target { background: linear-gradient(to right, rgba(90,100,48,.08), transparent 60%); }
 .paper .map-card { background: var(--paper-2); border-color: #DED2BC; }
 .paper .map > img { opacity: .22; }
 .paper .home-land { filter: none; opacity: .7; }
