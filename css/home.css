@@ -187,6 +187,11 @@ h2.travel { margin: 0; font-weight: 600; font-size: clamp(72px, 11vw, 168px); li
 
 /* footer */
 footer { padding-top: 96px; padding-bottom: 48px; border-top: 1px solid var(--rule); }
+footer .foot-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 32px 48px; }
+footer .foot-cols h2 { margin: 0 0 12px; font-size: 13px; color: var(--mute); font-weight: 500; }
+footer .foot-cols p, footer .foot-cols ul { margin: 0; padding: 0; list-style: none; font-size: 17px; line-height: 1.6; }
+footer .foot-cols a { display: inline-block; min-height: 44px; line-height: 44px; }
+footer .foot-cols a:hover { color: var(--oxide-light); }
 footer .me { margin: 0; max-width: 820px; font-family: var(--serif); font-weight: 300; font-size: clamp(30px, 3.6vw, 48px); line-height: 1.15; letter-spacing: -.02em; }
 footer .fine { margin-top: 72px; padding-top: 20px; border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; font-size: 14px; color: var(--mute); }
 .ink-soft { color: var(--ink-soft); } .mute { color: var(--mute); } .k-light { color: var(--oxide-light); }
