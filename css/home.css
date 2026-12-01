@@ -86,7 +86,7 @@ h2.travel { margin: 0; font-weight: 600; font-size: clamp(72px, 11vw, 168px); li
 .prog .y { font-family: var(--sans); font-size: 13px; color: var(--soft); }
 .prog .row2 { margin-top: 10px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 32px; }
 .prog .ab { flex: 1 1 480px; color: var(--mute); max-width: 64ch; }
-.prog .ln { display: flex; gap: 20px; font-size: 14px; color: var(--indigo-light); opacity: .55; transition: opacity .5s ease; }
+.prog .ln { display: flex; gap: 20px; font-size: 14px; color: var(--cream); opacity: .55; transition: opacity .5s ease; }
 .prog li:hover .ln, .prog li:focus-within .ln, .prog li.lit .ln { opacity: 1; }
 .prog .ln a { padding: 10px 0; }
 
@@ -120,7 +120,7 @@ h2.travel { margin: 0; font-weight: 600; font-size: clamp(72px, 11vw, 168px); li
 .atlas-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .atlas-card .shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(12,13,15,.92) 0%, rgba(12,13,15,.55) 45%, rgba(12,13,15,0) 75%); }
 .atlas-card .in { position: relative; height: 100%; padding: 44px; display: flex; flex-direction: column; justify-content: space-between; max-width: 560px; }
-.atlas-card .k { color: var(--indigo-light); }
+.atlas-card .k { color: var(--cream); }
 .atlas-card .h { font-family: var(--serif); font-weight: 300; font-size: clamp(30px, 3.4vw, 48px); line-height: 1.05; }
 .paper .atlas-card:hover { color: var(--paper); }
 

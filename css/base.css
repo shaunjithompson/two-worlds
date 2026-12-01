@@ -14,9 +14,9 @@
   --ink-soft: #4F5350;     /* secondary text on paper (6.8:1) */
 
   /* accents */
-  --indigo: #21364F;       /* Japanese indigo highlight */
-  --indigo-deep: #1A2C40;
-  --indigo-light: #8FA6C2; /* indigo for text on black (7.8:1) */
+  --cream: #E6E6DC;        /* cool cream highlight (score cards, buy panels, music marks) */
+  --cream-ink: #1E2118;    /* text on cream (14.6:1) */
+  --cream-soft: #55594C;   /* secondary text on cream (6.1:1) */
   --oxide: #1C6E67;        /* turquoise, text on paper (5.2:1); on black only for dots/large type (3.2:1) */
   --oxide-light: #4FC1B6;  /* turquoise, text and marks on black (8.9:1) */
 

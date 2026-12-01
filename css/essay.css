@@ -3,7 +3,7 @@
 /* VOICE: a travel magazine feature — quiet, photographic, generous air.
    IDEA: the printed photo essay: full-bleed opener, display title cut into the photo, numbered plates.
    PICTURE: Shaun's photographs, never cropped; the dot map as the one drawn figure.
-   COLOUR/TYPE: ink ground, paper type, Japanese indigo and oxide as the only accents; Newsreader, Inter Tight, Plex Mono.
+   COLOUR/TYPE: ink ground, paper type, cool cream and turquoise as the only accents; Newsreader, Inter Tight, Plex Mono.
    LAYOUT: one calm column up to 1240px; plates alternate wide, offset and paired. */
 * { min-width: 0; }
 html { scroll-behavior: smooth; }
@@ -65,7 +65,7 @@ h1 em { font-style: italic; font-weight: 200; }
 .country { transform: translate(-50%, -50%); font-size: clamp(12px, 1.3vw, 15px); letter-spacing: .04em; color: #8A8F96; }
 .sea { transform: translate(-50%, -50%); text-align: center; line-height: 1.05; font-family: var(--serif); font-style: italic; font-size: clamp(14px, 1.7vw, 20px); color: #7D848C; }
 .dot { position: absolute; width: 9px; height: 9px; margin: -4.5px 0 0 -4.5px; border-radius: 50%; background: var(--paper); }
-.dot.ctx { background: #121417; border: 1.5px solid var(--indigo-light); }
+.dot.ctx { background: #121417; border: 1.5px solid var(--cream); }
 .city { font-size: clamp(13px, 1.5vw, 16px); line-height: 1.25; color: var(--paper); transform: translate(12px, -50%); }
 .city.left { transform: translate(calc(-100% - 12px), -50%); }
 .city.ctx { color: var(--mute); }
@@ -121,12 +121,13 @@ h1 em { font-style: italic; font-weight: 200; }
 .js .reveal.in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .march, .pin::after { animation: none; } .js .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
 .score-wrap { padding-top: clamp(110px, 14vw, 190px); }
-.score { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 28px 48px; align-items: end; padding: clamp(28px, 4vw, 52px); background: var(--indigo); }
+.score { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 28px 48px; align-items: end; padding: clamp(28px, 4vw, 52px); background: var(--cream); color: var(--cream-ink); }
 @media (max-width: 640px) { .score { grid-template-columns: minmax(0, 1fr); } }
-.score .label { margin: 0; color: #C9D3E0; }
+.score .label { margin: 0; color: var(--cream-soft); }
 .score h3 { margin: 14px 0 10px; font-family: var(--serif); font-weight: 300; font-style: italic; font-size: clamp(32px, 4.2vw, 56px); line-height: 1.02; letter-spacing: -0.01em; }
 .score h3 a { text-decoration: none; }
-.score p { margin: 0; color: #C9D3E0; }
+.score p { margin: 0; color: var(--cream-soft); }
+.score .btn { background: var(--cream-ink); color: var(--paper); } .score .btn:hover { background: #000; color: var(--oxide-light); }
 .btn { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 24px; border-radius: 999px; background: var(--paper); color: #111214; text-decoration: none; font-family: var(--sans); font-size: 12px; letter-spacing: .02em; white-space: nowrap; justify-self: start; }
 .btn:hover { background: #fff; color: var(--oxide); }
 .leg { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; padding-top: 72px; padding-bottom: 96px; }
@@ -193,7 +194,7 @@ h1 em { font-style: italic; font-weight: 200; }
 .more .mono { color: var(--mute); font-size: 11px; }
 .more .serif { font-size: 24px; font-weight: 300; }
 .context { margin-top: 72px; margin-bottom: 8px; max-width: 760px; border-top: 1px solid #3A3E43; border-bottom: 1px solid #3A3E43; padding-top: 28px; padding-bottom: 28px; }
-.context .mono { margin: 0 0 8px; font-size: 12px; color: var(--indigo-light); }
+.context .mono { margin: 0 0 8px; font-size: 12px; color: var(--cream); }
 .context h3 { margin: 0 0 14px; font-family: var(--serif); font-weight: 400; font-size: clamp(24px, 2.6vw, 32px); line-height: 1.15; }
 .context p:not(.mono) { margin: 0 0 12px; font-size: 16px; line-height: 1.6; color: var(--soft); max-width: 64ch; }
 .soon { font-size: .6em; color: var(--mute); white-space: nowrap; }
@@ -252,3 +253,5 @@ body.paper { background: var(--paper); color: #1C1F21; }
 .deck .intro-more { margin: 18px 0 0; max-width: 46ch; font-size: var(--fs-lead); line-height: 1.6; color: var(--soft); }
 .paper .intro-more { color: var(--ink-soft); }
 .paper .cover { object-position: 50% 96%; }
+.score h3, .score h3 a { color: var(--cream-ink); }
+.score .score-cover { box-shadow: 0 10px 24px rgba(30,33,24,.28); }

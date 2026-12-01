@@ -22,8 +22,8 @@
   var U = 26 / 3, LON0 = -180, LAT0 = 84, LAT1 = -58;
   var MAP_W = 360 * U, MAP_H = (LAT0 - LAT1) * U;
   function project(lon, lat) { return { x: (lon - LON0) * U, y: (LAT0 - lat) * U }; }
-  // Colours on the dark stage: resting dots, pointer glow (oxide) and the one-off ring (pale indigo).
-  var DOT = [62, 66, 71], GLOW = [79, 193, 182], RING = [143, 166, 194];
+  // Colours on the dark stage: resting dots, pointer glow (oxide) and the one-off ring (cream).
+  var DOT = [62, 66, 71], GLOW = [79, 193, 182], RING = [230, 230, 220];
   var PULSE_MS = 2200, PULSE_R = 300;
   var ICON_EXPAND = '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:block;margin:auto"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
   var ICON_COLLAPSE = '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:block;margin:auto"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>';
