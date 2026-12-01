@@ -214,3 +214,13 @@ footer .fine { margin-top: 72px; padding-top: 20px; border-top: 1px solid var(--
 .tech-t { margin: 0; font-family: var(--serif); font-weight: 400; font-size: 36px; line-height: 1.05; }
 .tech-s { margin: 0; color: var(--mute); }
 .tech-demo { margin-top: 8px; color: var(--mute-2); }
+
+/* phones: less empty space around the sides */
+@media (max-width: 640px) {
+  .sec { padding-top: 64px; padding-bottom: 72px; }
+  .tech-list { margin-top: 40px; gap: 16px; }
+  .tech-screen { height: 200px; padding: 20px; }
+  .tech-card > :not(.tech-screen) { margin-left: 20px; margin-right: 20px; }
+  .tech-t { font-size: 30px; }
+  footer { padding-top: 56px; }
+}
