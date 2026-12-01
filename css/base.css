@@ -4,8 +4,8 @@
   /* ground and text */
   --ink: #0C0D0F;          /* black ground */
   --ink-2: #15171A;        /* raised panel on black */
-  --paper: #F1EEE7;        /* text on black; paper ground */
-  --paper-2: #E7E2D7;      /* raised panel on paper */
+  --paper: #F4ECDD;        /* warm cream: text on black; paper ground (16.6:1) */
+  --paper-2: #EADFC9;      /* raised panel on paper */
   --line: #23262A;         /* hairline on black */
   --rule: #2A2D31;         /* divider on black */
   --mute: #A4A8AD;         /* secondary text on black (8.1:1) */
@@ -14,11 +14,11 @@
   --ink-soft: #4F5350;     /* secondary text on paper (6.8:1) */
 
   /* accents */
-  --indigo: #21364F;       /* Japanese indigo highlight */
-  --indigo-deep: #1A2C40;
-  --indigo-light: #8FA6C2; /* indigo for text on black (7.8:1) */
-  --oxide: #1C6E67;        /* turquoise, text on paper (5.2:1); on black only for dots/large type (3.2:1) */
-  --oxide-light: #4FC1B6;  /* turquoise, text and marks on black (8.9:1) */
+  --cream: #EEE2C9;        /* warm cream highlight (score cards, buy panels, music marks) */
+  --cream-ink: #2A2416;    /* text on cream (12:1) */
+  --cream-soft: #6A5D45;   /* secondary text on cream (5:1) */
+  --oxide: #5A6430;        /* olive, text on paper (5.4:1); on black only for dots/large type (3.1:1) */
+  --oxide-light: #A8B060;  /* olive, text and marks on black (8.4:1) */
 
   /* type: Newsreader display, Inter Tight for everything else, IBM Plex Mono once per page (.mono-keep) */
   --serif: 'Newsreader', Georgia, serif;
