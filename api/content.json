@@ -1,0 +1,1017 @@
+{
+ "site": "https://shaunjithompson.com/",
+ "name": "Shaun Ji-Thompson",
+ "feed": "https://shaunjithompson.com/feed.xml",
+ "about": "Composer for wind band, overland traveller and product founder, based in Sydney.",
+ "contact": {
+  "email": "shaunjithompson@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/shaun-ji-thompson/"
+ },
+ "journeys": [
+  {
+   "id": "turkmenistan-2015",
+   "country": "Turkmenistan",
+   "title": "Turkmenistan, from Dashoguz to Ashgabat",
+   "travelled": "2015-07",
+   "published": "2026-11-24",
+   "leg": "Khiva to Mashhad",
+   "summary": "Photos from Turkmenistan at the end of July 2015. A transit visa let me travel on my own, but only through two cities: Dashoguz, near the Uzbek border, and Ashgabat.",
+   "url": "https://shaunjithompson.com/turkmenistan-2015.html",
+   "cover": "https://shaunjithompson.com/assets/ashgabat-cover.jpg",
+   "stops": [
+    {
+     "place": "Dashoguz",
+     "nativeName": "Daşoguz",
+     "country": "Turkmenistan",
+     "date": "2015-07-31",
+     "caption": "Dashoguz, the first town over the border from Uzbekistan. From here the road runs south across the Karakum Desert to Ashgabat.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/dashoguz-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/dashoguz-01-480.webp",
+       "alt": "A gilded statue on a pedestal in front of a white colonnade and a tall flagpole, a child pushing a pram across the square",
+       "date": "2015-07-31"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/dashoguz-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/dashoguz-02-480.webp",
+       "alt": "A tree-lined avenue with lit street lamps leading to a gold monument and a domed white building",
+       "date": "2015-07-31"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/dashoguz-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/dashoguz-03-480.webp",
+       "alt": "A large white building outlined in gold lights, its centre shaped like an open book, a car and a cyclist on the road in front",
+       "date": "2015-07-31"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/dashoguz-04.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/dashoguz-04-480.webp",
+       "alt": "A waiting room with metal bench seats and a row of computers along the wall, people seated with their backs to the camera",
+       "date": "2015-07-31"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/dashoguz-05.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/dashoguz-05-480.webp",
+       "alt": "The white railway station in Dashoguz, a portrait of President Berdimuhamedow above the entrance under the gold letters of 'Wokzal'",
+       "date": "2015-07-31"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/dashoguz-06.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/dashoguz-06-480.webp",
+       "alt": "A police officer and another man beside a blue roadside building in the desert, seen through a car windscreen",
+       "date": "2015-07-31"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/dashoguz-07.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/dashoguz-07-480.webp",
+       "alt": "A corrugated-iron shelter on bare ground in the Karakum Desert, scrub and low dunes behind",
+       "date": "2015-07-31"
+      }
+     ]
+    },
+    {
+     "place": "Ashgabat",
+     "nativeName": "Aşgabat",
+     "country": "Turkmenistan",
+     "date": "2015-08-01",
+     "caption": "Ashgabat, the capital, under the Kopet Dag. The herbs in the bazaar are labelled in Russian and Turkmen. From here, south over the mountains to Mashhad.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/ashgabat-04.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/ashgabat-04-480.webp",
+       "alt": "A bazaar stall of dried herbs, flowers and berries in wooden trays, handwritten labels in Russian and Turkmen, the seller behind",
+       "date": "2015-08-01"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/ashgabat-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/ashgabat-01-480.webp",
+       "alt": "Traffic on a wide avenue in Ashgabat, white apartment blocks and the Kopet Dag mountains ahead, seen from a car",
+       "date": "2015-08-01"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/ashgabat-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/ashgabat-02-480.webp",
+       "alt": "Turkmen newspapers on a glass table, each front page with a photograph of President Berdimuhamedow, beside a tourism magazine",
+       "date": "2015-08-01"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/ashgabat-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/ashgabat-03-480.webp",
+       "alt": "A supermarket aisle in Ashgabat, staff restocking an open fridge of butter and cheese, a red crate in the middle",
+       "date": "2015-08-01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "armenia-2015",
+   "country": "Armenia",
+   "title": "Armenia, to the shores of Lake Sevan",
+   "travelled": "2015-08",
+   "published": "2026-11-16",
+   "leg": "Tabriz to Tbilisi",
+   "summary": "Photos from Armenia in August 2015, looked at again ten years on: Kapan and Goris in the south, Lake Sevan, and Yerevan.",
+   "url": "https://shaunjithompson.com/armenia-2015.html",
+   "cover": "https://shaunjithompson.com/assets/sevan-sunset.jpg",
+   "score": {
+    "title": "À la côte de la mer de Gegham",
+    "url": "https://shaunjithompson.com/a-la-cote-de-la-mer-de-gegham.html"
+   },
+   "stops": [
+    {
+     "place": "Kapan",
+     "nativeName": "Կապան",
+     "country": "Armenia",
+     "date": "2015-08-13",
+     "caption": "Kapan, the main town of Syunik in southern Armenia, in the Voghji valley below Mount Khustup.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/kapan-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/kapan-01-480.webp",
+       "alt": "The Voghji river running through Kapan beneath a building that spans it, forested ridges behind",
+       "date": "2015-08-13"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/kapan-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/kapan-02-480.webp",
+       "alt": "A huge stone equestrian monument above the road, a white Lada driving past",
+       "date": "2015-08-13"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/kapan-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/kapan-03-480.webp",
+       "alt": "A hand-painted shop sign in Armenian script hanging from a stone wall",
+       "date": "2015-08-13"
+      }
+     ]
+    },
+    {
+     "place": "Goris",
+     "nativeName": "Գորիս",
+     "country": "Armenia",
+     "date": "2015-08-13",
+     "caption": "Goris, in the south of Armenia. Its Soviet-era square sits under the rock pinnacles and old cave dwellings of Old Goris.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/goris-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/goris-01-480.webp",
+       "alt": "Cliffs riddled with cave dwellings rising above the end of a Goris street",
+       "date": "2015-08-13"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/goris-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/goris-02-480.webp",
+       "alt": "The main square of Goris with ornate lamp posts, under a peak of rock pinnacles",
+       "date": "2015-08-13"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/goris-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/goris-03-480.webp",
+       "alt": "A stone doorway under a sign reading House of Veterans in Armenian and Russian, with a hammer and sickle",
+       "date": "2015-08-13"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/goris.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/goris-480.webp",
+       "alt": "A boy walks past the arched stone war-memorial fountain, its frieze carved with Armenian lettering",
+       "date": "2015-08-14"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/goris-04.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/goris-04-480.webp",
+       "alt": "A row of patched garages with rusting roofs under walnut trees",
+       "date": "2015-08-13"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/goris-05.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/goris-05-480.webp",
+       "alt": "A statue between two columns on a square, parked cars in front and mountains behind",
+       "date": "2015-08-13"
+      }
+     ]
+    },
+    {
+     "place": "Lake Sevan",
+     "nativeName": "Սևանա լիճ",
+     "country": "Armenia",
+     "date": "2015-08-16",
+     "caption": "Sevanavank, above Lake Sevan. The lake later became the subject of my score.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/sevanavank.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/sevanavank-480.webp",
+       "alt": "Sevanavank's church above Lake Sevan in evening light",
+       "date": "2015-08-16"
+      }
+     ]
+    },
+    {
+     "place": "Yerevan",
+     "nativeName": "Երևան",
+     "country": "Armenia",
+     "date": "2015-08-16",
+     "caption": "Yerevan, with Ararat to the south on a clear morning. From here the road went north to Tbilisi.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/yer-07.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/yer-07-480.webp",
+       "alt": "People sitting on a stone parapet at the top of the Cascade, looking over Yerevan to the twin peaks of Ararat",
+       "date": "2015-08-18"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/yer-00.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/yer-00-480.webp",
+       "alt": "An overgrown Soviet-era terraced fountain park with bronze figures and three arches",
+       "date": "2015-08-16"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/yer-08.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/yer-08-480.webp",
+       "alt": "Armenian flags on a row of poles against a clear sky, apartment blocks beyond",
+       "date": "2015-08-16"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/yer-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/yer-01-480.webp",
+       "alt": "A seated bronze statue before the colonnaded Opera House",
+       "date": "2015-08-17"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/yer-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/yer-03-480.webp",
+       "alt": "A wide avenue of pink-stone apartment blocks under a genocide-centenary billboard, a yellow bus in traffic",
+       "date": "2015-08-17"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/yer-04.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/yer-04-480.webp",
+       "alt": "A carved orange stone frieze of musicians and poets on a building beneath a sweeping roof",
+       "date": "2015-08-17"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/yer-05.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/yer-05-480.webp",
+       "alt": "Visitors beside the eternal flame inside the ring of leaning basalt slabs at Tsitsernakaberd",
+       "date": "2015-08-17"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/yer-09.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/yer-09-480.webp",
+       "alt": "Butternut squashes with prices written on them in marker, stacked on a market stall",
+       "date": "2015-08-17"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/yer-06.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/yer-06-480.webp",
+       "alt": "A boy riding a wave board past the fan-shaped stone fountains of the Cascade",
+       "date": "2015-08-18"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "georgia-2015",
+   "country": "Georgia",
+   "title": "Georgia, from Tbilisi to the Black Sea",
+   "travelled": "2015-08",
+   "published": "2026-11-16",
+   "leg": "Yerevan to Trabzon",
+   "summary": "Photos from Georgia in August 2015: Tbilisi, Gori, then west to Batumi on the Black Sea, before crossing into Turkey for Trabzon.",
+   "url": "https://shaunjithompson.com/georgia-2015.html",
+   "cover": "https://shaunjithompson.com/assets/tbilisi-cover.jpg",
+   "score": {
+    "title": "Overture “Beyond the Darial Pass”",
+    "url": "https://shaunjithompson.com/beyond-the-darial-pass.html"
+   },
+   "stops": [
+    {
+     "place": "Tbilisi",
+     "nativeName": "თბილისი",
+     "country": "Georgia",
+     "date": "2015-08-19",
+     "caption": "Tbilisi, on the Mtkvari river. Brick houses with iron balconies on the streets, wooden galleries round the courtyards behind them.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/tbilisi-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/tbilisi-01-480.webp",
+       "alt": "A row of brick houses with wrought-iron balconies and a satellite dish, trees to the right",
+       "date": "2015-08-19"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/tbilisi-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/tbilisi-02-480.webp",
+       "alt": "A workshop doorway in a peeling wall, a hand-painted list of repairs in red Georgian script beside it",
+       "date": "2015-08-19"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/tbilisi-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/tbilisi-03-480.webp",
+       "alt": "A vaulted stone arcade, blank canvases and paints laid out on the steps",
+       "date": "2015-08-20"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/tbilisi-04.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/tbilisi-04-480.webp",
+       "alt": "A painter at an easel between stone columns, paintings for sale propped along the steps",
+       "date": "2015-08-20"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/tbilisi-05.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/tbilisi-05-480.webp",
+       "alt": "Crates of black grapes and plums, lined with Georgian newspaper",
+       "date": "2015-08-21"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/tbilisi-06.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/tbilisi-06-480.webp",
+       "alt": "Weathered wooden galleries and brick walls around a Tbilisi courtyard",
+       "date": "2015-08-21"
+      }
+     ]
+    },
+    {
+     "place": "Gori",
+     "nativeName": "გორი",
+     "country": "Georgia",
+     "date": "2015-08-22",
+     "caption": "Gori, on the plain of Shida Kartli. Stalin was born here; the house he grew up in and his railway carriage stand in the museum grounds.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/gori-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/gori-01-480.webp",
+       "alt": "The wooden door and window of Stalin's childhood house, a Russian plaque naming it a house-museum",
+       "date": "2015-08-22"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/gori-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/gori-02-480.webp",
+       "alt": "The green side of a Soviet railway carriage, the USSR emblem between curtained windows",
+       "date": "2015-08-22"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/gori-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/gori-03-480.webp",
+       "alt": "A road sign in Georgian and English pointing left to Gori and right to Sveneti, poplars behind",
+       "date": "2015-08-22"
+      }
+     ]
+    },
+    {
+     "place": "Batumi",
+     "nativeName": "ბათუმი",
+     "country": "Georgia",
+     "date": "2015-08-23",
+     "caption": "Batumi, on the Black Sea a few kilometres from the Turkish border. Low pastel streets in the old town, Soviet blocks behind, a pebble beach in front.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/batumi-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/batumi-01-480.webp",
+       "alt": "A pebble beach with umbrellas and sun loungers along a flat blue Black Sea",
+       "date": "2015-08-23"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/batumi-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/batumi-02-480.webp",
+       "alt": "A cobbled old-town street of pink houses leading to the Alphabetic Tower",
+       "date": "2015-08-23"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/batumi-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/batumi-03-480.webp",
+       "alt": "Three Soviet apartment blocks with blue and green balconies under a mackerel sky",
+       "date": "2015-08-24"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iran-2015",
+   "country": "Iran",
+   "title": "Iran, from Mashhad to Tabriz",
+   "travelled": "2015-08",
+   "published": "2026-11-18",
+   "leg": "Ashgabat to Kapan",
+   "summary": "Photos from Iran in August 2015, on the overland route from Turkmenistan to Armenia: Mashhad, three days walking in Golestan, Tehran and Tabriz.",
+   "url": "https://shaunjithompson.com/iran-2015.html",
+   "cover": "https://shaunjithompson.com/assets/tehran-cover.jpg",
+   "stops": [
+    {
+     "place": "Mashhad",
+     "nativeName": "مشهد",
+     "country": "Iran",
+     "date": "2015-08-02",
+     "caption": "Over the border from Ashgabat and down to Mashhad by bus; the driver poured me a glass of tea on the way. Mashhad grew up around the shrine of Imam Reza.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/mashhad-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/mashhad-01-480.webp",
+       "alt": "A glass of tea held up in front of a bus windscreen, the driver holding a tin of sugar cubes",
+       "date": "2015-08-02"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/mashhad-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/mashhad-02-480.webp",
+       "alt": "Tiled arcades of the Imam Reza shrine in Mashhad, pilgrims crossing the marble courtyard",
+       "date": "2015-08-03"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/mashhad-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/mashhad-03-480.webp",
+       "alt": "Round and long flatbreads hanging in a Mashhad bakery window, a baker behind",
+       "date": "2015-08-03"
+      }
+     ]
+    },
+    {
+     "place": "Golestan",
+     "nativeName": "گلستان",
+     "country": "Iran",
+     "date": "2015-08-05",
+     "caption": "In Mashhad a hiking group from Golestan asked me to walk with them: three days from Aliabad-e Katul, through beech forest above the village of Mahian and over the ridge to the Semnan border, down to a waterfall.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/golestan-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/golestan-01-480.webp",
+       "alt": "A horse grazing on a rocky slope above forested valleys",
+       "date": "2015-08-06"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/golestan-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/golestan-02-480.webp",
+       "alt": "Saffron chicken kebab pulled off a flat skewer into bread",
+       "date": "2015-08-05"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/golestan-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/golestan-03-480.webp",
+       "alt": "A mud-and-timber house and an old blue pickup in Mahian",
+       "date": "2015-08-05"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/golestan-04.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/golestan-04-480.webp",
+       "alt": "Sheep grazing above the village of Mahian at dusk",
+       "date": "2015-08-05"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/golestan-05.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/golestan-05-480.webp",
+       "alt": "A dead tree on a dry upland slope, forested hills behind",
+       "date": "2015-08-06"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/golestan-06.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/golestan-06-480.webp",
+       "alt": "Low sun through beech trunks",
+       "date": "2015-08-06"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/golestan-07.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/golestan-07-480.webp",
+       "alt": "A waterfall dropping down a limestone cliff into a pool, forest around it",
+       "date": "2015-08-07"
+      }
+     ]
+    },
+    {
+     "place": "Tehran",
+     "nativeName": "تهران",
+     "country": "Iran",
+     "date": "2015-08-09",
+     "caption": "Tehran, under the Alborz. The Grand Bazaar is sorted by trade; my host took me up to Meygun, a mountain village an hour north of the city.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/tehran-04.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/tehran-04-480.webp",
+       "alt": "A woman in a patterned headscarf walking past blue Persian calligraphy painted on a pink wall",
+       "date": "2015-08-09"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/tehran-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/tehran-01-480.webp",
+       "alt": "Expressway traffic and apartment blocks with the Alborz mountains behind",
+       "date": "2015-08-09"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/tehran-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/tehran-02-480.webp",
+       "alt": "A covered lane of the Tehran Grand Bazaar, tiled shop signs over a shoe shop",
+       "date": "2015-08-09"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/tehran-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/tehran-03-480.webp",
+       "alt": "Villas and building frames in a valley among bare mountains at Meygun",
+       "date": "2015-08-11"
+      }
+     ]
+    },
+    {
+     "place": "Tabriz",
+     "nativeName": "تبریز",
+     "country": "Iran",
+     "date": "2015-08-12",
+     "caption": "Tabriz, the last city before the border, with its brick-vaulted bazaar. Then north to Jolfa and east along the Aras into Armenia.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/tabriz-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/tabriz-01-480.webp",
+       "alt": "A shop wall of framed woven carpet pictures of flowers and a mosque",
+       "date": "2015-08-12"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/tabriz-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/tabriz-02-480.webp",
+       "alt": "A man in a white shirt walking past a parked bicycle and an arched doorway",
+       "date": "2015-08-12"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/tabriz-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/tabriz-03-480.webp",
+       "alt": "A brick-vaulted lane of the Tabriz bazaar hung with coloured lanterns, a man carrying shopping",
+       "date": "2015-08-12"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/tabriz-04.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/tabriz-04-480.webp",
+       "alt": "An empty road crossing a dry plain towards mountains",
+       "date": "2015-08-12"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "portugal-2015",
+   "country": "Portugal",
+   "title": "Portugal, from the Douro to Cabo da Roca",
+   "travelled": "2015-12",
+   "published": "2026-11-17",
+   "leg": "Santiago de Compostela to Lisbon, the last stretch from Singapore",
+   "summary": "Photos from Portugal in December 2015: Porto, Aveiro and Lisbon, then out past Cascais to Cabo da Roca. In from Santiago de Compostela; the last stop on the overland leg from Singapore.",
+   "url": "https://shaunjithompson.com/portugal-2015.html",
+   "cover": "https://shaunjithompson.com/assets/portugal-cover.jpg",
+   "score": {
+    "title": "O Mar Novo: «As Vagas de Nazaré»",
+    "url": "https://shaunjithompson.com/o-mar-novo.html"
+   },
+   "stops": [
+    {
+     "place": "Porto",
+     "country": "Portugal",
+     "date": "2015-12-01",
+     "caption": "Porto, on the Douro near its mouth, the first stop after crossing from Galicia. Houses stack up the hill from the Ribeira; São Bento station is in the centre.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/porto-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/porto-03-480.webp",
+       "alt": "Tall houses with iron balconies and laundry hanging out, a corrugated-iron wall and tiled roofs behind",
+       "date": "2015-12-01"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/porto-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/porto-02-480.webp",
+       "alt": "The clock and mansard roof of São Bento station against a clear sky",
+       "date": "2015-12-01"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/porto-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/porto-01-480.webp",
+       "alt": "A francesinha: melted cheese over the sandwich, two sausages on top, in a dish of orange sauce",
+       "date": "2015-12-01"
+      }
+     ]
+    },
+    {
+     "place": "Aveiro",
+     "country": "Portugal",
+     "date": "2015-12-01",
+     "caption": "Aveiro, on the lagoon of the Ria de Aveiro. Canals through the centre with painted moliceiro boats, once used to gather seaweed; Art Nouveau fronts along the main canal; salt marsh at the edge of town.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/aveiro-04.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/aveiro-04-480.webp",
+       "alt": "Moliceiro boats moored on the central canal, Art Nouveau and tiled buildings along the quay",
+       "date": "2015-12-01"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/aveiro-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/aveiro-03-480.webp",
+       "alt": "A pão de ló sponge cake in a shop window, priced at 3.50 euros, custard tarts beside it",
+       "date": "2015-12-01"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/aveiro-05.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/aveiro-05-480.webp",
+       "alt": "A red parking meter marked Aveiro 250 in front of tiled houses",
+       "date": "2015-12-01"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/aveiro-06.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/aveiro-06-480.webp",
+       "alt": "A small white hut on the salt marsh, reflected in still water",
+       "date": "2015-12-02"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/aveiro-07.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/aveiro-07-480.webp",
+       "alt": "A painted moliceiro boat heading down a canal towards a footbridge",
+       "date": "2015-12-02"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/aveiro-08.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/aveiro-08-480.webp",
+       "alt": "A café counter of coconut cakes, flaky pastries in a box, burnt-top egg pastries and almond tarts at one euro each",
+       "date": "2015-12-02"
+      }
+     ]
+    },
+    {
+     "place": "Lisbon",
+     "nativeName": "Lisboa",
+     "country": "Portugal",
+     "caption": "Lisbon, at the mouth of the Tagus and the end of the road west. Tiled fronts and trams in the old town; downriver at Belém, the tower and the Monument to the Discoveries face the Atlantic.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/lisbon-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/lisbon-03-480.webp",
+       "alt": "The Monument to the Discoveries: stone navigators, a friar and a figure holding a scroll of verse, climbing the prow of a ship",
+       "date": "2015-12-04"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/lisbon-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/lisbon-01-480.webp",
+       "alt": "A charred egg pastry on a napkin beside a small black coffee",
+       "date": "2015-12-04"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/lisbon-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/lisbon-02-480.webp",
+       "alt": "A grey-tiled corner building, a red tram turning on the street below",
+       "date": "2015-12-04"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/lisbon-04.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/lisbon-04-480.webp",
+       "alt": "The battlements of Belém Tower, carved with crosses, the Tagus behind",
+       "date": "2015-12-04"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/lisbon-05.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/lisbon-05-480.webp",
+       "alt": "Roast chestnuts on paper beside a street seller's smoking burner",
+       "date": "2015-12-05"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/lisbon-06.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/lisbon-06-480.webp",
+       "alt": "A pink stepped gable with peeling plaster, a pedestrian-crossing sign in front"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/lisbon-07.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/lisbon-07-480.webp",
+       "alt": "A narrow street between old plastered buildings, a strip of blue sky above"
+      }
+     ]
+    },
+    {
+     "place": "Cabo da Roca",
+     "country": "Portugal",
+     "caption": "Cabo da Roca, out past Cascais, the westernmost point of mainland Europe. The monument carries Camões’s line «Onde a terra se acaba e o mar começa».",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/roca-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/roca-02-480.webp",
+       "alt": "Cliffs dropping into the Atlantic, a rock in the surf below",
+       "date": "2015-12-04"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/roca-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/roca-01-480.webp",
+       "alt": "Sunset over the Atlantic, the sky orange and blue above a band of cloud",
+       "date": "2015-12-04"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "works": [
+  {
+   "id": "darial",
+   "title": "Overture “Beyond the Darial Pass”",
+   "year": "2026",
+   "forces": "Wind orchestra",
+   "duration": "c. 8 minutes",
+   "about": "After Aivazovsky’s 1868 painting of the Darial Gorge. Premiered October 2026.",
+   "programmeNote": [
+    "The Persians called it Dar-e Alān, the gate of the Alans: the narrow gorge that carries the old road north through the Caucasus.",
+    "Aivazovsky painted it in 1868. This piece starts from that painting and follows a traveller into the gorge — through apprehension and vulnerability toward determination and, finally, courage. The winds carry the line the way a voice would: in their natural registers, with the long breath of bel canto and resonant harmony underneath."
+   ],
+   "instrumentation": [
+    {
+     "group": "Woodwinds",
+     "items": [
+      "Piccolo",
+      "Flute I, II, III",
+      "Oboe I (doubling cor anglais), II",
+      "Bassoon I, II",
+      "Clarinet in B♭ I, II, III",
+      "Bass clarinet"
+     ]
+    },
+    {
+     "group": "Saxophones",
+     "items": [
+      "Soprano",
+      "Alto I, II",
+      "Tenor",
+      "Baritone"
+     ]
+    },
+    {
+     "group": "Brass",
+     "items": [
+      "Horn in F I–IV",
+      "Trumpet in B♭ I, II, III",
+      "Trombone I, II, III",
+      "Euphonium",
+      "Tuba"
+     ]
+    },
+    {
+     "group": "Percussion and keyboard",
+     "items": [
+      "Timpani",
+      "Triangle, bass drum, cymbals",
+      "Vibraphone",
+      "Piano"
+     ]
+    }
+   ],
+   "url": "https://shaunjithompson.com/beyond-the-darial-pass.html",
+   "cover": "https://shaunjithompson.com/assets/darial-cover-wide.jpg",
+   "places": [
+    "Georgia"
+   ],
+   "essays": [
+    "https://shaunjithompson.com/georgia-2015.html"
+   ]
+  },
+  {
+   "id": "mar-novo",
+   "title": "O Mar Novo: «As Vagas de Nazaré»",
+   "year": "2026",
+   "forces": "Wind orchestra",
+   "duration": "c. 11 minutes",
+   "about": "The great Atlantic winter waves that break off Nazaré, on the coast of Portugal.",
+   "programmeNote": [
+    "The waves off Nazaré, on the Atlantic coast of Portugal, are among the largest in the world: in winter, swells from the open ocean are funnelled by an undersea canyon and break close to the shore.",
+    "The piece is an overture, an abertura, for symphonic band, about the stormy ocean there: dramatic and frightening, Romantic in manner but modern.",
+    "It opens Maestoso con moto with a solo horn over the band, slows to Meno mosso in the middle, and returns to the opening tempo. Along the way, solos for euphonium and oboe come out of the full band."
+   ],
+   "instrumentation": [
+    {
+     "group": "Woodwinds",
+     "items": [
+      "Piccolo I, II",
+      "Flute I, II, III",
+      "Oboe I, II",
+      "Cor anglais",
+      "Clarinet in B♭ I, II, III",
+      "Bass clarinet",
+      "Bassoon"
+     ]
+    },
+    {
+     "group": "Saxophones",
+     "items": [
+      "Alto I, II",
+      "Tenor"
+     ]
+    },
+    {
+     "group": "Brass",
+     "items": [
+      "Horn in F I–IV",
+      "Trumpet in B♭ I, II, III",
+      "Soprano cornet in E♭",
+      "Trombone I, II, III",
+      "Bass trombone",
+      "Euphonium",
+      "Tuba"
+     ]
+    },
+    {
+     "group": "Percussion and keyboard",
+     "items": [
+      "Timpani",
+      "Snare drum, triangle, bass drum",
+      "Suspended cymbal, cymbals",
+      "Tubular bells, antique cymbals",
+      "Marimba",
+      "Vibraphone",
+      "Piano"
+     ]
+    }
+   ],
+   "url": "https://shaunjithompson.com/o-mar-novo.html",
+   "cover": "https://shaunjithompson.com/assets/mar-novo-cover-wide.jpg",
+   "places": [
+    "Portugal"
+   ],
+   "essays": [
+    "https://shaunjithompson.com/portugal-2015.html"
+   ]
+  },
+  {
+   "id": "forlop",
+   "title": "Forløp (Forløb)",
+   "year": "2025",
+   "forces": "Wind band",
+   "duration": "c. 7 minutes",
+   "about": "After Tidemand and Gude’s Bridal Procession on the Hardangerfjord (1848), which shows a wedding party crossing the fjord by boat.",
+   "programmeNote": [
+    "In 1848 Adolph Tidemand and Hans Gude painted Bridal Procession on the Hardangerfjord: a wedding party crossing the fjord by boat, between steep slopes, with the church on the shore behind them.",
+    "Forløp is a slow, cold song in the manner of Grieg’s slow songs."
+   ],
+   "instrumentation": [
+    {
+     "group": "Woodwinds",
+     "items": [
+      "Piccolo (doubling flute)",
+      "Flute I, II, III",
+      "Oboe I, II, III",
+      "Bassoon I, II, III",
+      "Clarinet in B♭ I, II, III",
+      "Bass clarinet"
+     ]
+    },
+    {
+     "group": "Saxophones",
+     "items": [
+      "Alto I, II",
+      "Tenor",
+      "Baritone"
+     ]
+    },
+    {
+     "group": "Brass",
+     "items": [
+      "Trumpet in B♭ I–IV",
+      "Horn in F I–IV",
+      "Trombone I–IV",
+      "Euphonium",
+      "Tuba"
+     ]
+    },
+    {
+     "group": "Percussion and keyboard",
+     "items": [
+      "Timpani",
+      "Cymbals, snare drum, antique cymbals",
+      "Vibraphone"
+     ]
+    },
+    {
+     "group": "Strings",
+     "items": [
+      "String bass"
+     ]
+    }
+   ],
+   "url": "https://shaunjithompson.com/forlop.html",
+   "cover": "https://shaunjithompson.com/assets/forlop-cover-wide.jpg",
+   "places": [
+    "Norway"
+   ]
+  },
+  {
+   "id": "kosciuszko",
+   "title": "Koncert „Elegia Kościuszki”",
+   "year": "2025",
+   "forces": "Flute and wind band",
+   "about": "An elegy for solo flute and wind band for Tadeusz Kościuszko, the Polish general who fought in the American and Polish wars of independence.",
+   "programmeNote": [
+    "On 24 March 1794, on the Main Square in Kraków, Tadeusz Kościuszko swore an oath to the nation and began the uprising that carries his name.",
+    "The piece is a concerto for solo flute and wind band: an elegy, and an anthem for the homeland."
+   ],
+   "instrumentation": [
+    {
+     "group": "Soloist",
+     "items": [
+      "Solo flute"
+     ]
+    },
+    {
+     "group": "Woodwinds",
+     "items": [
+      "Flute I, II, III",
+      "Oboe I, II",
+      "Clarinet in B♭ I, II, III",
+      "Bass clarinet",
+      "Bassoon I, II"
+     ]
+    },
+    {
+     "group": "Saxophones",
+     "items": [
+      "Alto I, II",
+      "Tenor",
+      "Baritone"
+     ]
+    },
+    {
+     "group": "Brass",
+     "items": [
+      "Trumpet in B♭ I, II, III",
+      "Horn in F I–IV",
+      "Trombone I, II, III",
+      "Bass trombone",
+      "Euphonium",
+      "Tuba"
+     ]
+    },
+    {
+     "group": "Percussion and keyboard",
+     "items": [
+      "Timpani",
+      "Snare drum, triangle, bass drum, cymbals",
+      "Glockenspiel",
+      "Vibraphone"
+     ]
+    }
+   ],
+   "url": "https://shaunjithompson.com/koncert-elegia-kosciuszki.html",
+   "cover": "https://shaunjithompson.com/assets/kosciuszko-cover-wide.jpg",
+   "places": [
+    "Poland"
+   ]
+  },
+  {
+   "id": "gegham",
+   "title": "À la côte de la mer de Gegham",
+   "year": "2024",
+   "forces": "Wind band",
+   "about": "Lake Sevan, the Gegham Sea, lies about 1,900 metres up in the Armenian highlands. The piece opens with soft, free solo lines in the winds before the full band enters.",
+   "programmeNote": [
+    "Lake Sevan, the Gegham Sea, lies about 1,900 metres up in the Armenian highlands. The piece opens with soft, free solo lines in the winds before the full band enters."
+   ],
+   "instrumentation": [
+    {
+     "group": "Woodwinds",
+     "items": [
+      "Piccolo",
+      "Solo flute",
+      "Flute I, II",
+      "Oboe I, II",
+      "Bassoon I, II",
+      "Solo clarinet in B♭",
+      "Clarinet in B♭ I, II",
+      "Bass clarinet"
+     ]
+    },
+    {
+     "group": "Saxophones",
+     "items": [
+      "Solo alto",
+      "Alto I, II",
+      "Tenor",
+      "Baritone"
+     ]
+    },
+    {
+     "group": "Brass",
+     "items": [
+      "Trumpet in B♭ I, II",
+      "Horn in F I, II",
+      "Trombone I, II",
+      "Bass trombone",
+      "Euphonium I, II",
+      "Tuba"
+     ]
+    },
+    {
+     "group": "Percussion and keyboard",
+     "items": [
+      "Timpani",
+      "Triangle, bass drum, cymbals, tambourine",
+      "Glockenspiel"
+     ]
+    }
+   ],
+   "url": "https://shaunjithompson.com/a-la-cote-de-la-mer-de-gegham.html",
+   "cover": "https://shaunjithompson.com/assets/gegham-cover-wide.jpg",
+   "places": [
+    "Armenia"
+   ],
+   "essays": [
+    "https://shaunjithompson.com/armenia-2015.html"
+   ]
+  }
+ ]
+}

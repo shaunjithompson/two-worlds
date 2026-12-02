@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Follow — Shaun Ji-Thompson</title>
+<meta name="description" content="Follow new photo essays and scores by Shaun Ji-Thompson in Claude, Slack or a feed reader.">
+<link rel="canonical" href="https://shaunjithompson.com/follow.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shaun Ji-Thompson">
+<meta property="og:title" content="Follow — Shaun Ji-Thompson">
+<meta property="og:description" content="Follow new photo essays and scores by Shaun Ji-Thompson in Claude, Slack or a feed reader.">
+<meta property="og:url" content="https://shaunjithompson.com/follow.html">
+<meta property="og:image" content="https://shaunjithompson.com/assets/sevan-sunset.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200;0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,200;1,6..72,300;1,6..72,400&family=Inter+Tight:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css?v=de47292b">
+<link rel="stylesheet" href="css/home.css?v=1bf711a9">
+<link rel="stylesheet" href="css/follow.css?v=ff3da41a">
+<link rel="alternate" type="application/rss+xml" title="Shaun Ji-Thompson" href="https://shaunjithompson.com/feed.xml">
+</head>
+<body class="follow-page">
+<a class="skip" href="#content">Skip to content</a>
+<nav class="nav wrap" aria-label="Primary">
+  <div class="tw-brandrow"><a class="tw-back" href="index.html" data-back><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Back</a><a class="brand" href="index.html">Shaun Ji-Thompson</a></div>
+  <div class="nav-links"><a href="index.html#technology">Technology</a><a href="index.html#travel">Travel</a><a href="index.html#music">Music</a><a href="atlas.html">Atlas</a><a href="#about">About</a></div>
+</nav>
+
+<main id="content" class="wrap follow">
+  <h1>Follow</h1>
+  <p class="lede">New essays and scores, where you already read.</p>
+
+  <ol class="ways">
+    <li class="way">
+      <h2>Claude</h2>
+      <p>Photos, essays and scores, inside Claude.</p>
+      <div class="acts"><a class="act primary" href="https://claude.ai/customize/connectors?modal=add-custom-connector&amp;connectorName=Shaun%20Ji-Thompson&amp;connectorUrl=https%3A%2F%2Fmcp.shaunjithompson.com%2Fmcp" target="_blank" rel="noopener">Add to Claude ↗</a></div>
+      <p class="fine-print">Or add <span class="url">https://mcp.shaunjithompson.com/mcp</span> as a custom connector.</p>
+    </li>
+    <li class="way">
+      <h2>Slack</h2>
+      <p>New posts in any channel.</p>
+      <code class="cmd mono-keep" id="slack-cmd">/feed subscribe https://shaunjithompson.com/feed.xml</code>
+      <div class="acts"><button class="act" type="button" data-copy="#slack-cmd">Copy command</button></div>
+    </li>
+    <li class="way">
+      <h2>Feed reader</h2>
+      <p>Feedly, Inoreader, NetNewsWire and others.</p>
+      <div class="acts">
+        <a class="act" href="https://feedly.com/i/subscription/feed%2Fhttps%3A%2F%2Fshaunjithompson.com%2Ffeed.xml" target="_blank" rel="noopener">Feedly ↗</a>
+        <a class="act" href="https://www.inoreader.com/?add_feed=https%3A%2F%2Fshaunjithompson.com%2Ffeed.xml" target="_blank" rel="noopener">Inoreader ↗</a>
+        <button class="act" type="button" data-copy="https://shaunjithompson.com/feed.xml">Copy feed URL</button>
+      </div>
+      <p class="fine-print">New to feeds? <a href="https://aboutfeeds.com" target="_blank" rel="noopener">What is a feed?</a></p>
+    </li>
+  </ol>
+  <p class="sr-only" role="status" aria-live="polite" id="copy-status"></p>
+</main>
+
+<footer id="about" class="wrap">
+  <div class="foot-grid">
+    <section class="foot-me" aria-labelledby="f-about">
+      <h2 id="f-about" class="label">About</h2>
+      <p class="foot-head">Founder and product manager building AI-native products.</p>
+      <p class="foot-sub">Previously product at Publift (ad tech) and a founding member of in1Bank (digital banking). Economist by training. Composer for wind band.</p>
+    </section>
+    <section aria-labelledby="f-contact">
+      <h2 id="f-contact" class="label">Contact</h2>
+      <ul>
+        <li><a href="mailto:shaunjithompson@gmail.com">Email</a></li>
+        <li><a href="https://www.linkedin.com/in/shaun-ji-thompson/" rel="me noopener" target="_blank">LinkedIn ↗</a></li>
+        <li><a href="follow.html" aria-current="page">Follow</a></li>
+      </ul>
+    </section>
+  </div>
+  <div class="fine"><span>© Shaun Ji-Thompson</span><span>Sydney, Australia</span></div>
+</footer>
+<script src="js/follow.js?v=35f09a51"></script>
+<script src="js/back.js?v=211cd439"></script>
+</body>
+</html>

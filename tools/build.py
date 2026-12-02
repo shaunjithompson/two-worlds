@@ -20,6 +20,9 @@ What it does (all steps are safe to repeat):
   8. feed.xml: an RSS feed of published essays and works, newest first, so people can follow the site
      in Slack (/feed subscribe https://shaunjithompson.com/feed.xml), a feed reader or Claude. Every page
      gets a <link rel="alternate"> to it. A work's date is its "published" (YYYY-MM-DD), else 1 January of its year.
+  9. api/content.json: every published essay (stops, captions, dates, photos) and every work, in one public file
+     for the Claude connector in mcp/ and other agents. [BRACKETED] placeholders are left out. Each essay photo
+     also gets a small assets/sized/<name>-480.webp, the copy the connector shows inside Claude.
   7. Map places: js/places.js (the dots, previews and links) and a plain list of the same links inside
      the map on index.html and atlas.html (between <!-- places:start --> and <!-- places:end -->),
      all worked out from content/places.json, content/works/*.json and content/journeys/*.json.
@@ -36,7 +39,7 @@ WIDTHS = (800, 1400)
 PAGES = ['index.html', 'atlas.html', 'portugal-2015.html', 'georgia-2015.html', 'armenia-2015.html',
          'iran-2015.html', 'turkmenistan-2015.html',
          'a-la-cote-de-la-mer-de-gegham.html', 'beyond-the-darial-pass.html', 'west-africa-2026-27.html',
-         'da-gama.html', 'esfero-armilar.html']
+         'da-gama.html', 'esfero-armilar.html', 'follow.html']
 MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August',
           'September', 'October', 'November', 'December']
 
@@ -474,6 +477,68 @@ def feed():
     return len(items)
 
 
+# ---------- 9. agent data ----------
+AGENT_W = 480
+
+def _clean(v):
+    """Drop [PLACEHOLDER] text so unfinished facts never reach an agent."""
+    if isinstance(v, str):
+        return None if re.search(r'\[[^\]]*\]', v) or not v.strip() else v
+    if isinstance(v, list):
+        return [x for x in (_clean(i) for i in v) if x not in (None, [], {})]
+    if isinstance(v, dict):
+        out = {k: _clean(x) for k, x in v.items()}
+        return {k: x for k, x in out.items() if x not in (None, [], {})}
+    return v
+
+def _agent_photo(src):
+    src = src.lstrip('/')
+    out = sized(src, AGENT_W)
+    if not os.path.exists(p(out)) or os.path.getmtime(p(out)) < os.path.getmtime(p(src)):
+        with Image.open(p(src)) as im:
+            im = im.convert('RGB'); im.thumbnail((AGENT_W, AGENT_W * 2), Image.LANCZOS)
+            im.save(p(out), 'WEBP', quality=72, method=6)
+    return out
+
+def agent_data():
+    journeys = []
+    for j in sorted(JOURNEYS.values(), key=lambda j: j['date']):
+        if not j.get('published'):
+            continue
+        work = WORKS.get((j.get('music') or {}).get('work'))
+        journeys.append(_clean({
+            'id': j['slug'], 'country': j['title'], 'title': f'{j["title"]}, {j["subtitle"]}',
+            'travelled': j['date'], 'published': j['published'], 'leg': j.get('leg'), 'summary': j.get('standfirst'),
+            'url': SITE + j['slug'] + '.html', 'cover': SITE + j['cover']['src'].lstrip('/'),
+            'score': {'title': work['title'], 'url': SITE + work['page']} if work and work.get('page') else None,
+            'stops': [{'place': st['place'], 'nativeName': st.get('native'), 'country': st.get('country'), 'date': st.get('date'),
+                       'caption': st.get('caption'),
+                       'photos': [{'url': SITE + ph['src'].lstrip('/'), 'small': SITE + _agent_photo(ph['src']),
+                                   'alt': ph.get('alt'), 'date': ph.get('date')} for ph in st.get('photos', [])]}
+                      for st in order(j['stops'])]}))
+    works = []
+    for w in sorted(WORKS.values(), key=lambda w: w['year'], reverse=True):
+        if not w.get('page'):
+            continue
+        price = (w.get('score') or {}).get('price')
+        works.append(_clean({
+            'id': w['id'], 'title': w['title'], 'year': w['year'], 'published': w.get('published'), 'forces': w.get('forces'),
+            'duration': w.get('duration'), 'grade': w.get('grade'), 'premiere': w.get('premiere'), 'about': w.get('about'),
+            'programmeNote': w.get('note'), 'instrumentation': w.get('instrumentation'),
+            'price': price, 'url': SITE + w['page'], 'cover': SITE + w['image'] if w.get('image') else None,
+            'places': [PLACES[i]['name'] for i in w.get('places', []) if i in PLACES],
+            'essays': [SITE + j['slug'] + '.html' for j in JOURNEYS.values()
+                       if (j.get('music') or {}).get('work') == w['id'] and j.get('published')]}))
+    data = {'site': SITE, 'name': 'Shaun Ji-Thompson', 'feed': SITE + 'feed.xml',
+            'about': 'Composer for wind band, overland traveller and product founder, based in Sydney.',
+            'contact': {'email': 'shaunjithompson@gmail.com', 'linkedin': 'https://www.linkedin.com/in/shaun-ji-thompson/'},
+            'journeys': journeys, 'works': works}
+    os.makedirs(p('api'), exist_ok=True)
+    with open(p('api', 'content.json'), 'w', encoding='utf-8') as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+    return len(journeys), len(works)
+
+
 PLACES, WORKS, JOURNEYS = content()
 
 if __name__ == '__main__':
@@ -492,6 +557,7 @@ if __name__ == '__main__':
                 open(p(f), 'w', encoding='utf-8').write(t)
     sitemap()
     print('feed items:', feed())
+    print('agent data (journeys, works):', agent_data())
     print('map dots:', dots())
     cache_bust()
     print('done')

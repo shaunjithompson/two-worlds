@@ -18,6 +18,8 @@ jobs:
         run: python3 tools/build.py
       - name: Check content, dates and links
         run: python3 tools/check.py
+      - name: Connector
+        run: node tools/check_mcp.mjs
       - name: Pages match the content
         run: |
           if ! git diff --quiet; then
