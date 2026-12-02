@@ -19,7 +19,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200;0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,200;1,6..72,300;1,6..72,400&family=Inter+Tight:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/base.css?v=de47292b">
 <link rel="stylesheet" href="css/map.css?v=cd27cc55">
-<link rel="stylesheet" href="css/home.css?v=a8d1b53a">
+<link rel="stylesheet" href="css/home.css?v=f2b48a67">
 </head>
 <body data-side="technology">
 <a class="skip" href="#content">Skip to content</a>
@@ -48,39 +48,29 @@
     <div class="wrap sec">
       <h2 id="tech-h" class="sr-only">Technology</h2>
 
-      <article class="product" id="da-gama" aria-labelledby="p-travel">
-        <header class="p-head">
-          <span class="p-num" aria-hidden="true">01</span>
-          <span class="label p-k">Working project · Travel app</span>
-          <h3 id="p-travel" class="p-name">Da Gama</h3>
-          <p class="p-line">Big cities, one step at a time.</p>
-        </header>
-        <div class="p-stage p-fan" role="img" aria-label="Da Gama screens: planning chat, the next stop, the menu">
-          <div class="p-phone"><iframe src="demos/travel-guide.html?s=plan" title="Planning chat" tabindex="-1" loading="lazy" scrolling="no"></iframe></div>
-          <div class="p-phone"><iframe src="demos/travel-guide.html?s=home" title="Up next" tabindex="-1" loading="lazy" scrolling="no"></iframe></div>
-          <div class="p-phone"><iframe src="demos/travel-guide.html?s=menu" title="Menu picks" tabindex="-1" loading="lazy" scrolling="no"></iframe></div>
-        </div>
-        <dl class="p-facts"><div><dt>Role</dt><dd>Founder · Product</dd></div><div><dt>Started</dt><dd>Nov 2026</dd></div><div><dt>Built with</dt><dd>Claude · Web, then iOS</dd></div></dl>
-        <dl class="p-case"><div><dt>Problem</dt><dd>Big cities overwhelm older travellers.</dd></div><div><dt>Insight</dt><dd>They don’t need more options. They need the next step.</dd></div><div><dt>Approach</dt><dd>A short chat plans the day. The app guides one stop at a time.</dd></div><div><dt>Trade-off</dt><dd>One clear plan, not a map of everything.</dd></div><div><dt>Left out</dt><dd>Bookings and payments, for now.</dd></div></dl>
-      </article>
+      <p class="t-intro">Products I’m working on.</p>
 
-      <article class="product" id="esfero-armilar" aria-labelledby="p-oea">
-        <header class="p-head">
-          <span class="p-num" aria-hidden="true">02</span>
-          <span class="label p-k">Working project · Dashboard</span>
-          <h3 id="p-oea" class="p-name">Esfero Armilar</h3>
-          <p class="p-line">Every project, one screen.</p>
-        </header>
-        <div class="p-stage p-tilt" role="img" aria-label="Esfero Armilar: today’s decisions, to-dos and daily updates">
-          <div class="p-window">
-            <div class="p-bar" aria-hidden="true"><i></i><i></i><i></i></div>
-            <div class="p-screen"><iframe src="demos/o-esfero-armilar.html" title="Esfero Armilar prototype" tabindex="-1" loading="lazy" scrolling="no"></iframe></div>
-          </div>
+      <a class="t-card" href="da-gama.html">
+        <div class="t-txt">
+          <span class="label p-k">Working project · Travel app</span>
+          <h3 class="t-name">Da Gama</h3>
+          <p class="t-line">Big cities, one step at a time.</p>
+          <p class="t-sum">A travel companion for older travellers. A short chat plans the day; the app guides one stop at a time.</p>
+          <span class="t-more">Read more →</span>
         </div>
-        <dl class="p-facts"><div><dt>Role</dt><dd>Founder · Product</dd></div><div><dt>Started</dt><dd>Nov 2026</dd></div><div><dt>Built with</dt><dd>Claude · Cloudflare · GitHub</dd></div></dl>
-        <dl class="p-case"><div><dt>Problem</dt><dd>Work with AI agents scatters across tools.</dd></div><div><dt>Insight</dt><dd>A founder’s job is decisions, not status checks.</dd></div><div><dt>Approach</dt><dd>Agents report daily. Decisions come first, one tap each.</dd></div><div><dt>Trade-off</dt><dd>One screen, not many views.</dd></div><div><dt>Left out</dt><dd>Team sharing. It’s built for one person.</dd></div></dl>
-        <p class="p-proto"><a class="p-link" href="demos/o-esfero-armilar.html" target="_blank" rel="noopener">Try the prototype ↗</a></p>
-      </article>
+        <div class="t-vis t-one" aria-hidden="true"><div class="p-phone"><iframe src="demos/travel-guide.html?s=home" title="Da Gama" tabindex="-1" loading="lazy" scrolling="no"></iframe></div></div>
+      </a>
+
+      <a class="t-card" href="esfero-armilar.html">
+        <div class="t-txt">
+          <span class="label p-k">Working project · Dashboard</span>
+          <h3 class="t-name">Esfero Armilar</h3>
+          <p class="t-line">Every project, one screen.</p>
+          <p class="t-sum">A dashboard for running projects with AI agents. Decisions come first; agents report daily.</p>
+          <span class="t-more">Read more →</span>
+        </div>
+        <div class="t-vis" aria-hidden="true"><div class="p-window"><div class="p-bar"><i></i><i></i><i></i></div><div class="p-screen"><iframe src="demos/o-esfero-armilar.html" title="Esfero Armilar" tabindex="-1" loading="lazy" scrolling="no"></iframe></div></div></div>
+      </a>
     </div>
   </section>
 </div>
@@ -397,16 +387,6 @@
   });
 }
 </script>
-<script>
-// Product previews: draw each embedded screen at its real size, then scale it to fit its frame.
-{
-  const fit = () => document.querySelectorAll('.p-phone, .p-screen').forEach(box => {
-    const f = box.querySelector('iframe'), w = box.classList.contains('p-phone') ? 390 : 1440;
-    f.style.transform = 'scale(' + (box.clientWidth / w) + ')';
-  });
-  addEventListener('resize', fit); fit();
-  document.querySelectorAll('[data-pick]').forEach(b => b.addEventListener('click', () => requestAnimationFrame(fit)));
-}
-</script>
+<script src="js/previews.js?v=c8a704e8"></script>
 </body>
 </html>

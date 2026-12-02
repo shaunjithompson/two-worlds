@@ -371,3 +371,28 @@ body > .nav { position: sticky; top: 0; z-index: 30; background: rgba(12,13,15,.
   .tabs { margin-right: 0; padding-right: 16px; gap: 4px 16px; }
   .product:first-of-type { padding-top: 56px; }
 }
+
+/* technology overview cards (home) */
+.t-intro { margin: 0; padding-top: 72px; color: var(--mute); font-size: 15px; }
+.t-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 32px 72px; align-items: center; padding: 56px 0; border-bottom: 1px solid var(--rule); color: var(--paper); text-decoration: none; }
+.t-intro + .t-card { margin-top: 24px; border-top: 1px solid var(--rule); }
+.t-txt { display: flex; flex-direction: column; gap: 10px; }
+.t-name { margin: 0; font-family: var(--serif); font-weight: 300; font-size: clamp(40px, 4.6vw, 64px); line-height: 1; letter-spacing: -.025em; }
+.t-line { margin: 0; font-family: var(--serif); font-style: italic; font-weight: 300; font-size: 20px; color: var(--mute); }
+.t-sum { margin: 8px 0 0; max-width: 42ch; color: var(--mute); }
+.t-more { margin-top: 12px; font-size: 15px; color: var(--paper); transition: color .2s; }
+.t-card:hover .t-more, .t-card:focus-visible .t-more { color: var(--oxide-light); }
+.t-card:hover .t-name { color: var(--cream); }
+.t-vis { position: relative; }
+.t-one { display: flex; justify-content: center; }
+.t-one .p-phone { width: min(260px, 60%); }
+.t-vis .p-window { max-width: none; }
+@media (max-width: 900px) {
+  .t-card { grid-template-columns: minmax(0, 1fr); padding: 40px 0; }
+  .t-intro { padding-top: 40px; }
+}
+/* project pages */
+.project-page { background: var(--ink); }
+.project-page .nav-links a[aria-current] { color: var(--paper); text-decoration: underline; text-decoration-color: var(--oxide-light); text-underline-offset: 8px; }
+.product-page { padding-top: 64px; }
+.t-vis iframe { border: 0; display: block; transform-origin: 0 0; pointer-events: none; }
