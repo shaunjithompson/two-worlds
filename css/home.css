@@ -396,3 +396,16 @@ body > .nav { position: sticky; top: 0; z-index: 30; background: rgba(12,13,15,.
 .project-page .nav-links a[aria-current] { color: var(--paper); text-decoration: underline; text-decoration-color: var(--oxide-light); text-underline-offset: 8px; }
 .product-page { padding-top: 64px; }
 .t-vis iframe { border: 0; display: block; transform-origin: 0 0; pointer-events: none; }
+
+/* screens sit inside a quiet frame, not full width */
+.p-stage { margin: 48px 0 0; max-width: none; padding: clamp(28px, 5vw, 64px); border: 1px solid var(--rule); border-radius: 6px; background: rgba(244,236,221,.025); }
+.p-stage::before, .p-stage::after { display: none; }
+.p-fan { display: flex; justify-content: center; gap: clamp(12px, 2.5vw, 32px); }
+.p-fan .p-phone { width: min(220px, 30%); flex: none; }
+.p-tilt .p-window { max-width: 760px; }
+.t-vis { padding: clamp(20px, 3vw, 36px); border: 1px solid var(--rule); border-radius: 6px; background: rgba(244,236,221,.025); }
+.t-one .p-phone { width: min(200px, 55%); }
+@media (max-width: 900px) {
+  .p-stage { padding: 20px 14px; }
+  .p-fan .p-phone { width: 31%; }
+}
