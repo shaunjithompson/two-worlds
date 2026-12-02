@@ -330,3 +330,27 @@ footer .fine { margin-top: 72px; padding-top: 20px; border-top: 1px solid var(--
   .p-fan { gap: 12px; padding: 0 4px; }
   .p-phone { box-shadow: 0 0 0 3px #151512, 0 12px 24px rgba(0,0,0,.4); }
 }
+
+/* technology: facts, case rows, stage track */
+.p-index a { grid-template-columns: minmax(0, 1fr) auto 40px; }
+.p-facts { display: flex; flex-wrap: wrap; gap: 12px 48px; margin: 64px 0 0; padding: 18px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.p-facts dt { font-size: 12px; color: var(--mute-2); }
+.p-facts dd { margin: 2px 0 0; font-size: 15px; }
+.p-case { display: block; margin: 0; }
+.p-case > div { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 24px; padding: 18px 0; border-top: 0; border-bottom: 1px solid var(--rule); }
+.p-case dt { margin: 0; padding-top: 4px; font-size: 13px; color: var(--mute); }
+.p-case dd { max-width: 40ch; }
+.p-track { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px; margin-top: 40px; }
+.p-track ol { display: flex; list-style: none; margin: 0; padding: 0; flex: 1 1 420px; }
+.p-track li { position: relative; flex: 1; padding-top: 20px; font-size: 13px; color: var(--mute-2); }
+.p-track li::before { content: ""; position: absolute; top: 4px; left: 0; right: 0; height: 1px; background: var(--rule); }
+.p-track li::after { content: ""; position: absolute; top: 0; left: 0; width: 9px; height: 9px; border-radius: 50%; border: 1px solid var(--mute-2); background: var(--ink, #12151B); }
+.p-track li.done { color: var(--mute); } .p-track li.done::before { background: rgba(238,226,201,.35); } .p-track li.done::after { background: var(--cream); border-color: var(--cream); }
+.p-track li.now { color: var(--paper); } .p-track li.now::after { background: var(--oxide-light); border-color: var(--oxide-light); box-shadow: 0 0 0 4px rgba(168,176,96,.18); }
+.p-track li:last-child::before { right: auto; width: 0; }
+.p-meta { display: none; }
+@media (max-width: 900px) {
+  .p-case > div { grid-template-columns: 96px minmax(0, 1fr); gap: 14px; }
+  .p-facts { margin-top: 40px; gap: 12px 28px; }
+  .p-track ol { flex-basis: 100%; }
+}
