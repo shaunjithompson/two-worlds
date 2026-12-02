@@ -19,7 +19,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200;0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,200;1,6..72,300;1,6..72,400&family=Inter+Tight:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/base.css?v=de47292b">
 <link rel="stylesheet" href="css/map.css?v=cd27cc55">
-<link rel="stylesheet" href="css/home.css?v=e91f5257">
+<link rel="stylesheet" href="css/home.css?v=1bf711a9">
 </head>
 <body data-side="technology">
 <a class="skip" href="#content">Skip to content</a>
@@ -27,11 +27,6 @@
 <nav class="wrap nav" aria-label="Primary">
   <a class="brand" href="index.html">Shaun Ji-Thompson</a>
   <div class="nav-links">
-    <div class="tabs" role="group" aria-label="Choose a side">
-      <button type="button" data-pick="technology" aria-pressed="true">Technology</button>
-      <button type="button" data-pick="travel" aria-pressed="false">Travel</button>
-      <button type="button" data-pick="music" aria-pressed="false">Music</button>
-    </div>
     <a href="atlas.html">Atlas</a>
     <a href="#about">About</a>
   </div>
@@ -41,6 +36,16 @@
 <h1 class="sr-only">Shaun Ji-Thompson: technology, travel and music</h1>
 
 <div id="sides-top" aria-hidden="true"></div>
+<div class="bar" id="sides">
+  <div class="wrap">
+    <div class="switch" role="group" aria-label="Choose a side">
+      <span class="thumb" aria-hidden="true"></span>
+      <button type="button" data-pick="technology" aria-pressed="true">Technology</button>
+      <button type="button" data-pick="travel" aria-pressed="false">Travel</button>
+      <button type="button" data-pick="music" aria-pressed="false">Music</button>
+    </div>
+  </div>
+</div>
 
 <!-- TECHNOLOGY -->
 <div data-for="technology">
@@ -69,7 +74,7 @@
           <p class="t-sum">A dashboard for running projects with AI agents. Decisions come first; agents report daily.</p>
           <span class="t-more">Read more →</span>
         </div>
-        <div class="t-vis" aria-hidden="true"><div class="p-window"><div class="p-bar"><i></i><i></i><i></i></div><div class="p-screen"><iframe src="demos/o-esfero-armilar.html" title="Esfero Armilar" tabindex="-1" loading="lazy" scrolling="no"></iframe></div></div></div>
+        <div class="t-vis" aria-hidden="true"><div class="p-window"><div class="p-bar"><i></i><i></i><i></i></div><div class="p-screen"><iframe src="demos/o-esfero-armilar.html" title="Esfero Armilar" tabindex="-1" loading="lazy" scrolling="no"></iframe></div></div><div class="p-base" aria-hidden="true"></div></div>
       </a>
     </div>
   </section>
@@ -308,8 +313,7 @@
   // just above the bar instead: the bar then sits at the top with the start of the chosen side under it.
   function toSides(instant, side) {
     // Back to where this side was left (if it was read past the switch), otherwise the start of the side.
-    const navH = document.querySelector('body > .nav').offsetHeight;
-    const y = Math.max(0, marker.getBoundingClientRect().top + scrollY - navH + Math.max(0, (side && kept[side]) || 0));
+    const y = marker.getBoundingClientRect().top + scrollY + Math.max(0, (side && kept[side]) || 0);
     const smooth = !instant && !matchMedia('(prefers-reduced-motion: reduce)').matches;
     // Desktop scroll snapping would pull a remembered spot back to the top of the section, so pause it
     // until the reader next scrolls or presses a key.
