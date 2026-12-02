@@ -167,7 +167,7 @@
     addEventListener('scroll', onScroll, { passive: true }); onScroll();
   }
   // Follow snackbar: once per visitor, when the reader reaches the end of the essay (Before / After).
-  // Sits where the stop guide was, in the same pill shape. Add ?follow to the address to see it again.
+  // Takes the stop guide's spot (the guide steps aside while it shows), in the same pill shape. Add ?follow to the address to see it again.
   const leg = document.querySelector('nav.leg');
   if (leg && 'IntersectionObserver' in window) {
     const force = new URLSearchParams(location.search).has('follow');
@@ -180,12 +180,12 @@
         '<button type="button" class="snack-x" aria-label="Dismiss">×</button>';
       document.body.appendChild(snack);
       let timer, lastY = scrollY, shown = false;
-      const hide = () => { snack.classList.remove('show'); clearTimeout(timer); removeEventListener('scroll', onUp); };
+      const hide = () => { snack.classList.remove('show'); document.body.classList.remove('snack-on'); clearTimeout(timer); removeEventListener('scroll', onUp); };
       const onUp = () => { if (scrollY < lastY - 80) hide(); lastY = Math.max(lastY, scrollY); };
       const show = () => {
         if (shown) return; shown = true;
         try { localStorage.setItem('tw-follow-seen', '1'); } catch (e) {}
-        snack.classList.add('show'); lastY = scrollY;
+        snack.classList.add('show'); document.body.classList.add('snack-on'); lastY = scrollY;
         addEventListener('scroll', onUp, { passive: true });
         timer = setTimeout(hide, 8000);
       };
