@@ -546,6 +546,130 @@
    ]
   },
   {
+   "id": "turkey-2015",
+   "country": "Turkey",
+   "title": "Turkey, from Trabzon to Istanbul",
+   "travelled": "2015-08",
+   "published": "2026-12-02",
+   "leg": "Batumi to Istanbul",
+   "summary": "Photos from Turkey at the end of August 2015: over the border from Batumi to Trabzon on the Black Sea, inland to Amasya and Ankara, then west to Istanbul.",
+   "url": "https://shaunjithompson.com/turkey-2015.html",
+   "cover": "https://shaunjithompson.com/assets/istanbul-cover.jpg",
+   "stops": [
+    {
+     "place": "Trabzon",
+     "country": "Turkey",
+     "date": "2015-08-24",
+     "caption": "Trabzon, on the Black Sea, the first city over the border from Batumi. Market streets under the flag; mackerel at five for ten lira.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/trabzon-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/trabzon-01-480.webp",
+       "alt": "A plate of lamb stew with peppers and potato, rice with white beans, and ayran in a metal jug on a lokanta table",
+       "date": "2015-08-24"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/trabzon-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/trabzon-02-480.webp",
+       "alt": "A large Turkish flag strung between buildings over a crowded market street",
+       "date": "2015-08-25"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/trabzon-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/trabzon-03-480.webp",
+       "alt": "A box of frozen mackerel under a handwritten sign: 'Buz balığı uskumru, 5 tane 10 lira'",
+       "date": "2015-08-25"
+      }
+     ]
+    },
+    {
+     "place": "Amasya",
+     "country": "Turkey",
+     "date": "2015-08-26",
+     "caption": "Amasya, in the gorge of the Yeşilırmak. Ottoman timber houses line the river under limestone cliffs.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/amasya-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/amasya-01-480.webp",
+       "alt": "White timber-framed Ottoman houses with red tiled roofs on a stone wall above the Yeşilırmak, limestone cliffs and storm clouds behind",
+       "date": "2015-08-26"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/amasya-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/amasya-02-480.webp",
+       "alt": "A quiet cobbled lane between whitewashed houses with dark timber frames, a vine hanging over a wall",
+       "date": "2015-08-26"
+      }
+     ]
+    },
+    {
+     "place": "Ankara",
+     "country": "Turkey",
+     "date": "2015-08-27",
+     "caption": "Ankara, the capital, on the Anatolian plateau. Glass towers in the west of the city.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/ankara-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/ankara-01-480.webp",
+       "alt": "Glass office towers and a cable-stayed footbridge under a cloudy sky, curved street lamps in front, Ankara",
+       "date": "2015-08-27"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/ankara-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/ankara-02-480.webp",
+       "alt": "The upper floors of a cut-stone government building with a tiled roof against a clear blue sky",
+       "date": "2015-08-27"
+      }
+     ]
+    },
+    {
+     "place": "Istanbul",
+     "nativeName": "İstanbul",
+     "country": "Turkey",
+     "date": "2015-08-29",
+     "caption": "Istanbul, on both sides of the Bosphorus. Ships pass the old city; pigeons and seed sellers in the square at Eminönü.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/istanbul-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/istanbul-01-480.webp",
+       "alt": "The stern of the cargo ship Zhi Qiang of Hong Kong in the Bosphorus, the domes and minarets of the old city on the far shore",
+       "date": "2015-08-29"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/istanbul-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/istanbul-02-480.webp",
+       "alt": "A man carrying a small boy down a street of shop signs and Turkish flags, seen from behind",
+       "date": "2015-08-29"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/istanbul-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/istanbul-03-480.webp",
+       "alt": "Men praying in a mosque, late sun through tall barred windows and open wooden shutters",
+       "date": "2015-08-30"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/istanbul-04.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/istanbul-04-480.webp",
+       "alt": "The dome and buttresses of Hagia Sophia in evening light, a red simit cart in the square below",
+       "date": "2015-08-30"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/istanbul-05.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/istanbul-05-480.webp",
+       "alt": "Inlaid wooden doors and window shutters under red and white geometric tympana in a mosque portico, a granite column in front",
+       "date": "2015-08-30"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/istanbul-06.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/istanbul-06-480.webp",
+       "alt": "A woman under a white umbrella selling pigeon seed from buckets, pigeons all around her on the paving",
+       "date": "2015-08-30"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "portugal-2015",
    "country": "Portugal",
    "title": "Portugal, from the Douro to Cabo da Roca",

@@ -53,6 +53,19 @@
       ]
     },
     {
+      "id": "turkey",
+      "name": "Turkey",
+      "lon": 35.0,
+      "lat": 39.2,
+      "photos": [
+        "assets/istanbul-cover.jpg",
+        "assets/trabzon-02.jpg",
+        "assets/amasya-01.jpg",
+        "assets/ankara-01.jpg",
+        "assets/istanbul-06.jpg"
+      ]
+    },
+    {
       "id": "portugal",
       "name": "Portugal",
       "lon": -8.2,
