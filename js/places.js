@@ -11,4 +11,4 @@ window.TW_PLACES = [
 {"id": "journey", "name": "West Africa", "lon": -6.84, "lat": 34.02, "kinds": ["next"], "imgs": ["assets/todra-cover.jpg"], "when": "2026", "label": "Next journey · Departs 2026", "essay": "west-africa-2026-27.html", "essayText": "About the journey"}
 ];
 window.TW_ROUTE_NEXT = [-6.84, 34.02, -7.99, 31.63, -9.6, 30.42, -13.2, 27.15, -15.93, 23.7, -17.03, 20.94, -15.98, 18.08, -16.49, 16.03, -17.45, 14.69, -16.58, 13.45, -16.27, 12.58, -15.6, 11.86, -13.68, 9.54, -13.23, 8.48, -10.8, 6.3, -5.28, 6.82, -4.02, 5.35];
-window.TW_ROUTE_TRAVELLED = [[58.9, 39.4, 53.7, 32.4, 45.0, 40.2, 43.6, 42.1, 35.0, 39.2, -8.2, 39.6]];
+window.TW_ROUTE_TRAVELLED = [[58.9, 39.4, 53.7, 32.4, 45.0, 40.2, 43.6, 42.1, 35.0, 39.2]];

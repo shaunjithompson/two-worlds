@@ -606,7 +606,7 @@
      "place": "Ankara",
      "country": "Turkey",
      "date": "2015-08-27",
-     "caption": "Ankara, the capital, on the Anatolian plateau. Glass towers in the west of the city; cranes and new blocks out towards the dry hills.",
+     "caption": "Ankara, the capital, on the Anatolian plateau. Glass towers in the west of the city.",
      "photos": [
       {
        "url": "https://shaunjithompson.com/assets/ankara-01.jpg",
@@ -619,12 +619,6 @@
        "small": "https://shaunjithompson.com/assets/sized/ankara-02-480.webp",
        "alt": "The upper floors of a cut-stone government building with a tiled roof against a clear blue sky",
        "date": "2015-08-27"
-      },
-      {
-       "url": "https://shaunjithompson.com/assets/ankara-03.jpg",
-       "small": "https://shaunjithompson.com/assets/sized/ankara-03-480.webp",
-       "alt": "Three young men talking on an overpass, apartment blocks, cranes and bare hills behind",
-       "date": "2015-08-28"
       }
      ]
     },
@@ -633,7 +627,7 @@
      "nativeName": "İstanbul",
      "country": "Turkey",
      "date": "2015-08-29",
-     "caption": "Istanbul, on both sides of the Bosphorus. Ships pass the old city; pigeons and seed sellers in the square at Eminönü, by the New Mosque.",
+     "caption": "Istanbul, on both sides of the Bosphorus. Ships pass the old city; pigeons and seed sellers in the square at Eminönü.",
      "photos": [
       {
        "url": "https://shaunjithompson.com/assets/istanbul-01.jpg",
@@ -669,12 +663,6 @@
        "url": "https://shaunjithompson.com/assets/istanbul-06.jpg",
        "small": "https://shaunjithompson.com/assets/sized/istanbul-06-480.webp",
        "alt": "A woman under a white umbrella selling pigeon seed from buckets, pigeons all around her on the paving",
-       "date": "2015-08-30"
-      },
-      {
-       "url": "https://shaunjithompson.com/assets/istanbul-07.jpg",
-       "small": "https://shaunjithompson.com/assets/sized/istanbul-07-480.webp",
-       "alt": "The domes and two minarets of the New Mosque at Eminönü above a crowd of people walking",
        "date": "2015-08-30"
       }
      ]
