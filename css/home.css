@@ -300,8 +300,8 @@ footer .fine { margin-top: 72px; padding-top: 20px; border-top: 1px solid var(--
   background-size: 290px 330px; }
 [data-for="technology"] > section { position: relative; z-index: 1; }
 /* planet horizon behind each product's screens */
-.p-stage::after { content: ""; position: absolute; z-index: 0; left: -35%; right: -35%; top: 58%; height: 220%; border-radius: 50%; pointer-events: none;
-  height: 130%; background: linear-gradient(180deg, rgba(34,38,48,.95) 0%, rgba(24,27,35,.6) 25%, rgba(20,23,32,0) 55%);
-  box-shadow: 0 -1px 0 rgba(238,226,201,.4), 0 -24px 60px rgba(168,176,96,.24), 0 -90px 180px rgba(238,226,201,.10); }
+.p-stage::after { content: ""; position: absolute; z-index: 0; left: 50%; width: 100vw; transform: translateX(-50%); top: 62%; height: 70%; pointer-events: none;
+  background: linear-gradient(180deg, rgba(34,38,48,.95) 0%, rgba(24,27,35,.55) 30%, rgba(20,23,32,0) 70%);
+  box-shadow: 0 -1px 0 rgba(238,226,201,.4), 0 -24px 60px rgba(168,176,96,.22), 0 -90px 180px rgba(238,226,201,.08); }
 .p-stage { isolation: isolate; }
 .p-case, .p-meta { position: relative; z-index: 1; }
