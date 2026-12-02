@@ -166,4 +166,33 @@
     const onScroll = () => { const h = document.documentElement.scrollHeight - innerHeight; bar.style.transform = 'scaleX(' + (h > 0 ? scrollY / h : 0) + ')'; };
     addEventListener('scroll', onScroll, { passive: true }); onScroll();
   }
+  // Follow snackbar: once per visitor, when the reader reaches the end of the essay (Before / After).
+  // Sits where the stop guide was, in the same pill shape. Add ?follow to the address to see it again.
+  const leg = document.querySelector('nav.leg');
+  if (leg && 'IntersectionObserver' in window) {
+    const force = new URLSearchParams(location.search).has('follow');
+    let seen = false;
+    try { seen = !!localStorage.getItem('tw-follow-seen'); } catch (e) {}
+    if (force || !seen) {
+      const snack = document.createElement('aside');
+      snack.className = 'snack'; snack.setAttribute('aria-label', 'Follow this site');
+      snack.innerHTML = '<span class="snack-t">New essays and scores</span><a class="snack-a" href="follow.html">Follow</a>' +
+        '<button type="button" class="snack-x" aria-label="Dismiss">×</button>';
+      document.body.appendChild(snack);
+      let timer, lastY = scrollY, shown = false;
+      const hide = () => { snack.classList.remove('show'); clearTimeout(timer); removeEventListener('scroll', onUp); };
+      const onUp = () => { if (scrollY < lastY - 80) hide(); lastY = Math.max(lastY, scrollY); };
+      const show = () => {
+        if (shown) return; shown = true;
+        try { localStorage.setItem('tw-follow-seen', '1'); } catch (e) {}
+        snack.classList.add('show'); lastY = scrollY;
+        addEventListener('scroll', onUp, { passive: true });
+        timer = setTimeout(hide, 8000);
+      };
+      snack.addEventListener('mouseenter', () => clearTimeout(timer));
+      snack.addEventListener('focusin', () => clearTimeout(timer));
+      snack.querySelector('.snack-x').addEventListener('click', hide);
+      new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting) { show(); o.disconnect(); } }), { threshold: 0.6 }).observe(leg);
+    }
+  }
 })();

@@ -1,0 +1,21 @@
+/* Follow page (follow.html). Colours and type come from css/base.css. */
+.follow { padding-top: 72px; padding-bottom: 120px; max-width: 760px; }
+.follow h1 { margin: 0; font: 300 var(--fs-h1)/1 var(--serif); letter-spacing: -.02em; }
+.follow .lede { margin: 18px 0 64px; font-size: var(--fs-lead); color: var(--mute); }
+.ways { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+.way { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 6px 32px; padding: 32px 0; border-bottom: 1px solid var(--rule); }
+.way > * { grid-column: 2; margin: 0; }
+.way h2 { grid-column: 1; grid-row: 1 / span 4; margin: 0; font: 300 var(--fs-h3)/1.15 var(--serif); }
+.way p { color: var(--mute); }
+.way .cmd { margin-top: 10px; display: block; padding: 12px 14px; background: var(--ink-2); border: 1px solid var(--line); border-radius: 6px; font-size: var(--fs-small); line-height: 1.5; color: var(--paper); overflow-wrap: anywhere; text-transform: none; letter-spacing: 0; }
+.acts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.act { min-height: 44px; padding: 0 18px; display: inline-flex; align-items: center; border-radius: 999px; border: 1px solid var(--oxide-light); background: transparent; color: var(--oxide-light); font: 500 var(--fs-small)/1 var(--sans); text-decoration: none; cursor: pointer; transition: background-color .2s ease, color .2s ease; }
+.act:hover, .act.primary { background: var(--oxide-light); color: var(--ink); }
+.act.primary:hover { background: var(--paper); border-color: var(--paper); }
+.fine-print { margin-top: 12px !important; font-size: var(--fs-small); }
+.fine-print .url { color: var(--paper); overflow-wrap: anywhere; }
+.fine-print a { color: var(--oxide-light); }
+@media (max-width: 640px) {
+  .way { grid-template-columns: minmax(0, 1fr); }
+  .way > *, .way h2 { grid-column: 1; grid-row: auto; }
+}

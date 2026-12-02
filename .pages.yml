@@ -40,6 +40,7 @@ content:
       - { name: title, label: Title, type: string }
       - { name: lang, label: "Language of the title (fr, pt, pl…)", type: string }
       - { name: year, label: Year, type: string }
+      - { name: published, label: "Published (YYYY-MM-DD) — date in the RSS feed", type: string }
       - { name: forces, label: "Instrumentation (e.g. Wind band)", type: string }
       - { name: duration, label: Duration, type: string }
       - { name: premiere, label: Premiere, type: string }
