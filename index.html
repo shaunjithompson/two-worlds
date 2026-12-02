@@ -19,7 +19,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200;0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,200;1,6..72,300;1,6..72,400&family=Inter+Tight:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/base.css?v=de47292b">
 <link rel="stylesheet" href="css/map.css?v=cd27cc55">
-<link rel="stylesheet" href="css/home.css?v=7cc114df">
+<link rel="stylesheet" href="css/home.css?v=1bf711a9">
 </head>
 <body data-side="technology">
 <a class="skip" href="#content">Skip to content</a>
@@ -38,7 +38,6 @@
 <div id="sides-top" aria-hidden="true"></div>
 <div class="bar" id="sides">
   <div class="wrap">
-    <span class="label now" id="now">Now reading · Technology</span>
     <div class="switch" role="group" aria-label="Choose a side">
       <span class="thumb" aria-hidden="true"></span>
       <button type="button" data-pick="technology" aria-pressed="true">Technology</button>
@@ -52,26 +51,31 @@
 <div data-for="technology">
   <section id="technology" class="fade" aria-labelledby="tech-h">
     <div class="wrap sec">
-      <div class="sec-top">
-        <div><h2 id="tech-h" class="music">Technology</h2></div>
-        <p>Things I’m building.</p>
-      </div>
-      <ul class="tech-list">
-        <li class="tech-card">
-          <div class="tech-screen" aria-hidden="true"><span class="ts-bar"></span><span class="ts-msg ts-in">Where are you headed?</span><span class="ts-msg ts-out">Lisbon, five days</span><span class="ts-msg ts-in">Here’s a gentle first day.</span></div>
-          <span class="label tech-k">In progress · Web app</span>
-          <h3 class="tech-t">Travel Guide App</h3>
-          <p class="tech-s">A travel companion for older travellers in big cities.</p>
-          <span class="label tech-demo">Demo soon</span>
-        </li>
-        <li class="tech-card">
-          <div class="tech-screen ts-grid" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
-          <span class="label tech-k">In progress · Dashboard</span>
-          <h3 class="tech-t">O Esfero Armilar</h3>
-          <p class="tech-s">My own dashboard for projects, decisions and agents.</p>
-          <span class="label tech-demo">Demo soon</span>
-        </li>
-      </ul>
+      <h2 id="tech-h" class="sr-only">Technology</h2>
+
+      <p class="t-intro">Products I’m working on.</p>
+
+      <a class="t-card" href="da-gama.html">
+        <div class="t-txt">
+          <span class="label p-k">Working project · Travel app</span>
+          <h3 class="t-name">Da Gama</h3>
+          <p class="t-line">Big cities, one step at a time.</p>
+          <p class="t-sum">A travel companion for older travellers. A short chat plans the day; the app guides one stop at a time.</p>
+          <span class="t-more">Read more →</span>
+        </div>
+        <div class="t-vis t-one" aria-hidden="true"><div class="p-phone"><iframe src="demos/travel-guide.html?s=home" title="Da Gama" tabindex="-1" loading="lazy" scrolling="no"></iframe></div></div>
+      </a>
+
+      <a class="t-card" href="esfero-armilar.html">
+        <div class="t-txt">
+          <span class="label p-k">Working project · Dashboard</span>
+          <h3 class="t-name">Esfero Armilar</h3>
+          <p class="t-line">Every project, one screen.</p>
+          <p class="t-sum">A dashboard for running projects with AI agents. Decisions come first; agents report daily.</p>
+          <span class="t-more">Read more →</span>
+        </div>
+        <div class="t-vis" aria-hidden="true"><div class="p-window"><div class="p-bar"><i></i><i></i><i></i></div><div class="p-screen"><iframe src="demos/o-esfero-armilar.html" title="Esfero Armilar" tabindex="-1" loading="lazy" scrolling="no"></iframe></div></div><div class="p-base" aria-hidden="true"></div></div>
+      </a>
     </div>
   </section>
 </div>
@@ -269,10 +273,11 @@
 </main>
 
 <footer id="about" class="wrap">
-  <div class="foot-cols">
-    <section aria-labelledby="f-about">
+  <div class="foot-grid">
+    <section class="foot-me" aria-labelledby="f-about">
       <h2 id="f-about" class="label">About</h2>
-      <p>Composer for wind band. Overland traveller.</p>
+      <p class="foot-head">Founder and product manager building AI-native products.</p>
+      <p class="foot-sub">Previously product at Publift (ad tech) and a founding member of in1Bank (digital banking). Economist by training. Composer for wind band.</p>
     </section>
     <section aria-labelledby="f-contact">
       <h2 id="f-contact" class="label">Contact</h2>
@@ -282,7 +287,7 @@
       </ul>
     </section>
   </div>
-  <div class="fine"><span>© Shaun Ji-Thompson</span><span>Sydney</span></div>
+  <div class="fine"><span>© Shaun Ji-Thompson</span><span>Sydney, Australia</span></div>
 </footer>
 
 <script src="js/dots.js?v=784f78c8"></script>
@@ -290,7 +295,7 @@
 <script src="js/home.js?v=df280686"></script>
 <script>
 {
-  const body = document.body, now = document.getElementById('now'), bar = document.getElementById('sides');
+  const body = document.body;
   const label = { music: 'Now reading · Music', travel: 'Now reading · Travel', technology: 'Now reading · Technology' };
   const marker = document.getElementById('sides-top');
   // Each side remembers how far down it was read, so switching back returns there rather than starting over.
@@ -300,8 +305,7 @@
     if (was && was !== side) kept[was] = scrollY - (marker.getBoundingClientRect().top + scrollY);
     body.dataset.side = side;
     document.querySelectorAll('main > [data-for]').forEach(el => { el.hidden = el.dataset.for !== side; });
-    document.querySelectorAll('.switch button').forEach(b => b.setAttribute('aria-pressed', b.dataset.pick === side ? 'true' : 'false'));
-    now.textContent = label[side];
+    document.querySelectorAll('[data-pick]').forEach(b => b.setAttribute('aria-pressed', b.dataset.pick === side ? 'true' : 'false'));
     try { history.replaceState(null, '', '#' + side); } catch (e) {}
     if (scroll) toSides(scroll === 'instant', was === side ? null : side);
   }
@@ -387,5 +391,6 @@
   });
 }
 </script>
+<script src="js/previews.js?v=c8a704e8"></script>
 </body>
 </html>
