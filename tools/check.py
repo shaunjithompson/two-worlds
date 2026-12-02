@@ -113,7 +113,7 @@ def check_links(places):
             pg = Page(); pg.feed(html); pages[f] = pg
             if 'class="carousel' in html:
                 for need_ref in ('css/essay.css', 'js/essay.js'):
-                    if not any(r == need_ref for _, r in pg.refs):
+                    if not any(r.split('?')[0] == need_ref for _, r in pg.refs):
                         err(f'{f}: has a photo carousel but does not load {need_ref}')
     for f, pg in pages.items():
         for tag, ref in pg.refs:

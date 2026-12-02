@@ -422,14 +422,17 @@ def place_index(places):
 
 
 def cache_bust():
-    """Stamp the generated map data's script tags with a short hash of their content (js/places.js?v=…),
-    so browsers fetch the new file as soon as a place is added instead of keeping a cached copy."""
+    """Stamp every local stylesheet and script tag on every page with a short hash of the file's content
+    (css/home.css?v=…), so phones fetch the new file after each change instead of keeping a cached copy."""
     import hashlib
-    for page in ('index.html', 'atlas.html'):
+    assets = [os.path.join(d, f) for d in ('css', 'js') for f in sorted(os.listdir(p(d))) if f.endswith(('.css', '.js'))]
+    hashes = {f: hashlib.sha1(open(p(f), 'rb').read()).hexdigest()[:8] for f in assets}
+    for page in sorted(os.listdir(ROOT)):
+        if not page.endswith('.html'):
+            continue
         s = open(p(page), encoding='utf-8').read(); t = s
-        for f in ('js/places.js', 'js/dots.js', 'js/home.js', 'css/map.css'):
-            h = hashlib.sha1(open(p(f), 'rb').read()).hexdigest()[:8]
-            t = re.sub(r'((?:src|href)=")' + re.escape(f) + r'(\?v=[0-9a-f]*)?"', lambda m: f'{m.group(1)}{f}?v={h}"', t)
+        for f, h in hashes.items():
+            t = re.sub(r'((?:src|href)=")' + re.escape(f) + r'(\?v=[0-9a-f]*)?"', lambda m, f=f, h=h: f'{m.group(1)}{f}?v={h}"', t)
         if t != s:
             open(p(page), 'w', encoding='utf-8').write(t)
 
