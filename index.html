@@ -19,7 +19,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200;0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,200;1,6..72,300;1,6..72,400&family=Inter+Tight:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/base.css?v=de47292b">
 <link rel="stylesheet" href="css/map.css?v=cd27cc55">
-<link rel="stylesheet" href="css/home.css?v=03910fd5">
+<link rel="stylesheet" href="css/home.css?v=a8d1b53a">
 </head>
 <body data-side="technology">
 <a class="skip" href="#content">Skip to content</a>
@@ -27,6 +27,11 @@
 <nav class="wrap nav" aria-label="Primary">
   <a class="brand" href="index.html">Shaun Ji-Thompson</a>
   <div class="nav-links">
+    <div class="tabs" role="group" aria-label="Choose a side">
+      <button type="button" data-pick="technology" aria-pressed="true">Technology</button>
+      <button type="button" data-pick="travel" aria-pressed="false">Travel</button>
+      <button type="button" data-pick="music" aria-pressed="false">Music</button>
+    </div>
     <a href="atlas.html">Atlas</a>
     <a href="#about">About</a>
   </div>
@@ -36,31 +41,12 @@
 <h1 class="sr-only">Shaun Ji-Thompson: technology, travel and music</h1>
 
 <div id="sides-top" aria-hidden="true"></div>
-<div class="bar" id="sides">
-  <div class="wrap">
-    <span class="label now" id="now">Now reading · Technology</span>
-    <div class="switch" role="group" aria-label="Choose a side">
-      <span class="thumb" aria-hidden="true"></span>
-      <button type="button" data-pick="technology" aria-pressed="true">Technology</button>
-      <button type="button" data-pick="travel" aria-pressed="false">Travel</button>
-      <button type="button" data-pick="music" aria-pressed="false">Music</button>
-    </div>
-  </div>
-</div>
 
 <!-- TECHNOLOGY -->
 <div data-for="technology">
   <section id="technology" class="fade" aria-labelledby="tech-h">
     <div class="wrap sec">
-      <div class="sec-top">
-        <div><h2 id="tech-h" class="music">Technology</h2></div>
-        <p>Working projects.</p>
-      </div>
-
-      <nav class="p-index" aria-label="Projects">
-        <a href="#da-gama"><span class="p-i-name">Da Gama</span><span class="p-i-k">Travel app</span><span class="p-i-arrow" aria-hidden="true">↓</span></a>
-        <a href="#esfero-armilar"><span class="p-i-name">Esfero Armilar</span><span class="p-i-k">Dashboard</span><span class="p-i-arrow" aria-hidden="true">↓</span></a>
-      </nav>
+      <h2 id="tech-h" class="sr-only">Technology</h2>
 
       <article class="product" id="da-gama" aria-labelledby="p-travel">
         <header class="p-head">
@@ -76,11 +62,6 @@
         </div>
         <dl class="p-facts"><div><dt>Role</dt><dd>Founder · Product</dd></div><div><dt>Started</dt><dd>Nov 2026</dd></div><div><dt>Built with</dt><dd>Claude · Web, then iOS</dd></div></dl>
         <dl class="p-case"><div><dt>Problem</dt><dd>Big cities overwhelm older travellers.</dd></div><div><dt>Insight</dt><dd>They don’t need more options. They need the next step.</dd></div><div><dt>Approach</dt><dd>A short chat plans the day. The app guides one stop at a time.</dd></div><div><dt>Trade-off</dt><dd>One clear plan, not a map of everything.</dd></div><div><dt>Left out</dt><dd>Bookings and payments, for now.</dd></div></dl>
-        <div class="p-track">
-          <span class="label">Stage</span>
-          <ol aria-label="Stage: Prototype of Concept, Prototype, Beta, App Store"><li class="done"><span>Concept</span></li><li class="now"><span>Prototype</span></li><li class=""><span>Beta</span></li><li class=""><span>App Store</span></li></ol>
-          
-        </div>
       </article>
 
       <article class="product" id="esfero-armilar" aria-labelledby="p-oea">
@@ -98,11 +79,7 @@
         </div>
         <dl class="p-facts"><div><dt>Role</dt><dd>Founder · Product</dd></div><div><dt>Started</dt><dd>Nov 2026</dd></div><div><dt>Built with</dt><dd>Claude · Cloudflare · GitHub</dd></div></dl>
         <dl class="p-case"><div><dt>Problem</dt><dd>Work with AI agents scatters across tools.</dd></div><div><dt>Insight</dt><dd>A founder’s job is decisions, not status checks.</dd></div><div><dt>Approach</dt><dd>Agents report daily. Decisions come first, one tap each.</dd></div><div><dt>Trade-off</dt><dd>One screen, not many views.</dd></div><div><dt>Left out</dt><dd>Team sharing. It’s built for one person.</dd></div></dl>
-        <div class="p-track">
-          <span class="label">Stage</span>
-          <ol aria-label="Stage: Prototype of Concept, Prototype, Beta, App Store"><li class="done"><span>Concept</span></li><li class="now"><span>Prototype</span></li><li class=""><span>Beta</span></li><li class=""><span>App Store</span></li></ol>
-          <a class="p-link" href="demos/o-esfero-armilar.html" target="_blank" rel="noopener">Try the prototype ↗</a>
-        </div>
+        <p class="p-proto"><a class="p-link" href="demos/o-esfero-armilar.html" target="_blank" rel="noopener">Try the prototype ↗</a></p>
       </article>
     </div>
   </section>
@@ -323,7 +300,7 @@
 <script src="js/home.js?v=df280686"></script>
 <script>
 {
-  const body = document.body, now = document.getElementById('now'), bar = document.getElementById('sides');
+  const body = document.body;
   const label = { music: 'Now reading · Music', travel: 'Now reading · Travel', technology: 'Now reading · Technology' };
   const marker = document.getElementById('sides-top');
   // Each side remembers how far down it was read, so switching back returns there rather than starting over.
@@ -333,8 +310,7 @@
     if (was && was !== side) kept[was] = scrollY - (marker.getBoundingClientRect().top + scrollY);
     body.dataset.side = side;
     document.querySelectorAll('main > [data-for]').forEach(el => { el.hidden = el.dataset.for !== side; });
-    document.querySelectorAll('.switch button').forEach(b => b.setAttribute('aria-pressed', b.dataset.pick === side ? 'true' : 'false'));
-    now.textContent = label[side];
+    document.querySelectorAll('[data-pick]').forEach(b => b.setAttribute('aria-pressed', b.dataset.pick === side ? 'true' : 'false'));
     try { history.replaceState(null, '', '#' + side); } catch (e) {}
     if (scroll) toSides(scroll === 'instant', was === side ? null : side);
   }
@@ -342,7 +318,8 @@
   // just above the bar instead: the bar then sits at the top with the start of the chosen side under it.
   function toSides(instant, side) {
     // Back to where this side was left (if it was read past the switch), otherwise the start of the side.
-    const y = marker.getBoundingClientRect().top + scrollY + Math.max(0, (side && kept[side]) || 0);
+    const navH = document.querySelector('body > .nav').offsetHeight;
+    const y = Math.max(0, marker.getBoundingClientRect().top + scrollY - navH + Math.max(0, (side && kept[side]) || 0));
     const smooth = !instant && !matchMedia('(prefers-reduced-motion: reduce)').matches;
     // Desktop scroll snapping would pull a remembered spot back to the top of the section, so pause it
     // until the reader next scrolls or presses a key.
@@ -428,7 +405,7 @@
     f.style.transform = 'scale(' + (box.clientWidth / w) + ')';
   });
   addEventListener('resize', fit); fit();
-  document.querySelectorAll('.switch button, [data-pick]').forEach(b => b.addEventListener('click', () => requestAnimationFrame(fit)));
+  document.querySelectorAll('[data-pick]').forEach(b => b.addEventListener('click', () => requestAnimationFrame(fit)));
 }
 </script>
 </body>

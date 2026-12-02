@@ -354,3 +354,20 @@ footer .fine { margin-top: 72px; padding-top: 20px; border-top: 1px solid var(--
   .p-facts { margin-top: 40px; gap: 12px 28px; }
   .p-track ol { flex-basis: 100%; }
 }
+
+/* simple top: name, side tabs, Atlas, About in one sticky bar */
+body > .nav { position: sticky; top: 0; z-index: 30; background: rgba(12,13,15,.86); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); border-bottom: 1px solid var(--rule); }
+.nav-links { align-items: center; }
+.tabs { display: flex; gap: 4px 24px; margin-right: 12px; padding-right: 28px; border-right: 1px solid var(--rule); }
+.tabs button { position: relative; min-height: 44px; padding: 0; background: none; border: 0; color: var(--mute); font: inherit; cursor: pointer; }
+.tabs button:hover { color: var(--paper); }
+.tabs button[aria-pressed="true"] { color: var(--paper); }
+.tabs button[aria-pressed="true"]::after { content: ""; position: absolute; left: 0; right: 0; bottom: 8px; height: 1px; background: var(--oxide-light); }
+#technology .sec { padding-top: 0; }
+.product:first-of-type { padding-top: 96px; }
+.p-proto { margin: 32px 0 0; }
+@media (max-width: 640px) {
+  .nav-links { width: 100%; justify-content: space-between; }
+  .tabs { margin-right: 0; padding-right: 16px; gap: 4px 16px; }
+  .product:first-of-type { padding-top: 56px; }
+}
