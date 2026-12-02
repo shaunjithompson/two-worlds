@@ -229,8 +229,8 @@ footer .fine { margin-top: 72px; padding-top: 20px; border-top: 1px solid var(--
 .p-fan .p-phone:nth-child(2) { z-index: 2; transform: translateY(-10px); }
 .p-fan .p-phone:nth-child(3) { transform: translateX(-24px) translateY(40px) rotate(7deg); }
 
-.p-tilt { perspective: 2200px; padding: 20px 0 40px; }
-.p-window { position: relative; z-index: 1; transform: rotateX(14deg) rotateY(-10deg) rotateZ(2deg); transform-origin: 50% 60%; border-radius: 14px; overflow: hidden; box-shadow: 0 0 0 1px rgba(238,226,201,.2), 0 60px 120px rgba(0,0,0,.65), 0 20px 40px rgba(0,0,0,.4); }
+.p-tilt { padding: 20px 0 40px; }
+.p-window { position: relative; z-index: 1; max-width: 960px; margin: 0 auto; border-radius: 14px; overflow: hidden; box-shadow: 0 0 0 1px rgba(238,226,201,.2), 0 60px 120px rgba(0,0,0,.65), 0 20px 40px rgba(0,0,0,.4); }
 .p-bar { display: flex; gap: 7px; padding: 12px 14px; background: #EDEDEF; }
 .p-bar i { width: 11px; height: 11px; border-radius: 50%; background: #CFCFD4; }
 .p-screen { position: relative; aspect-ratio: 1440 / 900; overflow: hidden; background: #fff; }
@@ -258,7 +258,7 @@ footer .fine { margin-top: 72px; padding-top: 20px; border-top: 1px solid var(--
   .p-phone { border-radius: 16px; box-shadow: 0 0 0 4px #151512, 0 20px 40px rgba(0,0,0,.55); }
   .p-fan .p-phone:nth-child(1) { transform: translateX(10px) translateY(20px) rotate(-6deg); }
   .p-fan .p-phone:nth-child(3) { transform: translateX(-10px) translateY(20px) rotate(6deg); }
-  .p-window { transform: rotateX(10deg) rotateY(-6deg); border-radius: 8px; }
+  .p-window { border-radius: 8px; }
   .p-bar { padding: 7px 9px; gap: 5px; } .p-bar i { width: 7px; height: 7px; }
   .p-case { grid-template-columns: minmax(0, 1fr); gap: 24px; margin-top: 56px; }
   .p-index a { grid-template-columns: 36px minmax(0, 1fr) 24px; }
@@ -273,3 +273,35 @@ footer .fine { margin-top: 72px; padding-top: 20px; border-top: 1px solid var(--
   footer { padding-top: 56px; }
 }
 #technology { overflow-x: clip; }
+[data-for="technology"] { overflow: clip; }
+
+/* technology: deep space */
+[data-for="technology"] { position: relative; background:
+  radial-gradient(1.2px 1.2px at 12% 18%, rgba(244,236,221,.85), transparent 60%),
+  radial-gradient(1px 1px at 78% 9%, rgba(244,236,221,.7), transparent 60%),
+  radial-gradient(1.4px 1.4px at 64% 36%, rgba(244,236,221,.6), transparent 60%),
+  radial-gradient(1px 1px at 33% 52%, rgba(244,236,221,.55), transparent 60%),
+  radial-gradient(1.2px 1.2px at 88% 64%, rgba(244,236,221,.7), transparent 60%),
+  radial-gradient(1px 1px at 22% 82%, rgba(244,236,221,.5), transparent 60%),
+  radial-gradient(55% 30% at 85% 4%, rgba(168,176,96,.16), transparent 70%),
+  radial-gradient(45% 25% at 8% 38%, rgba(238,226,201,.09), transparent 70%),
+  radial-gradient(60% 30% at 70% 78%, rgba(168,176,96,.10), transparent 70%),
+  linear-gradient(180deg, #12151B 0%, #1B1F29 45%, #141720 100%); }
+[data-for="technology"]::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .8;
+  background-image:
+    radial-gradient(1px 1px at 17px 23px, rgba(244,236,221,.9), transparent 60%),
+    radial-gradient(1px 1px at 83px 71px, rgba(244,236,221,.6), transparent 60%),
+    radial-gradient(1px 1px at 141px 12px, rgba(244,236,221,.5), transparent 60%),
+    radial-gradient(1px 1px at 47px 128px, rgba(244,236,221,.7), transparent 60%),
+    radial-gradient(1px 1px at 173px 157px, rgba(244,236,221,.45), transparent 60%);
+  background-size: 190px 190px; }
+[data-for="technology"]::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .6;
+  background-image: radial-gradient(1px 1px at 61px 97px, rgba(244,236,221,.8), transparent 60%), radial-gradient(1px 1px at 233px 41px, rgba(244,236,221,.6), transparent 60%);
+  background-size: 290px 330px; }
+[data-for="technology"] > section { position: relative; z-index: 1; }
+/* planet horizon behind each product's screens */
+.p-stage::after { content: ""; position: absolute; z-index: 0; left: -35%; right: -35%; top: 58%; height: 220%; border-radius: 50%; pointer-events: none;
+  height: 130%; background: linear-gradient(180deg, rgba(34,38,48,.95) 0%, rgba(24,27,35,.6) 25%, rgba(20,23,32,0) 55%);
+  box-shadow: 0 -1px 0 rgba(238,226,201,.4), 0 -24px 60px rgba(168,176,96,.24), 0 -90px 180px rgba(238,226,201,.10); }
+.p-stage { isolation: isolate; }
+.p-case, .p-meta { position: relative; z-index: 1; }
