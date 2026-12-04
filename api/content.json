@@ -118,7 +118,7 @@
    "stops": [
     {
      "place": "Tashkent",
-     "nativeName": "Toshkent",
+     "nativeName": "Toşkent",
      "country": "Uzbekistan",
      "date": "2015-07-21",
      "caption": "Tashkent, in from Osh across the Fergana Valley. In 2015 the som had two rates, the bank's and the street's, and cash came in bricks of 1,000-som notes. The rates were merged in 2017; today cards and ATMs work.",
@@ -128,12 +128,6 @@
        "small": "https://shaunjithompson.com/assets/sized/tashkent-03-480.webp",
        "alt": "The Navoi Theatre in Tashkent, arched yellow-brick façade with small gold domes, a fountain in the square in front",
        "date": "2015-07-23"
-      },
-      {
-       "url": "https://shaunjithompson.com/assets/tashkent-01.jpg",
-       "small": "https://shaunjithompson.com/assets/sized/tashkent-01-480.webp",
-       "alt": "Traders and shoppers on the ground outside a market hall, produce on cardboard, a woman in a long patterned dress walking past",
-       "date": "2015-07-21"
       },
       {
        "url": "https://shaunjithompson.com/assets/tashkent-02.jpg",
@@ -162,11 +156,26 @@
      ]
     },
     {
+     "place": "Samarkand",
+     "nativeName": "Samarqand",
+     "country": "Uzbekistan",
+     "date": "2015-07-24",
+     "caption": "Samarkand, with the Registan at its centre. Then on to Bukhara.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/samarkand-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/samarkand-01-480.webp",
+       "alt": "Traders and shoppers on the ground outside a market hall in Samarkand, produce on cardboard, a woman in a long patterned dress walking past",
+       "date": "2015-07"
+      }
+     ]
+    },
+    {
      "place": "Bukhara",
      "nativeName": "Buxoro",
      "country": "Uzbekistan",
      "date": "2015-07-25",
-     "caption": "Bukhara, after Samarkand. The old trading domes and madrasas are still streets, shops and car parks.",
+     "caption": "Bukhara. The old trading domes and madrasas are still streets, shops and car parks.",
      "photos": [
       {
        "url": "https://shaunjithompson.com/assets/bukhara-03.jpg",
@@ -208,9 +217,21 @@
        "date": "2015-07-28"
       },
       {
+       "url": "https://shaunjithompson.com/assets/khiva-09.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/khiva-09-480.webp",
+       "alt": "A pale brick façade with stepped brick cornices over three windows, the tiled base of a minaret at the edge, evening light",
+       "date": "2015-07-28"
+      },
+      {
        "url": "https://shaunjithompson.com/assets/khiva-03.jpg",
        "small": "https://shaunjithompson.com/assets/sized/khiva-03-480.webp",
        "alt": "Green-floored gondolas of an old Ferris wheel against a blue sky",
+       "date": "2015-07-28"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/khiva-10.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/khiva-10-480.webp",
+       "alt": "A pedal boat moored in a park pond under faded cartoon and children's posters on a railing, trees behind",
        "date": "2015-07-28"
       },
       {
