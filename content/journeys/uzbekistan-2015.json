@@ -28,18 +28,13 @@
       "native": "Toşkent",
       "country": "Uzbekistan",
       "date": "2015-07-21",
-      "caption": "Tashkent, in from Osh across the Fergana Valley. In 2015 the som had two rates, the bank's and the street's, and cash came in bricks of 1,000-som notes. The rates were merged in 2017; today cards and ATMs work.",
+      "caption": "Tashkent, in from Osh across the Fergana Valley. In 2015 four 1,000-som notes made a dollar, so a day's spending was a stack as thick as a paperback, bound with a rubber band. The two exchange rates were merged in 2017; today cards and ATMs work.",
       "photos": [
         {
           "src": "assets/tashkent-03.jpg",
           "alt": "The Navoi Theatre in Tashkent, arched yellow-brick façade with small gold domes, a fountain in the square in front",
           "lead": true,
           "date": "2015-07-23"
-        },
-        {
-          "src": "assets/tashkent-02.jpg",
-          "alt": "A grocery shop hung with rows of sausages, a shop worker in a branded T-shirt and round sunglasses posing in the aisle",
-          "date": "2015-07-21"
         },
         {
           "src": "assets/tashkent-04.jpg",
@@ -63,11 +58,16 @@
       "native": "Samarqand",
       "country": "Uzbekistan",
       "date": "2015-07-24",
-      "caption": "Samarkand, with the Registan at its centre. Then on to Bukhara.",
+      "caption": "Samarkand, with the Registan at its centre, and its bazaar. Then on to Bukhara.",
       "photos": [
         {
           "src": "assets/samarkand-01.jpg",
           "alt": "Traders and shoppers on the ground outside a market hall in Samarkand, produce on cardboard, a woman in a long patterned dress walking past",
+          "date": "2015-07"
+        },
+        {
+          "src": "assets/samarkand-02.jpg",
+          "alt": "A grocery shop in Samarkand hung with rows of sausages, a shop worker in a branded T-shirt and round sunglasses posing in the aisle",
           "date": "2015-07"
         }
       ]
@@ -139,6 +139,11 @@
           "src": "assets/khiva-05.jpg",
           "alt": "People carrying sacks and bundles through a cotton field, poplars and a shed behind",
           "date": "2015-07-28"
+        },
+        {
+          "src": "assets/khiva-11.jpg",
+          "alt": "The flat roofs, domes and minarets of Khiva's old city from above, evening light, the plain beyond",
+          "date": "2015-07-29"
         },
         {
           "src": "assets/khiva-06.jpg",

@@ -121,19 +121,13 @@
      "nativeName": "Toşkent",
      "country": "Uzbekistan",
      "date": "2015-07-21",
-     "caption": "Tashkent, in from Osh across the Fergana Valley. In 2015 the som had two rates, the bank's and the street's, and cash came in bricks of 1,000-som notes. The rates were merged in 2017; today cards and ATMs work.",
+     "caption": "Tashkent, in from Osh across the Fergana Valley. In 2015 four 1,000-som notes made a dollar, so a day's spending was a stack as thick as a paperback, bound with a rubber band. The two exchange rates were merged in 2017; today cards and ATMs work.",
      "photos": [
       {
        "url": "https://shaunjithompson.com/assets/tashkent-03.jpg",
        "small": "https://shaunjithompson.com/assets/sized/tashkent-03-480.webp",
        "alt": "The Navoi Theatre in Tashkent, arched yellow-brick façade with small gold domes, a fountain in the square in front",
        "date": "2015-07-23"
-      },
-      {
-       "url": "https://shaunjithompson.com/assets/tashkent-02.jpg",
-       "small": "https://shaunjithompson.com/assets/sized/tashkent-02-480.webp",
-       "alt": "A grocery shop hung with rows of sausages, a shop worker in a branded T-shirt and round sunglasses posing in the aisle",
-       "date": "2015-07-21"
       },
       {
        "url": "https://shaunjithompson.com/assets/tashkent-04.jpg",
@@ -160,12 +154,18 @@
      "nativeName": "Samarqand",
      "country": "Uzbekistan",
      "date": "2015-07-24",
-     "caption": "Samarkand, with the Registan at its centre. Then on to Bukhara.",
+     "caption": "Samarkand, with the Registan at its centre, and its bazaar. Then on to Bukhara.",
      "photos": [
       {
        "url": "https://shaunjithompson.com/assets/samarkand-01.jpg",
        "small": "https://shaunjithompson.com/assets/sized/samarkand-01-480.webp",
        "alt": "Traders and shoppers on the ground outside a market hall in Samarkand, produce on cardboard, a woman in a long patterned dress walking past",
+       "date": "2015-07"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/samarkand-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/samarkand-02-480.webp",
+       "alt": "A grocery shop in Samarkand hung with rows of sausages, a shop worker in a branded T-shirt and round sunglasses posing in the aisle",
        "date": "2015-07"
       }
      ]
@@ -245,6 +245,12 @@
        "small": "https://shaunjithompson.com/assets/sized/khiva-05-480.webp",
        "alt": "People carrying sacks and bundles through a cotton field, poplars and a shed behind",
        "date": "2015-07-28"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/khiva-11.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/khiva-11-480.webp",
+       "alt": "The flat roofs, domes and minarets of Khiva's old city from above, evening light, the plain beyond",
+       "date": "2015-07-29"
       },
       {
        "url": "https://shaunjithompson.com/assets/khiva-06.jpg",
