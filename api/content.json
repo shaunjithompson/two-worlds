@@ -1327,32 +1327,23 @@
      ]
     },
     {
-     "place": "Elsen Tasarkhai",
-     "nativeName": "Элсэн Тасархай",
+     "place": "Kharkhorin",
+     "nativeName": "Хархорин",
      "country": "Mongolia",
      "date": "2023-09-10",
-     "caption": "Back through Ulaanbaatar, then west. Elsen Tasarkhai is a strip of sand dunes in the steppe, halfway to Kharkhorin.",
-     "photos": [
-      {
-       "url": "https://shaunjithompson.com/assets/elsen-tasarkhai-01.jpg",
-       "small": "https://shaunjithompson.com/assets/sized/elsen-tasarkhai-01-480.webp",
-       "alt": "Cars pulled up on the sand, ger camps and rocky mountains behind",
-       "date": "2023-09-10"
-      }
-     ]
-    },
-    {
-     "place": "Erdene Zuu",
-     "nativeName": "Эрдэнэ Зуу",
-     "country": "Mongolia",
-     "date": "2023-09-11",
-     "caption": "Erdene Zuu, founded in 1585 near the ruins of Karakorum, the Mongol Empire's capital. It is still a working monastery.",
+     "caption": "Back through Ulaanbaatar and west past the dunes of Elsen Tasarkhai. Erdene Zuu, founded in 1585 near the ruins of Karakorum, is still a working monastery; its wall carries 108 stupas.",
      "photos": [
       {
        "url": "https://shaunjithompson.com/assets/erdene-zuu-01.jpg",
        "small": "https://shaunjithompson.com/assets/sized/erdene-zuu-01-480.webp",
        "alt": "The three main temples of Erdene Zuu behind a red wall, a cobbled path leading to the gate",
        "date": "2023-09-11"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/elsen-tasarkhai-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/elsen-tasarkhai-01-480.webp",
+       "alt": "Cars pulled up on the sand, ger camps and rocky mountains behind",
+       "date": "2023-09-10"
       },
       {
        "url": "https://shaunjithompson.com/assets/erdene-zuu-02.jpg",
@@ -1367,26 +1358,17 @@
        "date": "2023-09-11"
       },
       {
+       "url": "https://shaunjithompson.com/assets/erdene-zuu-05.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/erdene-zuu-05-480.webp",
+       "alt": "A woman in a turquoise deel crossing the grass by a small blue-tiled temple, the stupa wall behind",
+       "date": "2023-09-11"
+      },
+      {
        "url": "https://shaunjithompson.com/assets/erdene-zuu-04.jpg",
        "small": "https://shaunjithompson.com/assets/sized/erdene-zuu-04-480.webp",
        "alt": "Porcelain bowls and a pot painted with horses on a red table in a temple",
        "date": "2023-09-11"
       },
-      {
-       "url": "https://shaunjithompson.com/assets/erdene-zuu-05.jpg",
-       "small": "https://shaunjithompson.com/assets/sized/erdene-zuu-05-480.webp",
-       "alt": "A woman in a turquoise deel crossing the grass by a small blue-tiled temple, the stupa wall behind",
-       "date": "2023-09-11"
-      }
-     ]
-    },
-    {
-     "place": "Kharkhorin",
-     "nativeName": "Хархорин",
-     "country": "Mongolia",
-     "date": "2023-09-11",
-     "caption": "Kharkhorin at dusk. The wall around Erdene Zuu carries 108 stupas.",
-     "photos": [
       {
        "url": "https://shaunjithompson.com/assets/kharkhorin-01.jpg",
        "small": "https://shaunjithompson.com/assets/sized/kharkhorin-01-480.webp",
