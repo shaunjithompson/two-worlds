@@ -1,6 +1,19 @@
 {
   "places": [
     {
+      "id": "uzbekistan",
+      "name": "Uzbekistan",
+      "lon": 64.6,
+      "lat": 41.4,
+      "photos": [
+        "assets/khiva-cover.jpg",
+        "assets/tashkent-03.jpg",
+        "assets/bukhara-03.jpg",
+        "assets/khiva-02.jpg",
+        "assets/khiva-06.jpg"
+      ]
+    },
+    {
       "id": "turkmenistan",
       "name": "Turkmenistan",
       "lon": 58.9,
