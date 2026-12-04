@@ -1,7 +1,7 @@
 /* Two Worlds — photo essay behaviour (armenia-2015, georgia-2015, …).
    The stops are already in the HTML (written by tools/build.py from content/journeys/<slug>.json),
    so the page reads fine without this file. This only adds: reveal on scroll, carousels,
-   the floating stop guide, map ↔ stop linking, the feedback form and the reading bar.
+   the floating stop guide, map ↔ stop linking, the feedback form, the reading bar and the "Read next" order.
    Carousel keys: ←/→ turn the carousel you've clicked into, otherwise the one most on screen
    (at least 40% visible); with none in view the keys scroll the page as usual. Every essay
    gets this, because every essay loads this file (tools/check.py makes sure).
@@ -195,4 +195,14 @@
       new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting) { show(); o.disconnect(); } }), { threshold: 0.6 }).observe(leg);
     }
   }
+
+  // ---- read next: remember essays opened on this device; put unread ones first ----
+  (() => {
+    const me = location.pathname.split('/').pop().replace(/\.html$/, '');
+    let seen = [];
+    try { seen = JSON.parse(localStorage.getItem('tw-read') || '[]'); } catch (e) {}
+    if (me && !seen.includes(me)) { seen.push(me); try { localStorage.setItem('tw-read', JSON.stringify(seen.slice(-50))); } catch (e) {} }
+    const ul = document.querySelector('.related ul');
+    if (ul) [...ul.children].filter(li => seen.includes(li.firstElementChild.dataset.slug)).forEach(li => ul.appendChild(li));
+  })();
 })();

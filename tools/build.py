@@ -10,6 +10,8 @@ What it does (all steps are safe to repeat):
   2. Essays: writes each journey's stops, dates, music card and before/after links from
      content/journeys/<slug>.json into <slug>.html, between <!-- diary:start --> and <!-- diary:end -->.
      The page is complete without JavaScript, and search engines can read it.
+     Also writes "Read next" (between <!-- related:start --> and <!-- related:end -->): other essays ranked
+     by distance on the map, same year, a score, newly published. js/essay.js puts ones the reader hasn't opened first.
   3. Images on every page: adds width/height (no layout jump), srcset/sizes (phones get the
      small file), fetchpriority="high" on the first image, loading="lazy" after the third.
      Add data-keep to an <img> to leave it alone; data-sizes="…" to set its sizes.
@@ -238,8 +240,52 @@ def build_essay(slug):
         s = re.sub(r'(<div id="' + k + r'">).*?(</div>)', lambda mm: mm.group(1) + inner + mm.group(2), s, flags=re.S)
     html_, n = diary(data, lang)
     s = re.sub(r'(<!-- diary:start -->).*?(<!-- diary:end -->)', lambda mm: mm.group(1) + '\n' + html_ + '\n' + mm.group(2), s, flags=re.S)
+    if '<!-- related:start -->' not in s and '<nav class="wrap more"' in s:
+        s = s.replace('<nav class="wrap more"', '<!-- related:start --><!-- related:end -->\n\n<nav class="wrap more"', 1)
+    s = re.sub(r'(<!-- related:start -->).*?(<!-- related:end -->)', lambda mm: mm.group(1) + related_html(slug) + mm.group(2), s, flags=re.S)
     open(path, 'w', encoding='utf-8').write(s)
     return n
+
+
+# ---------- 2b. read next ----------
+RELATED_SHOWN, RELATED_KEPT = 3, 5  # cards on screen; candidates in the HTML (js/essay.js puts unread ones first)
+
+def _km(a, b):
+    from math import radians, sin, cos, asin, sqrt
+    la1, lo1, la2, lo2 = map(radians, (a['lat'], a['lon'], b['lat'], b['lon']))
+    h = sin((la2 - la1) / 2) ** 2 + cos(la1) * cos(la2) * sin((lo2 - lo1) / 2) ** 2
+    return 12742 * asin(sqrt(h))
+
+def related(slug):
+    """Other published essays, best first: near on the map, same year on the road, a score to go with it,
+    newly published. The essays already linked as Before/After are left out."""
+    j = JOURNEYS[slug]; here = PLACES.get(j.get('place'))
+    linked = {((j.get(k) or {}).get('url') or '').split('#')[0][:-5] for k in ('before', 'after')}
+    newest = max((o['published'] for o in JOURNEYS.values() if o.get('published')), default='')
+    out = []
+    for o in JOURNEYS.values():
+        if o['slug'] in linked | {slug} or not o.get('published'):
+            continue
+        there = PLACES.get(o.get('place'))
+        km = _km(here, there) if here and there else 20000
+        why = 'Nearby' if km < 1500 else 'Same journey' if o['date'][:4] == j['date'][:4] else 'With a score' if o.get('music') else 'New' if o['published'] == newest else ''
+        score = (3 / (1 + km / 1500) + (1 if o['date'][:4] == j['date'][:4] else 0)
+                 + (.5 if o.get('music') else 0) + (.3 if o['published'] == newest else 0))
+        out.append((score, o, why))
+    return sorted(out, key=lambda t: (-t[0], t[1]['slug']))[:RELATED_KEPT]
+
+def related_html(slug):
+    cards = []
+    for _, o, why in related(slug):
+        c = o.get('cover') or {}
+        cards.append(f'<li><a href="{o["slug"]}.html" data-slug="{o["slug"]}">'
+                     f'<img src="{esc(c.get("src", "").lstrip("/"))}" alt="" data-sizes="(max-width: 700px) 100vw, 33vw">'
+                     f'<span class="mono">{esc(o["title"])} · {o["date"][:4]}' + (f' · <b>{why}</b>' if why else '') + '</span>'
+                     f'<span class="serif">{esc(o.get("subtitle"))}</span></a></li>')
+    if not cards:
+        return ''
+    return ('\n<section class="wrap related" aria-labelledby="rel-h" data-shown="' + str(RELATED_SHOWN) + '">'
+            '<h2 id="rel-h" class="mono">Read next</h2><ul>' + ''.join(cards) + '</ul></section>\n')
 
 
 # ---------- 3. image attributes ----------
