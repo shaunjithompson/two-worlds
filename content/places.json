@@ -1,6 +1,19 @@
 {
   "places": [
     {
+      "id": "mongolia",
+      "name": "Mongolia",
+      "lon": 103.8,
+      "lat": 46.9,
+      "photos": [
+        "assets/kharkhorin-cover.jpg",
+        "assets/ulaanbaatar-01.jpg",
+        "assets/darkhan-01.jpg",
+        "assets/erdenet-01.jpg",
+        "assets/erdene-zuu-01.jpg"
+      ]
+    },
+    {
       "id": "uzbekistan",
       "name": "Uzbekistan",
       "lon": 64.6,
