@@ -203,6 +203,14 @@
     try { seen = JSON.parse(localStorage.getItem('tw-read') || '[]'); } catch (e) {}
     if (me && !seen.includes(me)) { seen.push(me); try { localStorage.setItem('tw-read', JSON.stringify(seen.slice(-50))); } catch (e) {} }
     const ul = document.querySelector('.related ul');
-    if (ul) [...ul.children].filter(li => seen.includes(li.firstElementChild.dataset.slug)).forEach(li => ul.appendChild(li));
+    if (!ul) return;
+    [...ul.children].filter(li => seen.includes(li.firstElementChild.dataset.slug)).forEach(li => ul.appendChild(li));
+    const btns = document.querySelector('.rel-btns'), prev = btns.querySelector('.prev'), next = btns.querySelector('.next');
+    const step = () => ul.children[0].offsetWidth + parseFloat(getComputedStyle(ul).columnGap || 0);
+    const upd = () => { prev.disabled = ul.scrollLeft < 4; next.disabled = ul.scrollLeft + ul.clientWidth >= ul.scrollWidth - 4; btns.hidden = ul.scrollWidth <= ul.clientWidth + 4; };
+    prev.addEventListener('click', () => ul.scrollBy({ left: -step() }));
+    next.addEventListener('click', () => ul.scrollBy({ left: step() }));
+    ul.addEventListener('scroll', upd, { passive: true }); addEventListener('resize', upd);
+    upd();
   })();
 })();

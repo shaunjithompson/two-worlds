@@ -248,7 +248,7 @@ def build_essay(slug):
 
 
 # ---------- 2b. read next ----------
-RELATED_SHOWN, RELATED_KEPT = 3, 5  # cards on screen; candidates in the HTML (js/essay.js puts unread ones first)
+RELATED_KEPT = 5  # essays in the carousel (js/essay.js puts unread ones first)
 
 def _km(a, b):
     from math import radians, sin, cos, asin, sqrt
@@ -284,8 +284,10 @@ def related_html(slug):
                      f'<span class="serif">{esc(o.get("subtitle"))}</span></a></li>')
     if not cards:
         return ''
-    return ('\n<section class="wrap related" aria-labelledby="rel-h" data-shown="' + str(RELATED_SHOWN) + '">'
-            '<h2 id="rel-h" class="mono">Read next</h2><ul>' + ''.join(cards) + '</ul></section>\n')
+    return ('\n<section class="wrap related" aria-labelledby="rel-h"><div class="rel-head"><h2 id="rel-h" class="mono">Read next</h2>'
+            '<span class="rel-btns" hidden><button type="button" class="prev" aria-label="Previous">←</button>'
+            '<button type="button" class="next" aria-label="Next">→</button></span></div>'
+            '<ul tabindex="0" aria-label="Read next, scroll sideways">' + ''.join(cards) + '</ul></section>\n')
 
 
 # ---------- 3. image attributes ----------
