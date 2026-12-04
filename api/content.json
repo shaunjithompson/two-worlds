@@ -1099,6 +1099,291 @@
      ]
     }
    ]
+  },
+  {
+   "id": "mongolia-2023",
+   "country": "Mongolia",
+   "title": "Mongolia, from Ulaanbaatar to Kharkhorin",
+   "travelled": "2023-09",
+   "published": "2026-12-04",
+   "summary": "Photos from a short trip to Mongolia in September 2023: Ulaanbaatar on the weekend Pope Francis arrived, north by train to Darkhan and Erdenet, on to Bulgan, then back through the capital and west to Kharkhorin.",
+   "url": "https://shaunjithompson.com/mongolia-2023.html",
+   "cover": "https://shaunjithompson.com/assets/kharkhorin-cover.jpg",
+   "stops": [
+    {
+     "place": "Ulaanbaatar",
+     "nativeName": "Улаанбаатар",
+     "country": "Mongolia",
+     "date": "2023-09-02",
+     "caption": "I arrived the same weekend as Pope Francis, the first pope to visit Mongolia: a state welcome on Sükhbaatar Square, then Mass at the Steppe Arena for a Catholic community of about 1,500.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/ulaanbaatar-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/ulaanbaatar-01-480.webp",
+       "alt": "The ceremonial guard in red and blue lining the steps of the Government Palace, the bronze Chinggis Khaan statue seated behind, at the welcome for Pope Francis",
+       "date": "2023-09-02"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/ulaanbaatar-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/ulaanbaatar-02-480.webp",
+       "alt": "Police spaced across Sükhbaatar Square in front of the Government Palace on the morning of the papal welcome",
+       "date": "2023-09-02"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/ulaanbaatar-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/ulaanbaatar-03-480.webp",
+       "alt": "Pope Francis saying Mass at the Steppe Arena, shown on a screen above the altar and a crowd of thousands",
+       "date": "2023-09-03"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/ulaanbaatar-04.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/ulaanbaatar-04-480.webp",
+       "alt": "People walking past a tiled wall marking thirty years of the Democratic Revolution, Soviet-era apartment blocks behind",
+       "date": "2023-09-02"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/ulaanbaatar-05.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/ulaanbaatar-05-480.webp",
+       "alt": "Three monks in maroon robes crossing a sunlit monastery courtyard, gilded roofs behind",
+       "date": "2023-09-04"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/ulaanbaatar-06.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/ulaanbaatar-06-480.webp",
+       "alt": "A woman in a painted jacket choosing from a wall of sunglasses at a street stall",
+       "date": "2023-09-04"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/ulaanbaatar-07.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/ulaanbaatar-07-480.webp",
+       "alt": "The Choijin Lama Temple, now a museum, with an unfinished concrete tower block behind",
+       "date": "2023-09-04"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/ulaanbaatar-08.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/ulaanbaatar-08-480.webp",
+       "alt": "Students queueing at a graffiti-painted food truck in central Ulaanbaatar",
+       "date": "2023-09-04"
+      }
+     ]
+    },
+    {
+     "place": "Darkhan",
+     "nativeName": "Дархан",
+     "country": "Mongolia",
+     "date": "2023-09-05",
+     "caption": "North by train to Darkhan, built from 1961 as an industrial town. The name means blacksmith.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/darkhan-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/darkhan-01-480.webp",
+       "alt": "Two men walking past a painted wall that reads Darkhan above a tree-lined avenue",
+       "date": "2023-09-06"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/darkhan-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/darkhan-02-480.webp",
+       "alt": "An open-plan sleeper carriage with folded bedding on the bunks, on the train north from Ulaanbaatar",
+       "date": "2023-09-05"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/darkhan-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/darkhan-03-480.webp",
+       "alt": "A wooden hut by a willow-lined river below larch-topped hills, on the way north",
+       "date": "2023-09-05"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/darkhan-04.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/darkhan-04-480.webp",
+       "alt": "The Nomin wholesale store in a Soviet-era building, a steel relief of two workers over the entrance",
+       "date": "2023-09-05"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/darkhan-05.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/darkhan-05-480.webp",
+       "alt": "Instant noodles, crockery and school supplies on the wholesale store floor, from above",
+       "date": "2023-09-05"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/darkhan-06.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/darkhan-06-480.webp",
+       "alt": "White pavilion tents set out on a paved square for an autumn market",
+       "date": "2023-09-06"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/darkhan-07.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/darkhan-07-480.webp",
+       "alt": "A twin-section diesel locomotive crossing the steppe on the edge of town",
+       "date": "2023-09-06"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/darkhan-08.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/darkhan-08-480.webp",
+       "alt": "Butter lamps burning in brass cups beside a temple window",
+       "date": "2023-09-06"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/darkhan-09.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/darkhan-09-480.webp",
+       "alt": "Sacks of potatoes and onions and a few watermelons sold from a van",
+       "date": "2023-09-06"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/darkhan-10.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/darkhan-10-480.webp",
+       "alt": "A railway snowplough, Strug No. 33, standing at the station in summer",
+       "date": "2023-09-06"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/darkhan-11.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/darkhan-11-480.webp",
+       "alt": "A white plaster relief of running figures and a camel above rows of seats in the station waiting hall",
+       "date": "2023-09-06"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/darkhan-12.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/darkhan-12-480.webp",
+       "alt": "Men waiting at the door of a meat shop under a sign reading Мах, meat",
+       "date": "2023-09-06"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/darkhan-13.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/darkhan-13-480.webp",
+       "alt": "A butcher eating at her bench beside a band saw and a set of scales",
+       "date": "2023-09-06"
+      }
+     ]
+    },
+    {
+     "place": "Erdenet",
+     "nativeName": "Эрдэнэт",
+     "country": "Mongolia",
+     "date": "2023-09-07",
+     "caption": "Erdenet, built in the 1970s around one of Asia's largest copper mines. Its name means with treasure.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/erdenet-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/erdenet-01-480.webp",
+       "alt": "Horses grazing in the shade of insulated heating pipes, the terraced waste heaps of the copper mine behind",
+       "date": "2023-09-07"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/erdenet-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/erdenet-02-480.webp",
+       "alt": "A herd of horses crossing a road in town past a car garage",
+       "date": "2023-09-07"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/erdenet-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/erdenet-03-480.webp",
+       "alt": "Five giant mining-truck tyres painted in Olympic colours, heating pipes in the grass in front",
+       "date": "2023-09-07"
+      }
+     ]
+    },
+    {
+     "place": "Bulgan",
+     "nativeName": "Булган",
+     "country": "Mongolia",
+     "date": "2023-09-08",
+     "caption": "Bulgan, a quiet provincial town an hour from Erdenet. The province was founded in 1938.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/bulgan-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/bulgan-01-480.webp",
+       "alt": "A group gathered at the foot of an equestrian statue on Bulgan's main square",
+       "date": "2023-09-08"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/bulgan-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/bulgan-02-480.webp",
+       "alt": "Diamond panels spelling Bulgan 82, for the province's 82nd year in 2020",
+       "date": "2023-09-08"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/bulgan-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/bulgan-03-480.webp",
+       "alt": "Bulgan 1938 in blue panels on a pink wall, beside a gear and an ear of wheat",
+       "date": "2023-09-09"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/bulgan-04.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/bulgan-04-480.webp",
+       "alt": "Empty iron bedsteads in a bare room with a slogan painted along the wall",
+       "date": "2023-09-08"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/bulgan-05.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/bulgan-05-480.webp",
+       "alt": "Two old Czech slot machines under a poster of Mongolia's khans",
+       "date": "2023-09-09"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/bulgan-06.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/bulgan-06-480.webp",
+       "alt": "A badger in a cardboard box at a roadside stop",
+       "date": "2023-09-09"
+      }
+     ]
+    },
+    {
+     "place": "Kharkhorin",
+     "nativeName": "Хархорин",
+     "country": "Mongolia",
+     "date": "2023-09-10",
+     "caption": "Back through Ulaanbaatar and west past the dunes of Elsen Tasarkhai. Erdene Zuu, founded in 1585 near the ruins of Karakorum, is still a working monastery; its wall carries 108 stupas.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/erdene-zuu-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/erdene-zuu-01-480.webp",
+       "alt": "The three main temples of Erdene Zuu behind a red wall, a cobbled path leading to the gate",
+       "date": "2023-09-11"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/elsen-tasarkhai-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/elsen-tasarkhai-01-480.webp",
+       "alt": "Cars pulled up on the sand, ger camps and rocky mountains behind",
+       "date": "2023-09-10"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/erdene-zuu-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/erdene-zuu-02-480.webp",
+       "alt": "Through a temple's open doors, painted with vajras, to a cobbled courtyard and a gate",
+       "date": "2023-09-11"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/erdene-zuu-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/erdene-zuu-03-480.webp",
+       "alt": "Ceremonial hats on a red case of scriptures wrapped in orange cloth",
+       "date": "2023-09-11"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/erdene-zuu-05.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/erdene-zuu-05-480.webp",
+       "alt": "A woman in a turquoise deel crossing the grass by a small blue-tiled temple, the stupa wall behind",
+       "date": "2023-09-11"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/erdene-zuu-04.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/erdene-zuu-04-480.webp",
+       "alt": "Porcelain bowls and a pot painted with horses on a red table in a temple",
+       "date": "2023-09-11"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/kharkhorin-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/kharkhorin-01-480.webp",
+       "alt": "A truck blurring past at sunset on the main road through Kharkhorin",
+       "date": "2023-09-11"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/kharkhorin-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/kharkhorin-02-480.webp",
+       "alt": "White stupas along the brick wall of Erdene Zuu in evening light",
+       "date": "2023-09-12"
+      }
+     ]
+    }
+   ]
   }
  ],
  "works": [
