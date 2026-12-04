@@ -1,5 +1,6 @@
 /* Two Worlds — places on the map. Made by tools/build.py from content/; do not edit by hand. */
 window.TW_PLACES = [
+{"id": "uzbekistan", "name": "Uzbekistan", "lon": 64.6, "lat": 41.4, "kinds": ["been"], "imgs": ["assets/khiva-cover.jpg", "assets/tashkent-03.jpg", "assets/bukhara-03.jpg", "assets/khiva-02.jpg", "assets/khiva-06.jpg"], "when": "2015-07", "label": "Travelled July 2015 · Photo essay", "essay": "uzbekistan-2015.html"},
 {"id": "turkmenistan", "name": "Turkmenistan", "lon": 58.9, "lat": 39.4, "kinds": ["been"], "imgs": ["assets/ashgabat-cover.jpg", "assets/dashoguz-01.jpg", "assets/dashoguz-07.jpg", "assets/ashgabat-04.jpg", "assets/ashgabat-01.jpg"], "when": "2015-07", "label": "Travelled July 2015 · Photo essay", "essay": "turkmenistan-2015.html"},
 {"id": "iran", "name": "Iran", "lon": 53.7, "lat": 32.4, "kinds": ["been"], "imgs": ["assets/tehran-cover.jpg", "assets/mashhad-01.jpg", "assets/golestan-01.jpg", "assets/tehran-01.jpg", "assets/tabriz-01.jpg"], "when": "2015-08", "label": "Travelled August 2015 · Photo essay", "essay": "iran-2015.html"},
 {"id": "armenia", "name": "Armenia", "lon": 45.0, "lat": 40.2, "kinds": ["been", "music"], "imgs": ["assets/sevan-sunset.jpg", "assets/kapan-01.jpg", "assets/goris-02.jpg", "assets/sevanavank.jpg", "assets/yer-07.jpg"], "when": "2015-08", "label": "Travelled August 2015 · Photo essay", "essay": "armenia-2015.html", "music": "À la côte de la mer de Gegham", "score": "a-la-cote-de-la-mer-de-gegham.html", "scoreText": "Score"},
@@ -11,4 +12,4 @@ window.TW_PLACES = [
 {"id": "journey", "name": "West Africa", "lon": -6.84, "lat": 34.02, "kinds": ["next"], "imgs": ["assets/todra-cover.jpg"], "when": "2026", "label": "Next journey · Departs 2026", "essay": "west-africa-2026-27.html", "essayText": "About the journey"}
 ];
 window.TW_ROUTE_NEXT = [-6.84, 34.02, -7.99, 31.63, -9.6, 30.42, -13.2, 27.15, -15.93, 23.7, -17.03, 20.94, -15.98, 18.08, -16.49, 16.03, -17.45, 14.69, -16.58, 13.45, -16.27, 12.58, -15.6, 11.86, -13.68, 9.54, -13.23, 8.48, -10.8, 6.3, -5.28, 6.82, -4.02, 5.35];
-window.TW_ROUTE_TRAVELLED = [[58.9, 39.4, 53.7, 32.4, 45.0, 40.2, 43.6, 42.1, 35.0, 39.2]];
+window.TW_ROUTE_TRAVELLED = [[64.6, 41.4, 58.9, 39.4, 53.7, 32.4, 45.0, 40.2, 43.6, 42.1, 35.0, 39.2]];
