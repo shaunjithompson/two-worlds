@@ -5,7 +5,11 @@
   "date": "2026-12",
   "published": "2026-12-10",
   "leg": "West Africa, 2026–27",
+  "legUrl": "west-africa-2026-27.html",
   "standfirst": "My second time in Morocco, and the first stop on the West Africa journey: Rabat, Casablanca, Marrakesh, then south through Laayoune.",
+  "card": {
+    "blurb": "Photos from Morocco in December 2026, the first leg of the West Africa journey, from Rabat to the Western Sahara."
+  },
   "cover": {
     "src": "assets/rabat-cover.jpg",
     "alt": "Rabat lighthouse lit by the setting sun above the ochre walls of an old fort, a woman and child on the square below",
