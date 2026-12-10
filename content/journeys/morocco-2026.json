@@ -32,18 +32,13 @@
       "native": "الرباط",
       "country": "Morocco",
       "date": "2026-12-02",
-      "caption": "Sfenj for breakfast, fried fish for lunch, the Kasbah of the Udayas at sunset.",
+      "caption": "Fried fish for lunch, the Kasbah of the Udayas at sunset.",
       "photos": [
         {
           "src": "assets/rabat-05.jpg",
           "alt": "A boy with a tray of sfenj on the steps above the Bou Regreg, a man making tea, a painted boat crossing below",
           "date": "2026-12-02",
           "lead": true
-        },
-        {
-          "src": "assets/rabat-01.jpg",
-          "alt": "Sfenj and a glass of mint tea on a steel counter, cooks frying behind",
-          "date": "2026-12-02"
         },
         {
           "src": "assets/rabat-02.jpg",
@@ -72,7 +67,7 @@
       "native": "الدار البيضاء",
       "country": "Morocco",
       "date": "2026-12-03",
-      "caption": "Art deco boulevards by day, the old medina by evening.",
+      "caption": "Art deco boulevards by day, the old medina by evening, sfenj and mint tea the next morning.",
       "photos": [
         {
           "src": "assets/casablanca-03.jpg",
@@ -114,6 +109,11 @@
           "src": "assets/casablanca-08.jpg",
           "alt": "A carved horseshoe doorway beside a painted sign for Hammam Ezzitouna, for men",
           "date": "2026-12-01"
+        },
+        {
+          "src": "assets/casablanca-09.jpg",
+          "alt": "Sfenj and a glass of mint tea on a steel counter, cooks frying behind",
+          "date": "2026-12-02"
         }
       ]
     },

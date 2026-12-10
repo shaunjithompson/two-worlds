@@ -1401,18 +1401,12 @@
      "nativeName": "الرباط",
      "country": "Morocco",
      "date": "2026-12-02",
-     "caption": "Sfenj for breakfast, fried fish for lunch, the Kasbah of the Udayas at sunset.",
+     "caption": "Fried fish for lunch, the Kasbah of the Udayas at sunset.",
      "photos": [
       {
        "url": "https://shaunjithompson.com/assets/rabat-05.jpg",
        "small": "https://shaunjithompson.com/assets/sized/rabat-05-480.webp",
        "alt": "A boy with a tray of sfenj on the steps above the Bou Regreg, a man making tea, a painted boat crossing below",
-       "date": "2026-12-02"
-      },
-      {
-       "url": "https://shaunjithompson.com/assets/rabat-01.jpg",
-       "small": "https://shaunjithompson.com/assets/sized/rabat-01-480.webp",
-       "alt": "Sfenj and a glass of mint tea on a steel counter, cooks frying behind",
        "date": "2026-12-02"
       },
       {
@@ -1446,7 +1440,7 @@
      "nativeName": "الدار البيضاء",
      "country": "Morocco",
      "date": "2026-12-03",
-     "caption": "Art deco boulevards by day, the old medina by evening.",
+     "caption": "Art deco boulevards by day, the old medina by evening, sfenj and mint tea the next morning.",
      "photos": [
       {
        "url": "https://shaunjithompson.com/assets/casablanca-03.jpg",
@@ -1495,6 +1489,12 @@
        "small": "https://shaunjithompson.com/assets/sized/casablanca-08-480.webp",
        "alt": "A carved horseshoe doorway beside a painted sign for Hammam Ezzitouna, for men",
        "date": "2026-12-01"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/casablanca-09.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/casablanca-09-480.webp",
+       "alt": "Sfenj and a glass of mint tea on a steel counter, cooks frying behind",
+       "date": "2026-12-02"
       }
      ]
     },
