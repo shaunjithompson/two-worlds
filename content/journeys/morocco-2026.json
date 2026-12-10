@@ -1,11 +1,11 @@
 {
   "title": "Morocco",
   "titleNative": "المغرب",
-  "subtitle": "from Casablanca to Marrakesh",
+  "subtitle": "from Casablanca to Laayoune",
   "date": "2026-12",
   "published": "2026-12-10",
   "leg": "West Africa, 2026–27",
-  "standfirst": "My second time in Morocco, and the first stop on the West Africa journey: Casablanca, Rabat at sunset, then Marrakesh.",
+  "standfirst": "My second time in Morocco, and the first stop on the West Africa journey: Casablanca, Rabat at sunset, Marrakesh, then south to Laayoune.",
   "cover": {
     "src": "assets/rabat-cover.jpg",
     "alt": "Rabat lighthouse lit by the setting sun above the ochre walls of an old fort, a woman and child on the square below",
@@ -17,8 +17,8 @@
     "url": "west-africa-2026-27.html"
   },
   "after": {
-    "place": "Agadir",
-    "country": "Morocco",
+    "place": "Nouadhibou",
+    "country": "Mauritania",
     "url": ""
   },
   "place": "morocco",
@@ -170,6 +170,76 @@
           "src": "assets/marrakesh-10.jpg",
           "alt": "Two men stacking hides in late sun beside an ochre wall, the tannery pits in front",
           "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "place": "Laayoune",
+      "native": "العيون",
+      "country": "Western Sahara",
+      "date": "2026-12-07",
+      "caption": "Laayoune in the morning, then the desert road south along the coast.",
+      "photos": [
+        {
+          "src": "assets/laayoune-02.jpg",
+          "alt": "Orange dunes in early sun across the lagoon of the Saguia el-Hamra, reeds in front",
+          "lead": true,
+          "date": "2026-12-07"
+        },
+        {
+          "src": "assets/laayoune-01.jpg",
+          "alt": "Three arched shopfronts in pink and white with painted triangles, a street lamp in front",
+          "date": "2026-12-07"
+        },
+        {
+          "src": "assets/laayoune-03.jpg",
+          "alt": "Pigeons rising over reeds beside tall palms and a parked digger, the town on the far bank",
+          "date": "2026-12-07"
+        },
+        {
+          "src": "assets/laayoune-04.jpg",
+          "alt": "A man crossing an empty square towards a tiled tower, pigeons overhead",
+          "date": "2026-12-07"
+        },
+        {
+          "src": "assets/laayoune-05.jpg",
+          "alt": "An empty concrete skate bowl, palms and a hotel behind",
+          "date": "2026-12-07"
+        },
+        {
+          "src": "assets/laayoune-06.jpg",
+          "alt": "A fruit stall under an awning on a peach-coloured street",
+          "date": "2026-12-07"
+        },
+        {
+          "src": "assets/laayoune-07.jpg",
+          "alt": "A man on a ladder painting the sign on a brightly decorated kindergarten wall",
+          "date": "2026-12-07"
+        },
+        {
+          "src": "assets/laayoune-08.jpg",
+          "alt": "Fried fish with onion, cucumber and sauce on a counter in a roadside restaurant",
+          "date": "2026-12-07"
+        },
+        {
+          "src": "assets/laayoune-09.jpg",
+          "alt": "An old Land Rover and a Nissan pickup at a desert fuel station",
+          "date": "2026-12-07"
+        },
+        {
+          "src": "assets/laayoune-10.jpg",
+          "alt": "A tarpaulin-wrapped water truck inside a breeze-block wall, flat desert beyond",
+          "date": "2026-12-07"
+        },
+        {
+          "src": "assets/laayoune-11.jpg",
+          "alt": "An older man in a hooded djellaba at a table in an empty roadside café",
+          "date": "2026-12-07"
+        },
+        {
+          "src": "assets/laayoune-12.jpg",
+          "alt": "A cabin on the cliff top above the Atlantic at dusk",
+          "date": "2026-12-07"
         }
       ]
     }

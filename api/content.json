@@ -1388,11 +1388,11 @@
   {
    "id": "morocco-2026",
    "country": "Morocco",
-   "title": "Morocco, from Casablanca to Marrakesh",
+   "title": "Morocco, from Casablanca to Laayoune",
    "travelled": "2026-12",
    "published": "2026-12-10",
    "leg": "West Africa, 2026–27",
-   "summary": "My second time in Morocco, and the first stop on the West Africa journey: Casablanca, Rabat at sunset, then Marrakesh.",
+   "summary": "My second time in Morocco, and the first stop on the West Africa journey: Casablanca, Rabat at sunset, Marrakesh, then south to Laayoune.",
    "url": "https://shaunjithompson.com/morocco-2026.html",
    "cover": "https://shaunjithompson.com/assets/rabat-cover.jpg",
    "stops": [
@@ -1564,6 +1564,87 @@
        "small": "https://shaunjithompson.com/assets/sized/marrakesh-10-480.webp",
        "alt": "Two men stacking hides in late sun beside an ochre wall, the tannery pits in front",
        "date": "2026-12-05"
+      }
+     ]
+    },
+    {
+     "place": "Laayoune",
+     "nativeName": "العيون",
+     "country": "Western Sahara",
+     "date": "2026-12-07",
+     "caption": "Laayoune in the morning, then the desert road south along the coast.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/laayoune-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/laayoune-02-480.webp",
+       "alt": "Orange dunes in early sun across the lagoon of the Saguia el-Hamra, reeds in front",
+       "date": "2026-12-07"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/laayoune-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/laayoune-01-480.webp",
+       "alt": "Three arched shopfronts in pink and white with painted triangles, a street lamp in front",
+       "date": "2026-12-07"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/laayoune-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/laayoune-03-480.webp",
+       "alt": "Pigeons rising over reeds beside tall palms and a parked digger, the town on the far bank",
+       "date": "2026-12-07"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/laayoune-04.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/laayoune-04-480.webp",
+       "alt": "A man crossing an empty square towards a tiled tower, pigeons overhead",
+       "date": "2026-12-07"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/laayoune-05.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/laayoune-05-480.webp",
+       "alt": "An empty concrete skate bowl, palms and a hotel behind",
+       "date": "2026-12-07"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/laayoune-06.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/laayoune-06-480.webp",
+       "alt": "A fruit stall under an awning on a peach-coloured street",
+       "date": "2026-12-07"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/laayoune-07.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/laayoune-07-480.webp",
+       "alt": "A man on a ladder painting the sign on a brightly decorated kindergarten wall",
+       "date": "2026-12-07"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/laayoune-08.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/laayoune-08-480.webp",
+       "alt": "Fried fish with onion, cucumber and sauce on a counter in a roadside restaurant",
+       "date": "2026-12-07"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/laayoune-09.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/laayoune-09-480.webp",
+       "alt": "An old Land Rover and a Nissan pickup at a desert fuel station",
+       "date": "2026-12-07"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/laayoune-10.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/laayoune-10-480.webp",
+       "alt": "A tarpaulin-wrapped water truck inside a breeze-block wall, flat desert beyond",
+       "date": "2026-12-07"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/laayoune-11.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/laayoune-11-480.webp",
+       "alt": "An older man in a hooded djellaba at a table in an empty roadside café",
+       "date": "2026-12-07"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/laayoune-12.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/laayoune-12-480.webp",
+       "alt": "A cabin on the cliff top above the Atlantic at dusk",
+       "date": "2026-12-07"
       }
      ]
     }
