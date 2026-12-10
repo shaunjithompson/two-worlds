@@ -1388,11 +1388,11 @@
   {
    "id": "morocco-2026",
    "country": "Morocco",
-   "title": "Morocco, from Casablanca to Rabat",
+   "title": "Morocco, from Casablanca to Marrakesh",
    "travelled": "2026-12",
    "published": "2026-12-10",
    "leg": "West Africa, 2026–27",
-   "summary": "My second time in Morocco, and the first stop on the West Africa journey: a day in Casablanca, then Rabat at sunset.",
+   "summary": "My second time in Morocco, and the first stop on the West Africa journey: Casablanca, Rabat at sunset, then Marrakesh.",
    "url": "https://shaunjithompson.com/morocco-2026.html",
    "cover": "https://shaunjithompson.com/assets/rabat-cover.jpg",
    "stops": [
@@ -1495,6 +1495,75 @@
        "small": "https://shaunjithompson.com/assets/sized/rabat-06-480.webp",
        "alt": "People along the parapet of a square above the sea at dusk, iron lamps and a whitewashed house",
        "date": "2026-12-02"
+      }
+     ]
+    },
+    {
+     "place": "Marrakesh",
+     "nativeName": "مراكش",
+     "country": "Morocco",
+     "date": "2026-12-04",
+     "caption": "Palaces, tanneries and the medina, from the grills at dusk to the mechoui stalls.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/marrakesh-05.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/marrakesh-05-480.webp",
+       "alt": "A stork on a brick pillar above the ruined pisé walls of the El Badi Palace",
+       "date": "2026-12-05"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/marrakesh-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/marrakesh-01-480.webp",
+       "alt": "A couple grilling skewers in the smoke of a street grill at dusk, a pink wall behind",
+       "date": "2026-12-04"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/marrakesh-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/marrakesh-02-480.webp",
+       "alt": "Monkfish and fish steaks with lime and chillies on a blue stall, stencilled lettering on the wall behind",
+       "date": "2026-12-05"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/marrakesh-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/marrakesh-03-480.webp",
+       "alt": "A motorbike riding into a smoky market lane under yellow umbrellas",
+       "date": "2026-12-05"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/marrakesh-04.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/marrakesh-04-480.webp",
+       "alt": "A cat crossing a cobbled pink alley under dried leaves and woven hangings",
+       "date": "2026-12-05"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/marrakesh-06.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/marrakesh-06-480.webp",
+       "alt": "Red painted doors with coloured glass in a tiled porch, Bahia Palace",
+       "date": "2026-12-05"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/marrakesh-07.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/marrakesh-07-480.webp",
+       "alt": "An empty room with a zellige fireplace, a chequered tile floor and a painted ceiling, Bahia Palace",
+       "date": "2026-12-05"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/marrakesh-08.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/marrakesh-08-480.webp",
+       "alt": "A man sitting outside a barber's shop between wooden shutters",
+       "date": "2026-12-05"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/marrakesh-09.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/marrakesh-09-480.webp",
+       "alt": "Cooks in white coats weighing slow-roasted lamb on brass scales for a waiting crowd",
+       "date": "2026-12-05"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/marrakesh-10.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/marrakesh-10-480.webp",
+       "alt": "Two men stacking hides in late sun beside an ochre wall, the tannery pits in front",
+       "date": "2026-12-05"
       }
      ]
     }

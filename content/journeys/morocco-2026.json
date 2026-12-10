@@ -1,11 +1,11 @@
 {
   "title": "Morocco",
   "titleNative": "المغرب",
-  "subtitle": "from Casablanca to Rabat",
+  "subtitle": "from Casablanca to Marrakesh",
   "date": "2026-12",
   "published": "2026-12-10",
   "leg": "West Africa, 2026–27",
-  "standfirst": "My second time in Morocco, and the first stop on the West Africa journey: a day in Casablanca, then Rabat at sunset.",
+  "standfirst": "My second time in Morocco, and the first stop on the West Africa journey: Casablanca, Rabat at sunset, then Marrakesh.",
   "cover": {
     "src": "assets/rabat-cover.jpg",
     "alt": "Rabat lighthouse lit by the setting sun above the ochre walls of an old fort, a woman and child on the square below",
@@ -17,8 +17,8 @@
     "url": "west-africa-2026-27.html"
   },
   "after": {
-    "place": "Nouadhibou",
-    "country": "Mauritania",
+    "place": "Agadir",
+    "country": "Morocco",
     "url": ""
   },
   "place": "morocco",
@@ -110,6 +110,66 @@
           "src": "assets/rabat-06.jpg",
           "alt": "People along the parapet of a square above the sea at dusk, iron lamps and a whitewashed house",
           "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "place": "Marrakesh",
+      "native": "مراكش",
+      "country": "Morocco",
+      "date": "2026-12-04",
+      "caption": "Palaces, tanneries and the medina, from the grills at dusk to the mechoui stalls.",
+      "photos": [
+        {
+          "src": "assets/marrakesh-05.jpg",
+          "alt": "A stork on a brick pillar above the ruined pisé walls of the El Badi Palace",
+          "lead": true,
+          "date": "2026-12-05"
+        },
+        {
+          "src": "assets/marrakesh-01.jpg",
+          "alt": "A couple grilling skewers in the smoke of a street grill at dusk, a pink wall behind",
+          "date": "2026-12-04"
+        },
+        {
+          "src": "assets/marrakesh-02.jpg",
+          "alt": "Monkfish and fish steaks with lime and chillies on a blue stall, stencilled lettering on the wall behind",
+          "date": "2026-12-05"
+        },
+        {
+          "src": "assets/marrakesh-03.jpg",
+          "alt": "A motorbike riding into a smoky market lane under yellow umbrellas",
+          "date": "2026-12-05"
+        },
+        {
+          "src": "assets/marrakesh-04.jpg",
+          "alt": "A cat crossing a cobbled pink alley under dried leaves and woven hangings",
+          "date": "2026-12-05"
+        },
+        {
+          "src": "assets/marrakesh-06.jpg",
+          "alt": "Red painted doors with coloured glass in a tiled porch, Bahia Palace",
+          "date": "2026-12-05"
+        },
+        {
+          "src": "assets/marrakesh-07.jpg",
+          "alt": "An empty room with a zellige fireplace, a chequered tile floor and a painted ceiling, Bahia Palace",
+          "date": "2026-12-05"
+        },
+        {
+          "src": "assets/marrakesh-08.jpg",
+          "alt": "A man sitting outside a barber's shop between wooden shutters",
+          "date": "2026-12-05"
+        },
+        {
+          "src": "assets/marrakesh-09.jpg",
+          "alt": "Cooks in white coats weighing slow-roasted lamb on brass scales for a waiting crowd",
+          "date": "2026-12-05"
+        },
+        {
+          "src": "assets/marrakesh-10.jpg",
+          "alt": "Two men stacking hides in late sun beside an ochre wall, the tannery pits in front",
+          "date": "2026-12-05"
         }
       ]
     }
