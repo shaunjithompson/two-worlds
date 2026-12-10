@@ -6,7 +6,15 @@
   <atom:link href="https://shaunjithompson.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>New photo essays and scores by Shaun Ji-Thompson.</description>
   <language>en</language>
-  <lastBuildDate>Fri, 04 Dec 2026 09:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 09:00:00 +0000</lastBuildDate>
+  <item>
+    <title>Morocco, from Casablanca to Rabat</title>
+    <link>https://shaunjithompson.com/morocco-2026.html</link>
+    <guid isPermaLink="true">https://shaunjithompson.com/morocco-2026.html</guid>
+    <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Travel</category>
+    <description>My second time in Morocco, and the first stop on the West Africa journey: a day in Casablanca, then Rabat at sunset.&lt;p&gt;&lt;img src=&quot;https://shaunjithompson.com/assets/rabat-cover.jpg&quot; alt=&quot;&quot;&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>Mongolia, from Ulaanbaatar to Kharkhorin</title>
     <link>https://shaunjithompson.com/mongolia-2023.html</link>

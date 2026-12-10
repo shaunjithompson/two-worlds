@@ -123,6 +123,19 @@
       ]
     },
     {
+      "id": "morocco",
+      "name": "Morocco",
+      "lon": -7.6,
+      "lat": 33.0,
+      "photos": [
+        "assets/rabat-cover.jpg",
+        "assets/casablanca-03.jpg",
+        "assets/rabat-05.jpg",
+        "assets/casablanca-07.jpg",
+        "assets/rabat-04.jpg"
+      ]
+    },
+    {
       "id": "journey",
       "name": "West Africa",
       "lon": -6.84,

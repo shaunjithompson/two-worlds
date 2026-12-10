@@ -39,7 +39,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://shaunjithompson.com/'
 WIDTHS = (800, 1400)
 PAGES = ['index.html', 'atlas.html', 'portugal-2015.html', 'georgia-2015.html', 'armenia-2015.html',
-         'iran-2015.html', 'uzbekistan-2015.html', 'mongolia-2023.html', 'turkmenistan-2015.html', 'turkey-2015.html',
+         'iran-2015.html', 'uzbekistan-2015.html', 'mongolia-2023.html', 'morocco-2026.html', 'turkmenistan-2015.html', 'turkey-2015.html',
          'a-la-cote-de-la-mer-de-gegham.html', 'beyond-the-darial-pass.html', 'west-africa-2026-27.html',
          'da-gama.html', 'esfero-armilar.html', 'follow.html']
 MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August',

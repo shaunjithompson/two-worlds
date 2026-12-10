@@ -1384,6 +1384,121 @@
      ]
     }
    ]
+  },
+  {
+   "id": "morocco-2026",
+   "country": "Morocco",
+   "title": "Morocco, from Casablanca to Rabat",
+   "travelled": "2026-12",
+   "published": "2026-12-10",
+   "leg": "West Africa, 2026–27",
+   "summary": "My second time in Morocco, and the first stop on the West Africa journey: a day in Casablanca, then Rabat at sunset.",
+   "url": "https://shaunjithompson.com/morocco-2026.html",
+   "cover": "https://shaunjithompson.com/assets/rabat-cover.jpg",
+   "stops": [
+    {
+     "place": "Casablanca",
+     "nativeName": "الدار البيضاء",
+     "country": "Morocco",
+     "date": "2026-12-01",
+     "caption": "Art deco boulevards by day, the old medina by evening.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/casablanca-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/casablanca-03-480.webp",
+       "alt": "A man walking along the tram platform under a palm tree, Café des Négociants and white art deco blocks ahead on Boulevard Mohammed V",
+       "date": "2026-12-01"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/casablanca-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/casablanca-01-480.webp",
+       "alt": "An empty café with tiled tables, pierced brass lanterns and tall shuttered windows",
+       "date": "2026-12-01"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/casablanca-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/casablanca-02-480.webp",
+       "alt": "A white art deco block with green-banded columns above the shop La Maison de Blanc",
+       "date": "2026-12-01"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/casablanca-04.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/casablanca-04-480.webp",
+       "alt": "A family walking under the arcades beneath a hand-painted sign for Le Buffet",
+       "date": "2026-12-01"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/casablanca-05.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/casablanca-05-480.webp",
+       "alt": "Two men waiting at a yellow glass cart of fried seafood and bread, a painted seafood sign above",
+       "date": "2026-12-01"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/casablanca-06.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/casablanca-06-480.webp",
+       "alt": "Older men in suits sitting outside a corner café under a red awning",
+       "date": "2026-12-01"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/casablanca-07.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/casablanca-07-480.webp",
+       "alt": "Fish on ice under a red umbrella at a street market beside a long orange wall",
+       "date": "2026-12-01"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/casablanca-08.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/casablanca-08-480.webp",
+       "alt": "A carved horseshoe doorway beside a painted sign for Hammam Ezzitouna, for men",
+       "date": "2026-12-01"
+      }
+     ]
+    },
+    {
+     "place": "Rabat",
+     "nativeName": "الرباط",
+     "country": "Morocco",
+     "date": "2026-12-02",
+     "caption": "Sfenj for breakfast, fried fish for lunch, the Kasbah of the Udayas at sunset.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/rabat-05.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/rabat-05-480.webp",
+       "alt": "A boy with a tray of sfenj on the steps above the Bou Regreg, a man making tea, a painted boat crossing below",
+       "date": "2026-12-02"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/rabat-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/rabat-01-480.webp",
+       "alt": "Sfenj and a glass of mint tea on a steel counter, cooks frying behind",
+       "date": "2026-12-02"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/rabat-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/rabat-02-480.webp",
+       "alt": "Fried fish, a slice of fried aubergine and lemon on paper on a granite counter",
+       "date": "2026-12-02"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/rabat-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/rabat-03-480.webp",
+       "alt": "Gardeners with strimmers on the lawn below a stone wall striped with palm shadows",
+       "date": "2026-12-02"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/rabat-04.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/rabat-04-480.webp",
+       "alt": "A leaning olive tree in front of an arched door in an ochre wall in late sun",
+       "date": "2026-12-02"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/rabat-06.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/rabat-06-480.webp",
+       "alt": "People along the parapet of a square above the sea at dusk, iron lamps and a whitewashed house",
+       "date": "2026-12-02"
+      }
+     ]
+    }
+   ]
   }
  ],
  "works": [
