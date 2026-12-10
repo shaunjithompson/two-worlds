@@ -56,7 +56,7 @@ It writes each essay's stops from its JSON into the HTML (so the essays work wit
 
 `.github/workflows/build.yml` runs it on every push to `main` that touches content, photos or pages, and commits the result. So an edit in Pages CMS reaches the page by itself a minute or so later.
 
-**A new essay:** copy `georgia-2015.html` to `<slug>.html`, set the title, map and `data-native-lang` / `data-mini` on `<body>`, add `content/journeys/<slug>.json` and a matching block in `.pages.yml`, add the page to `PAGES` in `tools/build.py`, then build.
+**A new essay:** copy `georgia-2015.html` to `<slug>.html`, set the title, map and `data-native-lang` / `data-mini` on `<body>`, add `content/journeys/<slug>.json` and a matching block in `.pages.yml`, add the page to `PAGES` in `tools/build.py`, then build. The home page card is made for you (newest first); for a West Africa country set `leg` and `legUrl` so the card links back to the journey page.
 
 ## Preview locally
 

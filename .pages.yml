@@ -129,6 +129,12 @@ content:
       - { name: date, label: "Travelled (YYYY-MM or YYYY-MM-DD) — orders the atlas and the route", type: string }
       - { name: published, label: "Published (YYYY-MM-DD) — orders Latest on the home page", type: string }
       - { name: leg, label: Part of which leg, type: string }
+      - { name: legUrl, label: "Leg page (e.g. west-africa-2026-27.html) — links the home card to it", type: string }
+      - name: card
+        label: Home page card
+        type: object
+        fields:
+          - { name: blurb, label: One line for the home page card, type: string }
       - { name: standfirst, label: Standfirst, type: text }
       - name: cover
         label: Cover photo

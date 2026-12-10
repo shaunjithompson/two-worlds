@@ -12,6 +12,7 @@ What it does (all steps are safe to repeat):
      The page is complete without JavaScript, and search engines can read it.
      Also writes "Read next" (between <!-- related:start --> and <!-- related:end -->): other essays ranked
      by distance on the map, same year, a score, newly published. js/essay.js puts ones the reader hasn't opened first.
+     Also writes the Essays list on the home page, newest published first; a new journey gets its card automatically.
   3. Images on every page: adds width/height (no layout jump), srcset/sizes (phones get the
      small file), fetchpriority="high" on the first image, loading="lazy" after the third.
      Add data-keep to an <img> to leave it alone; data-sizes="…" to set its sizes.
@@ -245,6 +246,57 @@ def build_essay(slug):
     s = re.sub(r'(<!-- related:start -->).*?(<!-- related:end -->)', lambda mm: mm.group(1) + related_html(slug) + mm.group(2), s, flags=re.S)
     open(path, 'w', encoding='utf-8').write(s)
     return n
+
+
+# ---------- 2c. essays on the home page ----------
+def home_essays():
+    """The Essays list on index.html (between <!-- essays:start --> and <!-- essays:end -->), newest published first.
+    A hand-made card (<article ... id="essay-<place>">) already on the page is kept as it is; a published journey
+    without one gets a card made from its JSON (cover, one photo per stop, card.blurb or standfirst, its stops).
+    A journey with a "leg" and "legUrl" (e.g. West Africa, 2026–27) gets a link to that journey page.
+    The first card is labelled Latest essay."""
+    s = open(p('index.html'), encoding='utf-8').read()
+    m = re.search(r'(<!-- essays:start -->)(.*?)(<!-- essays:end -->)', s, re.S)
+    if not m:
+        return 0
+    have = {a.group(1): a.group(0) for a in re.finditer(r'\s*<article class="essay card" id="essay-([a-z-]+)".*?</article>', m.group(2), re.S)}
+    short = lambda d: (MONTHS[int(d[5:7]) - 1][:3] + ' ' + d[:4]) if d and len(d) >= 7 else (d or '')[:4]
+    arrow = '<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
+    pos = list(have)  # cards already on the page keep their order among equal dates
+    js = sorted((j for j in JOURNEYS.values() if j.get('published')), key=lambda j: (pos.index(j.get('place')) if j.get('place') in pos else -1))
+    js.sort(key=lambda j: j['published'], reverse=True)
+    cards = []
+    for i, j in enumerate(js):
+        cid, url = j.get('place') or j['slug'], f'{j["slug"]}.html'
+        kick = ('Latest essay · ' if i == 0 else '') + 'Travelled ' + short(j['date'])
+        kcls = 'mono-keep k-red' if i == 0 else 'label k-red'
+        if cid in have:
+            card = re.sub(r'<span class="[^"]*k-red">[^<]*</span>', f'<span class="{kcls}">{esc(kick)}</span>', have[cid].strip(), count=1)
+        else:
+            stops = order(j.get('stops') or [])
+            cov = (j.get('cover') or {}).get('src', '').lstrip('/')
+            pics = [(cov, next((st['place'] for st in stops if any(ph.get('src') == j['cover']['src'] for ph in st['photos'])), stops[-1]['place'] if stops else ''))] if cov else []
+            for st in stops:
+                ph = next((x for x in st.get('photos') or [] if x.get('lead')), (st.get('photos') or [None])[0])
+                if ph and ph['src'] != cov:
+                    pics.append((ph['src'].lstrip('/'), st['place']))
+            pics = pics[:5]
+            sz = 'data-sizes="(min-width: 1000px) 640px, 100vw"'
+            imgs = ''.join(f'<img {sz}{" class=\"on\"" if k == 0 else ""} src="{esc(src)}" alt="{esc(j["cover"].get("alt", "")) if k == 0 else ""}">' for k, (src, _) in enumerate(pics))
+            leg = (f'\n          <p class="label"><a href="{esc(j["legUrl"])}">Part of {esc(j["leg"])} →</a></p>' if j.get('leg') and j.get('legUrl') else '')
+            card = (f'<article class="essay card" id="essay-{cid}" data-travelled="{j["date"][:4]}">\n'
+                    f'        <a class="roll" href="{url}" aria-label="{esc(j["title"])} — read the photo essay" data-names="{esc("|".join(n for _, n in pics))}">\n'
+                    f'          {imgs}\n          <span class="roll-dots" aria-hidden="true"></span>\n'
+                    f'          <span class="roll-cap label" aria-hidden="true">{esc(pics[0][1] if pics else "")}</span>\n        </a>\n'
+                    f'        <div class="body">\n          <span class="{kcls}">{esc(kick)}</span>\n          <h3>{esc(j["title"])}</h3>\n'
+                    f'          <p>{esc((j.get("card") or {}).get("blurb") or j.get("standfirst"))}</p>\n'
+                    f'          <p class="stopline label">{esc(" · ".join(st["place"] for st in stops))}</p>{leg}\n'
+                    f'          <a class="btn" href="{url}">Read the photo essay {arrow}</a>\n        </div>\n      </article>')
+        cards.append('      ' + card)
+    t = s[:m.start(2)] + '\n' + '\n'.join(cards) + '\n      ' + s[m.end(2):]
+    if t != s:
+        open(p('index.html'), 'w', encoding='utf-8').write(t)
+    return len(cards)
 
 
 # ---------- 2b. read next ----------
@@ -597,6 +649,7 @@ if __name__ == '__main__':
     for f in sorted(os.listdir(p('content', 'journeys'))):
         if f.endswith('.json'):
             print('essay', f[:-5], 'stops:', build_essay(f[:-5]))
+    print('home essays:', home_essays())
     for f in sorted(os.listdir(ROOT)):
         if f.endswith('.html'):
             s = open(p(f), encoding='utf-8').read()
