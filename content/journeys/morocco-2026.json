@@ -5,7 +5,7 @@
   "date": "2026-12",
   "published": "2026-12-10",
   "leg": "West Africa, 2026–27",
-  "standfirst": "My second time in Morocco, and the first stop on the West Africa journey: Casablanca and Rabat, Marrakesh, then south through Laayoune.",
+  "standfirst": "My second time in Morocco, and the first stop on the West Africa journey: Rabat, Casablanca, Marrakesh, then south through Laayoune.",
   "cover": {
     "src": "assets/rabat-cover.jpg",
     "alt": "Rabat lighthouse lit by the setting sun above the ochre walls of an old fort, a woman and child on the square below",
@@ -24,11 +24,51 @@
   "place": "morocco",
   "stops": [
     {
-      "place": "Casablanca and Rabat",
-      "native": "الدار البيضاء والرباط",
+      "place": "Rabat",
+      "native": "الرباط",
       "country": "Morocco",
-      "date": "2026-12-01",
-      "caption": "Art deco boulevards and the old medina in Casablanca, then sfenj, fried fish and the Kasbah of the Udayas at sunset in Rabat.",
+      "date": "2026-12-02",
+      "caption": "Sfenj for breakfast, fried fish for lunch, the Kasbah of the Udayas at sunset.",
+      "photos": [
+        {
+          "src": "assets/rabat-05.jpg",
+          "alt": "A boy with a tray of sfenj on the steps above the Bou Regreg, a man making tea, a painted boat crossing below",
+          "date": "2026-12-02",
+          "lead": true
+        },
+        {
+          "src": "assets/rabat-01.jpg",
+          "alt": "Sfenj and a glass of mint tea on a steel counter, cooks frying behind",
+          "date": "2026-12-02"
+        },
+        {
+          "src": "assets/rabat-02.jpg",
+          "alt": "Fried fish, a slice of fried aubergine and lemon on paper on a granite counter",
+          "date": "2026-12-02"
+        },
+        {
+          "src": "assets/rabat-03.jpg",
+          "alt": "Gardeners with strimmers on the lawn below a stone wall striped with palm shadows",
+          "date": "2026-12-02"
+        },
+        {
+          "src": "assets/rabat-04.jpg",
+          "alt": "A leaning olive tree in front of an arched door in an ochre wall in late sun",
+          "date": "2026-12-02"
+        },
+        {
+          "src": "assets/rabat-06.jpg",
+          "alt": "People along the parapet of a square above the sea at dusk, iron lamps and a whitewashed house",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "place": "Casablanca",
+      "native": "الدار البيضاء",
+      "country": "Morocco",
+      "date": "2026-12-03",
+      "caption": "Art deco boulevards by day, the old medina by evening.",
       "photos": [
         {
           "src": "assets/casablanca-03.jpg",
@@ -70,36 +110,6 @@
           "src": "assets/casablanca-08.jpg",
           "alt": "A carved horseshoe doorway beside a painted sign for Hammam Ezzitouna, for men",
           "date": "2026-12-01"
-        },
-        {
-          "src": "assets/rabat-05.jpg",
-          "alt": "A boy with a tray of sfenj on the steps above the Bou Regreg, a man making tea, a painted boat crossing below",
-          "date": "2026-12-02"
-        },
-        {
-          "src": "assets/rabat-01.jpg",
-          "alt": "Sfenj and a glass of mint tea on a steel counter, cooks frying behind",
-          "date": "2026-12-02"
-        },
-        {
-          "src": "assets/rabat-02.jpg",
-          "alt": "Fried fish, a slice of fried aubergine and lemon on paper on a granite counter",
-          "date": "2026-12-02"
-        },
-        {
-          "src": "assets/rabat-03.jpg",
-          "alt": "Gardeners with strimmers on the lawn below a stone wall striped with palm shadows",
-          "date": "2026-12-02"
-        },
-        {
-          "src": "assets/rabat-04.jpg",
-          "alt": "A leaning olive tree in front of an arched door in an ochre wall in late sun",
-          "date": "2026-12-02"
-        },
-        {
-          "src": "assets/rabat-06.jpg",
-          "alt": "People along the parapet of a square above the sea at dusk, iron lamps and a whitewashed house",
-          "date": "2026-12-02"
         }
       ]
     },
