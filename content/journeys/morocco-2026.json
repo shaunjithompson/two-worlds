@@ -1,0 +1,253 @@
+{
+  "title": "Morocco",
+  "titleNative": "المغرب",
+  "subtitle": "from Casablanca to Laayoune",
+  "date": "2026-12",
+  "published": "2026-12-10",
+  "leg": "West Africa, 2026–27",
+  "standfirst": "My second time in Morocco, and the first stop on the West Africa journey: Rabat, Casablanca, Marrakesh, then south through Laayoune.",
+  "cover": {
+    "src": "assets/rabat-cover.jpg",
+    "alt": "Rabat lighthouse lit by the setting sun above the ochre walls of an old fort, a woman and child on the square below",
+    "date": "2026-12-02"
+  },
+  "before": {
+    "place": "West Africa, 2026–27",
+    "country": "The journey",
+    "url": "west-africa-2026-27.html"
+  },
+  "after": {
+    "place": "Nouadhibou",
+    "country": "Mauritania",
+    "url": ""
+  },
+  "place": "morocco",
+  "stops": [
+    {
+      "place": "Rabat",
+      "native": "الرباط",
+      "country": "Morocco",
+      "date": "2026-12-02",
+      "caption": "Sfenj for breakfast, fried fish for lunch, the Kasbah of the Udayas at sunset.",
+      "photos": [
+        {
+          "src": "assets/rabat-05.jpg",
+          "alt": "A boy with a tray of sfenj on the steps above the Bou Regreg, a man making tea, a painted boat crossing below",
+          "date": "2026-12-02",
+          "lead": true
+        },
+        {
+          "src": "assets/rabat-01.jpg",
+          "alt": "Sfenj and a glass of mint tea on a steel counter, cooks frying behind",
+          "date": "2026-12-02"
+        },
+        {
+          "src": "assets/rabat-02.jpg",
+          "alt": "Fried fish, a slice of fried aubergine and lemon on paper on a granite counter",
+          "date": "2026-12-02"
+        },
+        {
+          "src": "assets/rabat-03.jpg",
+          "alt": "Gardeners with strimmers on the lawn below a stone wall striped with palm shadows",
+          "date": "2026-12-02"
+        },
+        {
+          "src": "assets/rabat-04.jpg",
+          "alt": "A leaning olive tree in front of an arched door in an ochre wall in late sun",
+          "date": "2026-12-02"
+        },
+        {
+          "src": "assets/rabat-06.jpg",
+          "alt": "People along the parapet of a square above the sea at dusk, iron lamps and a whitewashed house",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "place": "Casablanca",
+      "native": "الدار البيضاء",
+      "country": "Morocco",
+      "date": "2026-12-03",
+      "caption": "Art deco boulevards by day, the old medina by evening.",
+      "photos": [
+        {
+          "src": "assets/casablanca-03.jpg",
+          "alt": "A man walking along the tram platform under a palm tree, Café des Négociants and white art deco blocks ahead on Boulevard Mohammed V",
+          "lead": true,
+          "date": "2026-12-01"
+        },
+        {
+          "src": "assets/casablanca-01.jpg",
+          "alt": "An empty café with tiled tables, pierced brass lanterns and tall shuttered windows",
+          "date": "2026-12-01"
+        },
+        {
+          "src": "assets/casablanca-02.jpg",
+          "alt": "A white art deco block with green-banded columns above the shop La Maison de Blanc",
+          "date": "2026-12-01"
+        },
+        {
+          "src": "assets/casablanca-04.jpg",
+          "alt": "A family walking under the arcades beneath a hand-painted sign for Le Buffet",
+          "date": "2026-12-01"
+        },
+        {
+          "src": "assets/casablanca-05.jpg",
+          "alt": "Two men waiting at a yellow glass cart of fried seafood and bread, a painted seafood sign above",
+          "date": "2026-12-01"
+        },
+        {
+          "src": "assets/casablanca-06.jpg",
+          "alt": "Older men in suits sitting outside a corner café under a red awning",
+          "date": "2026-12-01"
+        },
+        {
+          "src": "assets/casablanca-07.jpg",
+          "alt": "Fish on ice under a red umbrella at a street market beside a long orange wall",
+          "date": "2026-12-01"
+        },
+        {
+          "src": "assets/casablanca-08.jpg",
+          "alt": "A carved horseshoe doorway beside a painted sign for Hammam Ezzitouna, for men",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "place": "Marrakesh",
+      "native": "مراكش",
+      "country": "Morocco",
+      "date": "2026-12-04",
+      "caption": "Palaces, tanneries and the medina, from the grills at dusk to the mechoui stalls.",
+      "photos": [
+        {
+          "src": "assets/marrakesh-05.jpg",
+          "alt": "A stork on a brick pillar above the ruined pisé walls of the El Badi Palace",
+          "lead": true,
+          "date": "2026-12-05"
+        },
+        {
+          "src": "assets/marrakesh-01.jpg",
+          "alt": "A couple grilling skewers in the smoke of a street grill at dusk, a pink wall behind",
+          "date": "2026-12-04"
+        },
+        {
+          "src": "assets/marrakesh-02.jpg",
+          "alt": "Monkfish and fish steaks with lime and chillies on a blue stall, stencilled lettering on the wall behind",
+          "date": "2026-12-05"
+        },
+        {
+          "src": "assets/marrakesh-03.jpg",
+          "alt": "A motorbike riding into a smoky market lane under yellow umbrellas",
+          "date": "2026-12-05"
+        },
+        {
+          "src": "assets/marrakesh-04.jpg",
+          "alt": "A cat crossing a cobbled pink alley under dried leaves and woven hangings",
+          "date": "2026-12-05"
+        },
+        {
+          "src": "assets/marrakesh-06.jpg",
+          "alt": "Red painted doors with coloured glass in a tiled porch, Bahia Palace",
+          "date": "2026-12-05"
+        },
+        {
+          "src": "assets/marrakesh-07.jpg",
+          "alt": "An empty room with a zellige fireplace, a chequered tile floor and a painted ceiling, Bahia Palace",
+          "date": "2026-12-05"
+        },
+        {
+          "src": "assets/marrakesh-08.jpg",
+          "alt": "A man sitting outside a barber's shop between wooden shutters",
+          "date": "2026-12-05"
+        },
+        {
+          "src": "assets/marrakesh-09.jpg",
+          "alt": "Cooks in white coats weighing slow-roasted lamb on brass scales for a waiting crowd",
+          "date": "2026-12-05"
+        },
+        {
+          "src": "assets/marrakesh-10.jpg",
+          "alt": "Two men stacking hides in late sun beside an ochre wall, the tannery pits in front",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "place": "Southern Morocco and Western Sahara",
+      "country": "Laayoune · the coast road",
+      "date": "2026-12-07",
+      "caption": "Laayoune in the morning, then the desert road south along the coast.",
+      "photos": [
+        {
+          "src": "assets/laayoune-02.jpg",
+          "alt": "Orange dunes in early sun across the lagoon of the Saguia el-Hamra, reeds in front",
+          "lead": true,
+          "date": "2026-12-07"
+        },
+        {
+          "src": "assets/laayoune-01.jpg",
+          "alt": "Three arched shopfronts in pink and white with painted triangles, a street lamp in front",
+          "date": "2026-12-07"
+        },
+        {
+          "src": "assets/laayoune-03.jpg",
+          "alt": "Pigeons rising over reeds beside tall palms and a parked digger, the town on the far bank",
+          "date": "2026-12-07"
+        },
+        {
+          "src": "assets/laayoune-04.jpg",
+          "alt": "A man crossing an empty square towards a tiled tower, pigeons overhead",
+          "date": "2026-12-07"
+        },
+        {
+          "src": "assets/laayoune-05.jpg",
+          "alt": "An empty concrete skate bowl, palms and a hotel behind",
+          "date": "2026-12-07"
+        },
+        {
+          "src": "assets/laayoune-06.jpg",
+          "alt": "A fruit stall under an awning on a peach-coloured street",
+          "date": "2026-12-07"
+        },
+        {
+          "src": "assets/laayoune-07.jpg",
+          "alt": "A man on a ladder painting the sign on a brightly decorated kindergarten wall",
+          "date": "2026-12-07"
+        },
+        {
+          "src": "assets/laayoune-08.jpg",
+          "alt": "Fried fish with onion, cucumber and sauce on a counter in a roadside restaurant",
+          "date": "2026-12-07"
+        },
+        {
+          "src": "assets/laayoune-09.jpg",
+          "alt": "An old Land Rover and a Nissan pickup at a desert fuel station",
+          "date": "2026-12-07"
+        },
+        {
+          "src": "assets/laayoune-10.jpg",
+          "alt": "A tarpaulin-wrapped water truck inside a breeze-block wall, flat desert beyond",
+          "date": "2026-12-07"
+        },
+        {
+          "src": "assets/laayoune-11.jpg",
+          "alt": "An older man in a hooded djellaba at a table in an empty roadside café",
+          "date": "2026-12-07"
+        },
+        {
+          "src": "assets/laayoune-12.jpg",
+          "alt": "A cabin on the cliff top above the Atlantic at dusk",
+          "date": "2026-12-07"
+        }
+      ],
+      "note": {
+        "title": "A note on Western Sahara",
+        "paras": [
+          "Western Sahara's status is disputed. Morocco administers most of the territory; the Polisario Front seeks independence, and the United Nations lists it as a non-self-governing territory.",
+          "Names, borders and the dotted line on this page show where I travelled. They take no position on sovereignty."
+        ]
+      }
+    }
+  ]
+}
