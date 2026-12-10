@@ -5,7 +5,7 @@
   "date": "2026-12",
   "published": "2026-12-10",
   "leg": "West Africa, 2026–27",
-  "standfirst": "My second time in Morocco, and the first stop on the West Africa journey: Casablanca, Rabat at sunset, Marrakesh, then south to Laayoune.",
+  "standfirst": "My second time in Morocco, and the first stop on the West Africa journey: Casablanca and Rabat, Marrakesh, then south through Laayoune.",
   "cover": {
     "src": "assets/rabat-cover.jpg",
     "alt": "Rabat lighthouse lit by the setting sun above the ochre walls of an old fort, a woman and child on the square below",
@@ -24,11 +24,11 @@
   "place": "morocco",
   "stops": [
     {
-      "place": "Casablanca",
-      "native": "الدار البيضاء",
+      "place": "Casablanca and Rabat",
+      "native": "الدار البيضاء والرباط",
       "country": "Morocco",
       "date": "2026-12-01",
-      "caption": "Art deco boulevards by day, the old medina by evening.",
+      "caption": "Art deco boulevards and the old medina in Casablanca, then sfenj, fried fish and the Kasbah of the Udayas at sunset in Rabat.",
       "photos": [
         {
           "src": "assets/casablanca-03.jpg",
@@ -70,20 +70,10 @@
           "src": "assets/casablanca-08.jpg",
           "alt": "A carved horseshoe doorway beside a painted sign for Hammam Ezzitouna, for men",
           "date": "2026-12-01"
-        }
-      ]
-    },
-    {
-      "place": "Rabat",
-      "native": "الرباط",
-      "country": "Morocco",
-      "date": "2026-12-02",
-      "caption": "Sfenj for breakfast, fried fish for lunch, the Kasbah of the Udayas at sunset.",
-      "photos": [
+        },
         {
           "src": "assets/rabat-05.jpg",
           "alt": "A boy with a tray of sfenj on the steps above the Bou Regreg, a man making tea, a painted boat crossing below",
-          "lead": true,
           "date": "2026-12-02"
         },
         {
@@ -174,9 +164,8 @@
       ]
     },
     {
-      "place": "Laayoune",
-      "native": "العيون",
-      "country": "Western Sahara",
+      "place": "Southern Morocco and Western Sahara",
+      "country": "Laayoune · the coast road",
       "date": "2026-12-07",
       "caption": "Laayoune in the morning, then the desert road south along the coast.",
       "photos": [
@@ -241,7 +230,14 @@
           "alt": "A cabin on the cliff top above the Atlantic at dusk",
           "date": "2026-12-07"
         }
-      ]
+      ],
+      "note": {
+        "title": "A note on Western Sahara",
+        "paras": [
+          "Western Sahara's status is disputed. Morocco administers most of the territory; the Polisario Front seeks independence, and the United Nations lists it as a non-self-governing territory.",
+          "Names, borders and the dotted line on this page show where I travelled. They take no position on sovereignty."
+        ]
+      }
     }
   ]
 }

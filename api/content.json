@@ -1392,16 +1392,16 @@
    "travelled": "2026-12",
    "published": "2026-12-10",
    "leg": "West Africa, 2026–27",
-   "summary": "My second time in Morocco, and the first stop on the West Africa journey: Casablanca, Rabat at sunset, Marrakesh, then south to Laayoune.",
+   "summary": "My second time in Morocco, and the first stop on the West Africa journey: Casablanca and Rabat, Marrakesh, then south through Laayoune.",
    "url": "https://shaunjithompson.com/morocco-2026.html",
    "cover": "https://shaunjithompson.com/assets/rabat-cover.jpg",
    "stops": [
     {
-     "place": "Casablanca",
-     "nativeName": "الدار البيضاء",
+     "place": "Casablanca and Rabat",
+     "nativeName": "الدار البيضاء والرباط",
      "country": "Morocco",
      "date": "2026-12-01",
-     "caption": "Art deco boulevards by day, the old medina by evening.",
+     "caption": "Art deco boulevards and the old medina in Casablanca, then sfenj, fried fish and the Kasbah of the Udayas at sunset in Rabat.",
      "photos": [
       {
        "url": "https://shaunjithompson.com/assets/casablanca-03.jpg",
@@ -1450,16 +1450,7 @@
        "small": "https://shaunjithompson.com/assets/sized/casablanca-08-480.webp",
        "alt": "A carved horseshoe doorway beside a painted sign for Hammam Ezzitouna, for men",
        "date": "2026-12-01"
-      }
-     ]
-    },
-    {
-     "place": "Rabat",
-     "nativeName": "الرباط",
-     "country": "Morocco",
-     "date": "2026-12-02",
-     "caption": "Sfenj for breakfast, fried fish for lunch, the Kasbah of the Udayas at sunset.",
-     "photos": [
+      },
       {
        "url": "https://shaunjithompson.com/assets/rabat-05.jpg",
        "small": "https://shaunjithompson.com/assets/sized/rabat-05-480.webp",
@@ -1568,9 +1559,8 @@
      ]
     },
     {
-     "place": "Laayoune",
-     "nativeName": "العيون",
-     "country": "Western Sahara",
+     "place": "Southern Morocco and Western Sahara",
+     "country": "Laayoune · the coast road",
      "date": "2026-12-07",
      "caption": "Laayoune in the morning, then the desert road south along the coast.",
      "photos": [
