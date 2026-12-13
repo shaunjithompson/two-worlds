@@ -6,7 +6,15 @@
   <atom:link href="https://shaunjithompson.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>New photo essays and scores by Shaun Ji-Thompson.</description>
   <language>en</language>
-  <lastBuildDate>Thu, 10 Dec 2026 09:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 09:00:00 +0000</lastBuildDate>
+  <item>
+    <title>The desert libraries of Chinguetti</title>
+    <link>https://shaunjithompson.com/chinguetti-libraries.html</link>
+    <guid isPermaLink="true">https://shaunjithompson.com/chinguetti-libraries.html</guid>
+    <pubDate>Sun, 13 Dec 2026 09:00:00 +0000</pubDate>
+    <category>Travel</category>
+    <description>What people in a Saharan town wrote, studied and kept: a few pages, translated.&lt;p&gt;&lt;img src=&quot;https://shaunjithompson.com/assets/chinguetti-minaret.jpg&quot; alt=&quot;&quot;&gt;&lt;/p&gt;</description>
+  </item>
   <item>
     <title>Morocco, from Casablanca to Laayoune</title>
     <link>https://shaunjithompson.com/morocco-2026.html</link>

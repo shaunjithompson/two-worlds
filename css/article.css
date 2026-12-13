@@ -1,0 +1,38 @@
+/* Two Worlds — study pages (one level below a photo essay). Loaded after base.css and essay.css. */
+.a-head { padding-top: clamp(160px, 14vw, 180px); text-align: center; }
+.a-head .kicker { justify-content: center; }
+.article h1 { font-size: clamp(46px, 7vw, 96px); line-height: 1; }
+.a-col { --gap: clamp(20px, 3vw, 32px); display: flex; flex-direction: column; gap: var(--gap); max-width: 796px; margin: 0 auto; padding: clamp(20px, 3vw, 32px) 18px 0; }
+.article .route { padding-top: clamp(20px, 3vw, 32px); max-width: 796px; padding-inline: 18px; }
+.a-col figure, .a-stones figure { margin: 0; border-radius: 8px; overflow: hidden; }
+.a-col img { display: block; width: 100%; height: auto; }
+.a-text { margin: 0; padding: clamp(22px, 4vw, 32px) clamp(20px, 5vw, 48px); border-radius: 8px; background: var(--ink-2); font: 300 clamp(19px, 2.3vw, 23px)/1.6 var(--serif); color: #E6DCC8; }
+.a-note { margin: 0; padding: 0 20px; text-align: center; font-size: 13px; color: var(--mute); }
+.a-paper { padding: 28px clamp(16px, 3vw, 24px); background: var(--cream); color: var(--cream-ink); text-align: center; }
+.a-col > .a-block > .a-paper:only-child { border-radius: 8px; }
+.a-ar { font: 400 clamp(22px, 2.8vw, 26px)/1.85 'Amiri', serif; }
+.a-en { margin: 18px 0 0; font: italic 300 clamp(16px, 2vw, 18px)/1.5 var(--serif); }
+.a-src { margin: 12px 0 0; font-size: 12px; color: var(--cream-soft); }
+.a-know { background: var(--ink-2); border-radius: 8px; padding: clamp(12px, 2vw, 20px); }
+.a-know .narrow { display: none; }
+@media (max-width: 600px) { .a-know .wide { display: none; } .a-know .narrow { display: block; } }
+.a-toc summary { min-height: 44px; display: flex; align-items: center; justify-content: center; gap: 12px; cursor: pointer; list-style: none; font: 300 clamp(22px, 3vw, 28px)/1.2 var(--serif); }
+.a-toc summary::-webkit-details-marker { display: none; }
+.a-toc summary::after { content: '+'; }
+.a-toc details[open] summary::after { content: '−'; }
+.a-toc ol { list-style: none; margin: 14px 0 0; padding: 0; text-align: left; }
+.a-toc li { display: flex; gap: 12px; align-items: baseline; padding: 8px 0; }
+.a-toc .n { flex: none; width: 22px; font-size: 12px; color: var(--cream-soft); }
+.a-toc .e { flex: 1; font: 300 clamp(14px, 2vw, 17px)/1.4 var(--serif); }
+.a-toc .a { flex: 1; font: 400 clamp(16px, 2.2vw, 19px)/1.6 'Amiri', serif; text-align: right; }
+.a-stones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); }
+.a-stones figure { display: flex; flex-direction: column; }
+.a-stones img { aspect-ratio: 4 / 5; object-fit: cover; }
+.a-stones .a-paper { flex: 1; }
+@media (max-width: 700px) { .a-stones { grid-template-columns: minmax(0, 1fr); } }
+.article .fine { margin-top: 56px; padding-bottom: 32px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; font-size: 12px; color: var(--mute); }
+/* three across: smaller type so each carved line stays on one line */
+.a-stones .a-paper { padding: 20px 8px; }
+.a-stones .a-ar { font-size: 18px; }
+.a-stones .a-en { font-size: 15px; }
+@media (max-width: 700px) { .a-stones .a-ar { font-size: 22px; } }

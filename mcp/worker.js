@@ -211,7 +211,7 @@ function homePage() {
   return new Response(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Shaun Ji-Thompson · Claude connector</title><meta name="robots" content="noindex">
 <style>body{margin:0;background:#0C0D0F;color:#F4ECDD;font:16px/1.6 'Inter Tight',system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;padding:24px;box-sizing:border-box}
-main{max-width:560px}h1{font:300 40px/1.1 Newsreader,Georgia,serif;margin:0 0 12px}p{color:#A4A8AD;margin:0 0 20px}a{color:#A8B060}
+main{max-width:560px}h1{font:300 40px/1.1 Newsreader,Georgia,serif;margin:0 0 12px}p{color:#A4A8AD;margin:0 0 20px}a{color:#A5A98B}
 code{display:block;background:#15171A;border:1px solid #23262A;border-radius:6px;padding:12px 14px;color:#F4ECDD;margin:0 0 24px;overflow-wrap:anywhere}</style></head>
 <body><main><h1>Claude connector</h1><p>Photo essays and scores from shaunjithompson.com, for Claude and other AI apps. Read-only, no sign-in.</p>
 <code>https://mcp.shaunjithompson.com/mcp</code><p><a href="${ADD_LINK}">Add to Claude</a> · <a href="${SITE}follow.html">Other ways to follow</a> · <a href="${SITE}">Back to the site</a></p></main></body></html>`,

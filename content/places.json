@@ -136,6 +136,17 @@
       ]
     },
     {
+      "id": "mauritania",
+      "name": "Mauritania",
+      "lon": -12.36,
+      "lat": 20.46,
+      "photos": [
+        "assets/chinguetti-minaret.jpg",
+        "assets/chinguetti-hall.jpg",
+        "assets/chinguetti-library.jpg"
+      ]
+    },
+    {
       "id": "journey",
       "name": "West Africa",
       "lon": -6.84,

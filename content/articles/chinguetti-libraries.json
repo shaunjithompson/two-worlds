@@ -1,0 +1,17 @@
+{
+  "title": "The desert libraries of Chinguetti",
+  "country": "Mauritania",
+  "place": "mauritania",
+  "date": "2026-12",
+  "published": "2026-12-13",
+  "blurb": "What people in a Saharan town wrote, studied and kept: a few pages, translated.",
+  "cover": {
+    "src": "assets/chinguetti-minaret.jpg",
+    "alt": "Stone minaret of the Chinguetti mosque"
+  },
+  "photos": [
+    "assets/chinguetti-minaret.jpg",
+    "assets/chinguetti-hall.jpg",
+    "assets/chinguetti-library.jpg"
+  ]
+}

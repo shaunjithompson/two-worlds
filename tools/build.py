@@ -43,6 +43,7 @@ PAGES = ['index.html', 'atlas.html', 'portugal-2015.html', 'georgia-2015.html', 
          'iran-2015.html', 'uzbekistan-2015.html', 'mongolia-2023.html', 'morocco-2026.html', 'turkmenistan-2015.html', 'turkey-2015.html',
          'a-la-cote-de-la-mer-de-gegham.html', 'beyond-the-darial-pass.html', 'west-africa-2026-27.html',
          'da-gama.html', 'esfero-armilar.html', 'follow.html']
+# Study pages: one level below a photo essay. content/articles/<slug>.json + a hand-made <slug>.html.
 MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August',
           'September', 'October', 'November', 'December']
 
@@ -66,6 +67,12 @@ def content():
         if f.endswith('.json'):
             j = load('content', 'journeys', f); j['slug'] = f[:-5]; journeys[j['slug']] = j
     return places, works, journeys
+
+def articles():
+    d = p('content', 'articles')
+    if not os.path.isdir(d):
+        return []
+    return [dict(load('content', 'articles', f), slug=f[:-5]) for f in sorted(os.listdir(d)) if f.endswith('.json')]
 
 def work_url(w):
     """A work's own page, or its row in the works list on the home page until it has one."""
@@ -292,7 +299,19 @@ def home_essays():
                     f'          <p>{esc((j.get("card") or {}).get("blurb") or j.get("standfirst"))}</p>\n'
                     f'          <p class="stopline label">{esc(" · ".join(st["place"] for st in stops))}</p>{leg}\n'
                     f'          <a class="btn" href="{url}">Read the photo essay {arrow}</a>\n        </div>\n      </article>')
-        cards.append('      ' + card)
+        cards.append((j['published'], '      ' + card))
+    for a in articles():
+        url, pics = f'{a["slug"]}.html', a['photos']
+        imgs = ''.join(f'<img data-sizes="(min-width: 1000px) 640px, 100vw"{" class=\"on\"" if k == 0 else ""} src="{esc(src)}" alt="{esc(a["cover"]["alt"]) if k == 0 else ""}">' for k, src in enumerate(pics))
+        cards.append((a['published'],
+            f'      <article class="essay card special" id="article-{a["slug"]}">\n'
+            f'        <a class="roll" href="{url}" aria-label="{esc(a["title"])} — read the article" data-names="">\n'
+            f'          {imgs}\n          <span class="roll-dots" aria-hidden="true"></span>\n'
+            f'          <span class="roll-cap label" aria-hidden="true"></span>\n        </a>\n'
+            f'        <div class="body">\n          <span class="label kind">Article · {esc(a["country"])} · {short(a["date"])}</span>\n'
+            f'          <h3>{esc(a["title"])}</h3>\n          <p>{esc(a["blurb"])}</p>\n'
+            f'          <a class="btn" href="{url}">Read the article {arrow}</a>\n        </div>\n      </article>'))
+    cards = [c for _, c in sorted(cards, key=lambda c: c[0], reverse=True)]
     t = s[:m.start(2)] + '\n' + '\n'.join(cards) + '\n      ' + s[m.end(2):]
     if t != s:
         open(p('index.html'), 'w', encoding='utf-8').write(t)
@@ -464,12 +483,17 @@ def map_places():
     for pl in PLACES.values():
         js = sorted((j for j in JOURNEYS.values() if j.get('place') == pl['id'] and j.get('published')), key=lambda j: j['date'], reverse=True)
         ws = sorted((w for w in WORKS.values() if pl['id'] in w.get('places', [])), key=lambda w: w['year'], reverse=True)
-        kinds = (['been'] if js else []) + (['music'] if ws else []) + (['next'] if pl.get('next') else [])
+        ars = [a for a in articles() if a['place'] == pl['id']]
+        kinds = (['special'] if ars else []) + (['been'] if js else []) + (['music'] if ws else []) + (['next'] if pl.get('next') else [])
         d = {'id': pl['id'], 'name': pl['name'], 'lon': pl['lon'], 'lat': pl['lat'], 'kinds': kinds, 'imgs': pl.get('photos') or [],
              'when': js[0]['date'] if js else (pl['next']['departs'] if pl.get('next') else ws[0]['year'] if ws else '')}
         if js:
             d['label'] = f'Travelled {fmt(js[0]["date"])} · Photo essay'
             d['essay'] = f'{js[0]["slug"]}.html'
+        elif ars:
+            d['label'] = f'Article · {fmt(ars[0]["date"])}'
+            d['essay'], d['essayText'] = f'{ars[0]["slug"]}.html', 'Article'
+            d['when'] = ars[0]['date']
         elif pl.get('next'):
             d['label'] = f'Next journey · Departs {pl["next"]["departs"]}'
             d['essay'], d['essayText'] = pl['next']['url'], 'About the journey'
@@ -556,6 +580,7 @@ def feed():
              for j in JOURNEYS.values() if j.get('published')]
     items += [(w.get('published') or f'{w["year"]}-01-01', 'Music', w['title'], w['page'], w['about'], w.get('image'))
               for w in WORKS.values() if w.get('page')]
+    items += [(a['published'], 'Travel', a['title'], a['slug'] + '.html', a['blurb'], a['cover']['src']) for a in articles()]
     items.sort(key=lambda i: i[0], reverse=True)
     out = []
     for date, cat, title, page, desc, image in items:
@@ -656,6 +681,7 @@ if __name__ == '__main__':
             t = img_attrs(s)
             if t != s:
                 open(p(f), 'w', encoding='utf-8').write(t)
+    PAGES.extend(f'{a["slug"]}.html' for a in articles() if f'{a["slug"]}.html' not in PAGES)
     sitemap()
     print('feed items:', feed())
     print('agent data (journeys, works):', agent_data())
