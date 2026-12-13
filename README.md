@@ -39,6 +39,7 @@ Everything the map and the score pages show comes from `content/`, linked by id.
 | `content/works/<id>.json` | One per piece: title, year, instrumentation, programme note, the places it's about, score price and links. A work with a `page` gets a score page made from `templates/work.html` |
 | `content/journeys/<slug>.json` | One per photo essay; names its `place` and its `music.work` |
 
+- **Articles** (one level below a photo essay): a hand-made `<slug>.html` styled by `css/article.css`, plus `content/articles/<slug>.json`. The build adds the home card, map marker, sitemap and feed entry.
 - **Journeys:** `content/journeys/<slug>.json`, edited in Pages CMS (pagescms.org, sign in with GitHub). Each stop and photo carries an ISO date; stops are sorted by date.
 - **Photos:** `assets/*.jpg` at 2000 px, made with `tools/photo.py`. The build adds 800 and 1400 px WebP copies in `assets/sized/`.
 
