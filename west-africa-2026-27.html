@@ -137,14 +137,23 @@
 <section class="wrap feedback" aria-labelledby="fb-h">
   <div class="fb">
     <div>
-      <h2 id="fb-h">Been there?</h2>
-      <p class="intro">Tell me where to go.</p>
+      <h2 id="fb-h">What did you think?</h2>
+      <p class="intro">A reaction, a correction, a place I should go next. I read every note.</p>
     </div>
     <form id="fb-form" data-endpoint="" data-email="shaunjithompson@gmail.com" novalidate>
       <input type="hidden" name="page" value="West Africa, 2026">
-      <div><label for="fb-msg">Tip</label><textarea id="fb-msg" name="message" placeholder=""></textarea></div>
-      <div><label for="fb-email">Email (optional)</label><input id="fb-email" type="email" name="email" autocomplete="email" placeholder="you@example.com"></div>
-      <button class="btn send" type="submit">Send</button>
+      <fieldset>
+        <legend>Your reaction</legend>
+        <div class="chips">
+          <label><input type="radio" name="rating" value="Loved it"><span>Loved it</span></label>
+          <label><input type="radio" name="rating" value="Liked it"><span>Liked it</span></label>
+          <label><input type="radio" name="rating" value="More words please"><span>More words please</span></label>
+          <label><input type="radio" name="rating" value="Not for me"><span>Not for me</span></label>
+        </div>
+      </fieldset>
+      <div><label for="fb-msg">Anything to add</label><textarea id="fb-msg" name="message" placeholder="What stayed with you, what was missing, where to go next…"></textarea></div>
+      <div><label for="fb-email">Your email, if you'd like a reply</label><input id="fb-email" type="email" name="email" autocomplete="email" placeholder="you@example.com"></div>
+      <button class="btn send" type="submit">Send feedback</button>
       <p class="status mono" id="fb-status" role="status" aria-live="polite"></p>
     </form>
   </div>
