@@ -26,6 +26,7 @@ What it does (all steps are safe to repeat):
   9. api/content.json: every published essay (stops, captions, dates, photos) and every work, in one public file
      for the Claude connector in mcp/ and other agents. [BRACKETED] placeholders are left out. Each essay photo
      also gets a small assets/sized/<name>-480.webp, the copy the connector shows inside Claude.
+  10. Visit counts: the Cloudflare Web Analytics snippet on every page.
   7. Map places: js/places.js (the dots, previews and links) and a plain list of the same links inside
      the map on index.html and atlas.html (between <!-- places:start --> and <!-- places:end -->),
      all worked out from content/places.json, content/works/*.json and content/journeys/*.json.
@@ -641,6 +642,21 @@ def agent_data():
 
 PLACES, WORKS, JOURNEYS = content()
 
+# ---------- 10. visit counts ----------
+# Cloudflare Web Analytics: no cookies. The token is public (it is in every page).
+ANALYTICS = """<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c2fc31191f6843099cb9f75851daa59b"}'></script><!-- End Cloudflare Web Analytics -->"""
+
+def analytics():
+    """Adds the snippet to every page at the root (not demos/, which are shown inside other pages)."""
+    for f in sorted(os.listdir(ROOT)):
+        if f.endswith('.html'):
+            with open(p(f), encoding='utf-8') as fh:
+                s = fh.read()
+            if 'static.cloudflareinsights.com' not in s:
+                with open(p(f), 'w', encoding='utf-8') as fh:
+                    fh.write(s.replace('</body>', ANALYTICS + '\n</body>', 1))
+
+
 if __name__ == '__main__':
     print('photo sizes made:', make_sizes())
     print('score pages:', ', '.join(work_pages()))
@@ -661,4 +677,5 @@ if __name__ == '__main__':
     print('agent data (journeys, works):', agent_data())
     print('map dots:', dots())
     cache_bust()
+    analytics()
     print('done')
