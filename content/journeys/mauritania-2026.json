@@ -161,13 +161,63 @@
       "native": "نواكشوط",
       "country": "Mauritania",
       "date": "2026-12-14",
-      "caption": "A capital built from 1958 around a coastal village, for a country about to become independent. Phone traders, tea and meat on the grill before the road to Senegal.",
+      "caption": "A capital built from 1958 around a coastal village, for a country about to become independent. Phone traders, cloth stalls, camels and the National Museum, then the fishing beach as the pirogues come in; tea and meat on the grill before the road to Senegal.",
       "photos": [
         {
           "src": "assets/nouakchott-01.jpg",
           "alt": "A vendor selling phone cables and chargers from foam boxes on a crowded street",
           "date": "2026-12-14",
           "lead": true
+        },
+        {
+          "src": "assets/nouakchott-04.jpg",
+          "alt": "A man in a lilac boubou walking down a smoky alley of charcoal cooking stalls",
+          "date": "2026-12-14"
+        },
+        {
+          "src": "assets/nouakchott-05.jpg",
+          "alt": "A woman in a patterned melahfa walking past a long covered cloth market",
+          "date": "2026-12-14"
+        },
+        {
+          "src": "assets/nouakchott-06.jpg",
+          "alt": "A man serving rice from a row of large blackened pots",
+          "date": "2026-12-14"
+        },
+        {
+          "src": "assets/nouakchott-07.jpg",
+          "alt": "A donkey harnessed to a cart stacked with bottles beside a blue motor tricycle",
+          "date": "2026-12-14"
+        },
+        {
+          "src": "assets/nouakchott-08.jpg",
+          "alt": "The National Museum foyer, with a starburst light over marble walls and a polka-dot terrazzo floor",
+          "date": "2026-12-14"
+        },
+        {
+          "src": "assets/nouakchott-09.jpg",
+          "alt": "A pale camel folded into the back of a pickup at the camel market",
+          "date": "2026-12-14"
+        },
+        {
+          "src": "assets/nouakchott-10.jpg",
+          "alt": "A man in a blue boubou with a stick walking among camels",
+          "date": "2026-12-14"
+        },
+        {
+          "src": "assets/nouakchott-11.jpg",
+          "alt": "A man with an iron handcart on the beach, painted pirogues lined up behind him",
+          "date": "2026-12-14"
+        },
+        {
+          "src": "assets/nouakchott-12.jpg",
+          "alt": "Fishermen hauling a laden pirogue through the surf",
+          "date": "2026-12-14"
+        },
+        {
+          "src": "assets/nouakchott-13.jpg",
+          "alt": "A row of handcarts on the sand before a crowd waiting for the boats",
+          "date": "2026-12-14"
         },
         {
           "src": "assets/nouakchott-02.jpg",
