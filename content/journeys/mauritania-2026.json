@@ -35,15 +35,25 @@
       "caption": "Founded in 1906 as Port-Étienne: green Mercedes taxis, pirogues packed into the harbour, fish cut fresh and dried in the sun.",
       "photos": [
         {
-          "src": "assets/nouadhibou-04.jpg",
-          "alt": "A man in a high-visibility jacket standing on old boats in a crowded fishing harbour, a yacht behind",
-          "date": "2026-12-09",
+          "src": "assets/nouadhibou-01.jpg",
+          "alt": "A long straight street running down to the water in evening light",
+          "date": "2026-12-08",
           "lead": true
         },
         {
-          "src": "assets/nouadhibou-01.jpg",
-          "alt": "A long straight street running down to the water in evening light",
-          "date": "2026-12-08"
+          "src": "assets/nouadhibou-02.jpg",
+          "alt": "A green taxi passing white buildings under a bent street lamp",
+          "date": "2026-12-09"
+        },
+        {
+          "src": "assets/nouadhibou-04.jpg",
+          "alt": "A man in a high-visibility jacket standing on old boats in a crowded fishing harbour, a yacht behind",
+          "date": "2026-12-09"
+        },
+        {
+          "src": "assets/nouadhibou-06.jpg",
+          "alt": "Split dried fish piled in the sun",
+          "date": "2026-12-09"
         },
         {
           "src": "assets/nouadhibou-05.jpg",
@@ -53,16 +63,6 @@
         {
           "src": "assets/nouadhibou-03.jpg",
           "alt": "A man leaning out of a green Mercedes taxi, two women walking past a white wall",
-          "date": "2026-12-09"
-        },
-        {
-          "src": "assets/nouadhibou-06.jpg",
-          "alt": "Split dried fish piled in the sun",
-          "date": "2026-12-09"
-        },
-        {
-          "src": "assets/nouadhibou-02.jpg",
-          "alt": "A green taxi passing white buildings under a bent street lamp",
           "date": "2026-12-09"
         }
       ]
@@ -116,11 +116,6 @@
           "date": "2026-12-11"
         },
         {
-          "src": "assets/atar-04.jpg",
-          "alt": "A blue barrow stacked with baguettes outside smoky méchoui shops",
-          "date": "2026-12-13"
-        },
-        {
           "src": "assets/atar-03.jpg",
           "alt": "A donkey cart loaded with coils of rebar passing the méchoui shops",
           "date": "2026-12-11"
@@ -128,6 +123,11 @@
         {
           "src": "assets/atar-05.jpg",
           "alt": "Men in turbans and boubous sharing tea under a patched umbrella",
+          "date": "2026-12-13"
+        },
+        {
+          "src": "assets/atar-04.jpg",
+          "alt": "A blue barrow stacked with baguettes outside smoky méchoui shops",
           "date": "2026-12-13"
         }
       ]
@@ -146,7 +146,8 @@
         {
           "src": "assets/chinguetti-town-01.jpg",
           "alt": "A man in a blue boubou carrying a bucket and shovel across orange sand",
-          "date": "2026-12-11"
+          "date": "2026-12-11",
+          "lead": true
         },
         {
           "src": "assets/chinguetti-town-02.jpg",

@@ -1404,16 +1404,28 @@
      "caption": "Founded in 1906 as Port-Étienne: green Mercedes taxis, pirogues packed into the harbour, fish cut fresh and dried in the sun.",
      "photos": [
       {
+       "url": "https://shaunjithompson.com/assets/nouadhibou-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/nouadhibou-01-480.webp",
+       "alt": "A long straight street running down to the water in evening light",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/nouadhibou-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/nouadhibou-02-480.webp",
+       "alt": "A green taxi passing white buildings under a bent street lamp",
+       "date": "2026-12-09"
+      },
+      {
        "url": "https://shaunjithompson.com/assets/nouadhibou-04.jpg",
        "small": "https://shaunjithompson.com/assets/sized/nouadhibou-04-480.webp",
        "alt": "A man in a high-visibility jacket standing on old boats in a crowded fishing harbour, a yacht behind",
        "date": "2026-12-09"
       },
       {
-       "url": "https://shaunjithompson.com/assets/nouadhibou-01.jpg",
-       "small": "https://shaunjithompson.com/assets/sized/nouadhibou-01-480.webp",
-       "alt": "A long straight street running down to the water in evening light",
-       "date": "2026-12-08"
+       "url": "https://shaunjithompson.com/assets/nouadhibou-06.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/nouadhibou-06-480.webp",
+       "alt": "Split dried fish piled in the sun",
+       "date": "2026-12-09"
       },
       {
        "url": "https://shaunjithompson.com/assets/nouadhibou-05.jpg",
@@ -1425,18 +1437,6 @@
        "url": "https://shaunjithompson.com/assets/nouadhibou-03.jpg",
        "small": "https://shaunjithompson.com/assets/sized/nouadhibou-03-480.webp",
        "alt": "A man leaning out of a green Mercedes taxi, two women walking past a white wall",
-       "date": "2026-12-09"
-      },
-      {
-       "url": "https://shaunjithompson.com/assets/nouadhibou-06.jpg",
-       "small": "https://shaunjithompson.com/assets/sized/nouadhibou-06-480.webp",
-       "alt": "Split dried fish piled in the sun",
-       "date": "2026-12-09"
-      },
-      {
-       "url": "https://shaunjithompson.com/assets/nouadhibou-02.jpg",
-       "small": "https://shaunjithompson.com/assets/sized/nouadhibou-02-480.webp",
-       "alt": "A green taxi passing white buildings under a bent street lamp",
        "date": "2026-12-09"
       }
      ]
@@ -1494,12 +1494,6 @@
        "date": "2026-12-11"
       },
       {
-       "url": "https://shaunjithompson.com/assets/atar-04.jpg",
-       "small": "https://shaunjithompson.com/assets/sized/atar-04-480.webp",
-       "alt": "A blue barrow stacked with baguettes outside smoky méchoui shops",
-       "date": "2026-12-13"
-      },
-      {
        "url": "https://shaunjithompson.com/assets/atar-03.jpg",
        "small": "https://shaunjithompson.com/assets/sized/atar-03-480.webp",
        "alt": "A donkey cart loaded with coils of rebar passing the méchoui shops",
@@ -1509,6 +1503,12 @@
        "url": "https://shaunjithompson.com/assets/atar-05.jpg",
        "small": "https://shaunjithompson.com/assets/sized/atar-05-480.webp",
        "alt": "Men in turbans and boubous sharing tea under a patched umbrella",
+       "date": "2026-12-13"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/atar-04.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/atar-04-480.webp",
+       "alt": "A blue barrow stacked with baguettes outside smoky méchoui shops",
        "date": "2026-12-13"
       }
      ]
