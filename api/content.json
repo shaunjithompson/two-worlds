@@ -1386,6 +1386,184 @@
    ]
   },
   {
+   "id": "mauritania-2026",
+   "country": "Mauritania",
+   "title": "Mauritania, from Nouadhibou to Nouakchott",
+   "travelled": "2026-12",
+   "published": "2026-12-16",
+   "leg": "West Africa, 2026–27",
+   "summary": "South from Morocco: Nouadhibou, the iron ore train, Atar, Chinguetti and Nouakchott. Next, Senegal.",
+   "url": "https://shaunjithompson.com/mauritania-2026.html",
+   "cover": "https://shaunjithompson.com/assets/mauritania-cover.jpg",
+   "stops": [
+    {
+     "place": "Nouadhibou",
+     "nativeName": "نواذيبو",
+     "country": "Mauritania",
+     "date": "2026-12-08",
+     "caption": "Founded in 1906 as Port-Étienne: green Mercedes taxis, pirogues packed into the harbour, fish cut fresh and dried in the sun.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/nouadhibou-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/nouadhibou-01-480.webp",
+       "alt": "A long straight street running down to the water in evening light",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/nouadhibou-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/nouadhibou-02-480.webp",
+       "alt": "A green taxi passing white buildings under a bent street lamp",
+       "date": "2026-12-09"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/nouadhibou-04.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/nouadhibou-04-480.webp",
+       "alt": "A man in a high-visibility jacket standing on old boats in a crowded fishing harbour, a yacht behind",
+       "date": "2026-12-09"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/nouadhibou-06.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/nouadhibou-06-480.webp",
+       "alt": "Split dried fish piled in the sun",
+       "date": "2026-12-09"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/nouadhibou-05.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/nouadhibou-05-480.webp",
+       "alt": "A huge scaled fish on a cutting slab, a man in a blue apron working behind",
+       "date": "2026-12-09"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/nouadhibou-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/nouadhibou-03-480.webp",
+       "alt": "A man leaning out of a green Mercedes taxi, two women walking past a white wall",
+       "date": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "place": "Iron ore train",
+     "nativeName": "قطار الحديد",
+     "country": "Mauritania",
+     "date": "2026-12-10",
+     "caption": "Open since 1963 on a 704 km line and about 2.5 km long. A scramble for the passenger wagon, then tea brewed by the window.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/iron-ore-train-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/iron-ore-train-01-480.webp",
+       "alt": "Passengers waiting with bags on the sand beside a long line of ore wagons fading into haze",
+       "date": "2026-12-10"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/iron-ore-train-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/iron-ore-train-02-480.webp",
+       "alt": "A crowd pressing towards the door of the passenger wagon",
+       "date": "2026-12-10"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/iron-ore-train-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/iron-ore-train-03-480.webp",
+       "alt": "Hands pouring bottled water into a teapot inside the train",
+       "date": "2026-12-10"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/iron-ore-train-04.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/iron-ore-train-04-480.webp",
+       "alt": "A teapot wrapped in flame on a gas burner under a scratched train window",
+       "date": "2026-12-10"
+      }
+     ]
+    },
+    {
+     "place": "Atar",
+     "nativeName": "أطار",
+     "country": "Mauritania",
+     "date": "2026-12-11",
+     "caption": "Capital of the Adrar and its market town: watermelons, donkey carts, fritters, camel méchoui and tea on the street.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/atar-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/atar-01-480.webp",
+       "alt": "A donkey drinking from a yellow jerrycan beside piled watermelons on a market street",
+       "date": "2026-12-11"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/atar-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/atar-02-480.webp",
+       "alt": "A woman making fritters for a customer in a pink melahfa",
+       "date": "2026-12-11"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/atar-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/atar-03-480.webp",
+       "alt": "A donkey cart loaded with coils of rebar passing the méchoui shops",
+       "date": "2026-12-11"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/atar-05.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/atar-05-480.webp",
+       "alt": "Men in turbans and boubous sharing tea under a patched umbrella",
+       "date": "2026-12-13"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/atar-04.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/atar-04-480.webp",
+       "alt": "A blue barrow stacked with baguettes outside smoky méchoui shops",
+       "date": "2026-12-13"
+      }
+     ]
+    },
+    {
+     "place": "Chinguetti",
+     "nativeName": "شنقيط",
+     "country": "Mauritania",
+     "date": "2026-12-11",
+     "caption": "A caravan town on the Adrar plateau, UNESCO-listed since 1996 with Ouadane, Tichitt and Oualata, and known for its family manuscript libraries.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/chinguetti-town-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/chinguetti-town-01-480.webp",
+       "alt": "A man in a blue boubou carrying a bucket and shovel across orange sand",
+       "date": "2026-12-11"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/chinguetti-town-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/chinguetti-town-02-480.webp",
+       "alt": "Turquoise shelves of a general store stacked with tins, paper and sweets",
+       "date": "2026-12-12"
+      }
+     ]
+    },
+    {
+     "place": "Nouakchott",
+     "nativeName": "نواكشوط",
+     "country": "Mauritania",
+     "date": "2026-12-14",
+     "caption": "A capital built from 1958 around a coastal village, for a country about to become independent. Phone traders, tea and meat on the grill before the road to Senegal.",
+     "photos": [
+      {
+       "url": "https://shaunjithompson.com/assets/nouakchott-01.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/nouakchott-01-480.webp",
+       "alt": "A vendor selling phone cables and chargers from foam boxes on a crowded street",
+       "date": "2026-12-14"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/nouakchott-02.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/nouakchott-02-480.webp",
+       "alt": "Hands pouring frothy tea between small glasses on a steel tray",
+       "date": "2026-12-14"
+      },
+      {
+       "url": "https://shaunjithompson.com/assets/nouakchott-03.jpg",
+       "small": "https://shaunjithompson.com/assets/sized/nouakchott-03-480.webp",
+       "alt": "A hand holding fat on a wire over meat smoking on a grill",
+       "date": "2026-12-14"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "morocco-2026",
    "country": "Morocco",
    "title": "Morocco, from Casablanca to Laayoune",
