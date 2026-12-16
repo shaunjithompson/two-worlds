@@ -1,0 +1,184 @@
+{
+  "title": "Mauritania",
+  "titleNative": "موريتانيا",
+  "subtitle": "from Nouadhibou to Nouakchott",
+  "date": "2026-12",
+  "published": "2026-12-16",
+  "leg": "West Africa, 2026–27",
+  "legUrl": "west-africa-2026-27.html",
+  "standfirst": "South from Morocco: Nouadhibou, the iron ore train, Atar, Chinguetti and Nouakchott. Next, Senegal.",
+  "card": {
+    "blurb": "Photos from Mauritania in December 2026, by iron ore train from the coast into the Sahara and back to Nouakchott."
+  },
+  "cover": {
+    "src": "assets/mauritania-cover.jpg",
+    "alt": "A donkey drinking from a yellow jerrycan beside a pile of watermelons in Atar",
+    "date": "2026-12-11"
+  },
+  "before": {
+    "place": "Morocco",
+    "country": "Morocco",
+    "url": "morocco-2026.html"
+  },
+  "after": {
+    "place": "Senegal",
+    "country": "Senegal",
+    "url": ""
+  },
+  "place": "mauritania",
+  "stops": [
+    {
+      "place": "Nouadhibou",
+      "native": "نواذيبو",
+      "country": "Mauritania",
+      "date": "2026-12-08",
+      "caption": "Founded in 1906 as Port-Étienne: green Mercedes taxis, pirogues packed into the harbour, fish cut fresh and dried in the sun.",
+      "photos": [
+        {
+          "src": "assets/nouadhibou-04.jpg",
+          "alt": "A man in a high-visibility jacket standing on old boats in a crowded fishing harbour, a yacht behind",
+          "date": "2026-12-09",
+          "lead": true
+        },
+        {
+          "src": "assets/nouadhibou-01.jpg",
+          "alt": "A long straight street running down to the water in evening light",
+          "date": "2026-12-08"
+        },
+        {
+          "src": "assets/nouadhibou-05.jpg",
+          "alt": "A huge scaled fish on a cutting slab, a man in a blue apron working behind",
+          "date": "2026-12-09"
+        },
+        {
+          "src": "assets/nouadhibou-03.jpg",
+          "alt": "A man leaning out of a green Mercedes taxi, two women walking past a white wall",
+          "date": "2026-12-09"
+        },
+        {
+          "src": "assets/nouadhibou-06.jpg",
+          "alt": "Split dried fish piled in the sun",
+          "date": "2026-12-09"
+        },
+        {
+          "src": "assets/nouadhibou-02.jpg",
+          "alt": "A green taxi passing white buildings under a bent street lamp",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "place": "Iron ore train",
+      "native": "قطار الحديد",
+      "country": "Mauritania",
+      "date": "2026-12-10",
+      "caption": "Open since 1963 on a 704 km line and about 2.5 km long. A scramble for the passenger wagon, then tea brewed by the window.",
+      "photos": [
+        {
+          "src": "assets/iron-ore-train-01.jpg",
+          "alt": "Passengers waiting with bags on the sand beside a long line of ore wagons fading into haze",
+          "date": "2026-12-10",
+          "lead": true
+        },
+        {
+          "src": "assets/iron-ore-train-02.jpg",
+          "alt": "A crowd pressing towards the door of the passenger wagon",
+          "date": "2026-12-10"
+        },
+        {
+          "src": "assets/iron-ore-train-03.jpg",
+          "alt": "Hands pouring bottled water into a teapot inside the train",
+          "date": "2026-12-10"
+        },
+        {
+          "src": "assets/iron-ore-train-04.jpg",
+          "alt": "A teapot wrapped in flame on a gas burner under a scratched train window",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "place": "Atar",
+      "native": "أطار",
+      "country": "Mauritania",
+      "date": "2026-12-11",
+      "caption": "Capital of the Adrar and its market town: watermelons, donkey carts, fritters, camel méchoui and tea on the street.",
+      "photos": [
+        {
+          "src": "assets/atar-01.jpg",
+          "alt": "A donkey drinking from a yellow jerrycan beside piled watermelons on a market street",
+          "date": "2026-12-11",
+          "lead": true
+        },
+        {
+          "src": "assets/atar-02.jpg",
+          "alt": "A woman making fritters for a customer in a pink melahfa",
+          "date": "2026-12-11"
+        },
+        {
+          "src": "assets/atar-04.jpg",
+          "alt": "A blue barrow stacked with baguettes outside smoky méchoui shops",
+          "date": "2026-12-13"
+        },
+        {
+          "src": "assets/atar-03.jpg",
+          "alt": "A donkey cart loaded with coils of rebar passing the méchoui shops",
+          "date": "2026-12-11"
+        },
+        {
+          "src": "assets/atar-05.jpg",
+          "alt": "Men in turbans and boubous sharing tea under a patched umbrella",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "place": "Chinguetti",
+      "native": "شنقيط",
+      "country": "Mauritania",
+      "date": "2026-12-11",
+      "caption": "A caravan town on the Adrar plateau, UNESCO-listed since 1996 with Ouadane, Tichitt and Oualata, and known for its family manuscript libraries.",
+      "link": {
+        "text": "The desert libraries of Chinguetti →",
+        "url": "chinguetti-libraries.html"
+      },
+      "photos": [
+        {
+          "src": "assets/chinguetti-town-01.jpg",
+          "alt": "A man in a blue boubou carrying a bucket and shovel across orange sand",
+          "date": "2026-12-11"
+        },
+        {
+          "src": "assets/chinguetti-town-02.jpg",
+          "alt": "Turquoise shelves of a general store stacked with tins, paper and sweets",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "place": "Nouakchott",
+      "native": "نواكشوط",
+      "country": "Mauritania",
+      "date": "2026-12-14",
+      "caption": "A capital built from 1958 around a coastal village, for a country about to become independent. Phone traders, tea and meat on the grill before the road to Senegal.",
+      "photos": [
+        {
+          "src": "assets/nouakchott-01.jpg",
+          "alt": "A vendor selling phone cables and chargers from foam boxes on a crowded street",
+          "date": "2026-12-14",
+          "lead": true
+        },
+        {
+          "src": "assets/nouakchott-02.jpg",
+          "alt": "Hands pouring frothy tea between small glasses on a steel tray",
+          "date": "2026-12-14"
+        },
+        {
+          "src": "assets/nouakchott-03.jpg",
+          "alt": "A hand holding fat on a wire over meat smoking on a grill",
+          "date": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}
