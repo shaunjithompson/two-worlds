@@ -72,7 +72,7 @@
       '<svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none"><g fill="none" stroke-linejoin="round" stroke-linecap="round">' +
       '<path d="' + bordersD + '" stroke="rgba(244,236,221,.18)" stroke-width="1.6"/>' +
       '<path d="' + routeD + '" stroke="#A5A98B" stroke-opacity=".85" stroke-width="3.2"/></g></svg>' +
-      plates.map(p => { const d = mapDots.find(m => m.dataset.stop === p.dataset.stop); return d ? '<a href="#' + p.id + '" data-stop="' + p.dataset.stop + '"' + (d.classList.contains('capital') ? ' class="cap"' : '') + ' aria-label="' + esc(p.dataset.name) + '" style="' + at(d) + '"><i></i></a>' : ''; }).join('') +
+      plates.map(p => { const d = mapDots.find(m => m.dataset.stop === p.dataset.stop); return d ? '<a href="#' + p.id + '" data-stop="' + p.dataset.stop + '"' + ' class="' + (d.classList.contains('capital') ? 'cap' : '') + (d.classList.contains('gm') ? ' gm' : '') + '"' + ' aria-label="' + esc(p.dataset.name) + '" style="' + at(d) + '"><i></i></a>' : ''; }).join('') +
       '</span><span class="now" aria-live="polite"><b></b><small' + (lang ? ' lang="' + lang + '"' : '') + '></small></span>' +
       '<button type="button" class="nb next" aria-label="Next stop">↓</button>' +
       '<button type="button" class="top-btn" aria-label="Back to the top of the page">Top <span aria-hidden="true">↑</span></button>';
@@ -86,6 +86,8 @@
       steps.forEach(a => { const on = a.dataset.stop === id; a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'step'); else a.removeAttribute('aria-current'); });
       const p = plates.find(x => x.dataset.stop === id), i = plates.indexOf(p);
       nowEn.textContent = p ? p.dataset.name : ''; nowLocal.textContent = p ? p.dataset.native : '';
+      // twin-country essays: the guide says which country this stop is in
+      if (p && 'twin' in cfg) nowLocal.textContent = [p.querySelector('.meta span').textContent, p.dataset.native].filter(Boolean).join(' · ');
       prevB.disabled = i <= 0; nextB.disabled = i < 0 || i >= plates.length - 1;
     };
     // While a ↑/↓ press is scrolling, keep the guide on the stop being travelled to (the observer would

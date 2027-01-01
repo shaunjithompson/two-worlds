@@ -69,6 +69,9 @@ def check_content():
                 err(f'{where}: {k} "{j[k]}" is not YYYY-MM or YYYY-MM-DD')
         if j.get('place') and j['place'] not in places:
             err(f'{where}: place "{j["place"]}" is not in content/places.json')
+        for pid in j.get('alsoPlaces', []):
+            if pid not in places:
+                err(f'{where}: place "{pid}" is not in content/places.json')
         m = j.get('music')
         if m and m.get('work') not in works:
             err(f'{where}: music.work "{m.get("work")}" is not in content/works/')

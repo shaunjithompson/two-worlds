@@ -135,6 +135,14 @@ h1 em { font-style: italic; font-weight: 200; }
 .leg .mono { color: var(--mute); font-size: 11px; }
 .leg .serif { display: block; margin-top: 8px; font-size: clamp(26px, 3.4vw, 44px); font-weight: 300; color: #8A8780; }
 .fine { border-top: 1px solid var(--rule); padding-top: 24px; padding-bottom: 40px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: var(--mute); }
+/* twin-country essays: second country in oxide */
+.dot.gm { background: var(--oxide-light); }
+.dot.gm.capital { background: radial-gradient(circle, var(--oxide-light) 30%, #121417 34%); border-color: var(--oxide-light); }
+.dot.stopdot.gm.on, .dot.stopdot.gm:hover { box-shadow: 0 0 0 6px rgba(244,236,221,.22); }
+.lbl.gm { color: var(--oxide-light); }
+.map-key .key { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin: 0 7px 0 0; background: var(--paper); }
+.map-key .key.gm { background: var(--oxide-light); margin-left: 18px; }
+.rail .mini a.gm i { background: var(--oxide-light); }
 .stopdot { cursor: pointer; z-index: 2; transition: transform .25s ease, background-color .25s ease, box-shadow .25s ease; }
 .stopdot::before { content: ''; position: absolute; inset: -18px; border-radius: 50%; }
 .dot.stopdot:hover, .dot.stopdot:focus-visible { background: var(--oxide-light); }
