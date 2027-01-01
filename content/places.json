@@ -149,6 +149,32 @@
       ]
     },
     {
+      "id": "senegal",
+      "name": "Senegal",
+      "lon": -14.45,
+      "lat": 14.5,
+      "photos": [
+        "assets/saint-louis-04.jpg",
+        "assets/dakar-05.jpg",
+        "assets/goree-07.jpg",
+        "assets/touba-04.jpg",
+        "assets/ziguinchor-01.jpg"
+      ]
+    },
+    {
+      "id": "gambia",
+      "name": "The Gambia",
+      "lon": -15.4,
+      "lat": 13.45,
+      "photos": [
+        "assets/senegal-gambia-cover.jpg",
+        "assets/banjul-07.jpg",
+        "assets/janjanbureh-07.jpg",
+        "assets/banjul-09.jpg",
+        "assets/janjanbureh-09.jpg"
+      ]
+    },
+    {
       "id": "journey",
       "name": "West Africa",
       "lon": -6.84,

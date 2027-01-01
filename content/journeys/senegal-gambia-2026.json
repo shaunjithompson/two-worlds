@@ -1,0 +1,459 @@
+{
+  "title": "Senegal and The Gambia",
+  "titleNative": "Sénégal · The Gambia",
+  "subtitle": "from Saint-Louis to Ziguinchor",
+  "date": "2026-12",
+  "published": "2027-01-01",
+  "leg": "West Africa, 2026–27",
+  "legUrl": "west-africa-2026-27.html",
+  "standfirst": "South from Mauritania: Saint-Louis, Dakar and Gorée, inland to Touba and Kaolack, up the River Gambia, out to Banjul, then down to Ziguinchor. Next, Guinea-Bissau.",
+  "card": {
+    "blurb": "Two countries in one essay: Senegal and The Gambia, by road, river and ferry in December 2026."
+  },
+  "cover": {
+    "src": "assets/senegal-gambia-cover.jpg",
+    "alt": "A canopied boat crossing the River Gambia at sunset",
+    "date": "2026-12-23"
+  },
+  "before": {
+    "place": "Mauritania",
+    "country": "Mauritania",
+    "url": "mauritania-2026.html"
+  },
+  "after": {
+    "place": "Guinea-Bissau",
+    "country": "Guinea-Bissau",
+    "url": ""
+  },
+  "place": "senegal",
+  "alsoPlaces": [
+    "gambia"
+  ],
+  "stops": [
+    {
+      "place": "Saint-Louis",
+      "native": "Ndar",
+      "country": "Senegal",
+      "date": "2026-12-16",
+      "caption": "Founded in 1659 on an island in the Senegal River and joined to the mainland by the 1897 Faidherbe Bridge: pirogues, painted buses, bougainvillea and a cinema open to the sky.",
+      "photos": [
+        {
+          "src": "assets/saint-louis-13.jpg",
+          "alt": "Pupils in life jackets boarding a pirogue, moored fishing boats behind",
+          "date": "2026-12-17",
+          "lead": true
+        },
+        {
+          "src": "assets/saint-louis-02.jpg",
+          "alt": "A painted bus carrying passengers past a pale church",
+          "date": "2026-12-16"
+        },
+        {
+          "src": "assets/saint-louis-04.jpg",
+          "alt": "Painted pirogues drawn up on a beach under a pink evening sky",
+          "date": "2026-12-16"
+        },
+        {
+          "src": "assets/saint-louis-03.jpg",
+          "alt": "A narrow street running to the river, a football game near the water",
+          "date": "2026-12-16"
+        },
+        {
+          "src": "assets/saint-louis-05.jpg",
+          "alt": "An orange cart piled with fruit outside a lit shop at night",
+          "date": "2026-12-16"
+        },
+        {
+          "src": "assets/saint-louis-01.jpg",
+          "alt": "A minibus waiting with passengers under a station canopy",
+          "date": "2026-12-16"
+        },
+        {
+          "src": "assets/saint-louis-07.jpg",
+          "alt": "A kiosk painted Alhamdulillahi in front of a mustard-yellow house",
+          "date": "2026-12-17"
+        },
+        {
+          "src": "assets/saint-louis-08.jpg",
+          "alt": "Rows of seats in a roofless cinema facing the bare screen",
+          "date": "2026-12-17"
+        },
+        {
+          "src": "assets/saint-louis-09.jpg",
+          "alt": "A man tending bicycles against a weathered yellow wall",
+          "date": "2026-12-17"
+        },
+        {
+          "src": "assets/saint-louis-10.jpg",
+          "alt": "Girls in pink exercising on a riverside road",
+          "date": "2026-12-17"
+        },
+        {
+          "src": "assets/saint-louis-11.jpg",
+          "alt": "A food stall outside a yellow house with carved door surrounds",
+          "date": "2026-12-17"
+        },
+        {
+          "src": "assets/saint-louis-12.jpg",
+          "alt": "Bougainvillea spilling over a red wall and doorway",
+          "date": "2026-12-17"
+        },
+        {
+          "src": "assets/saint-louis-06.jpg",
+          "alt": "A peeling red building with a coffee cart by the door",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "place": "Dakar",
+      "native": "Ndakaaru",
+      "country": "Senegal",
+      "date": "2026-12-18",
+      "caption": "Iron-roofed market halls, street stalls and football on the sand, with the African Renaissance Monument, unveiled in 2010, above them all.",
+      "photos": [
+        {
+          "src": "assets/dakar-05.jpg",
+          "alt": "The African Renaissance Monument above its long flight of steps",
+          "date": "2026-12-18",
+          "lead": true
+        },
+        {
+          "src": "assets/dakar-01.jpg",
+          "alt": "Vegetables and crates inside a large iron-roofed market hall",
+          "date": "2026-12-18"
+        },
+        {
+          "src": "assets/dakar-02.jpg",
+          "alt": "A motorbike passing the Elysée café on a shaded street",
+          "date": "2026-12-18"
+        },
+        {
+          "src": "assets/dakar-03.jpg",
+          "alt": "Shoppers and stalls in front of a white crenellated market building",
+          "date": "2026-12-18"
+        },
+        {
+          "src": "assets/dakar-04.jpg",
+          "alt": "The arched corner of the Saint-Paul printing house",
+          "date": "2026-12-18"
+        },
+        {
+          "src": "assets/dakar-06.jpg",
+          "alt": "Football on the sand at dusk beside beached pirogues",
+          "date": "2026-12-18"
+        },
+        {
+          "src": "assets/dakar-07.jpg",
+          "alt": "A long elementary school facade with passers-by",
+          "date": "2026-12-19"
+        },
+        {
+          "src": "assets/dakar-08.jpg",
+          "alt": "Street stalls and a handcart below a garden wall",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "place": "Île de Gorée",
+      "native": "Beer",
+      "country": "Senegal",
+      "date": "2026-12-20",
+      "caption": "A short crossing from Dakar and a World Heritage site since 1978, a place of memory for the Atlantic slave trade: the curved stairs of the House of Slaves, washing in the courtyards, sandy lanes to the sea.",
+      "photos": [
+        {
+          "src": "assets/goree-07.jpg",
+          "alt": "Curved double staircase in the pink courtyard of the House of Slaves",
+          "date": "2026-12-20",
+          "lead": true
+        },
+        {
+          "src": "assets/goree-01.jpg",
+          "alt": "A yellow room with a dark-framed window and rattan chairs",
+          "date": "2026-12-20"
+        },
+        {
+          "src": "assets/goree-02.jpg",
+          "alt": "A great tree shading a courtyard strung with washing",
+          "date": "2026-12-20"
+        },
+        {
+          "src": "assets/goree-03.jpg",
+          "alt": "A sandy lane between old houses running down to the sea",
+          "date": "2026-12-20"
+        },
+        {
+          "src": "assets/goree-04.jpg",
+          "alt": "A ruined arcade behind washing lines and resting goats",
+          "date": "2026-12-20"
+        },
+        {
+          "src": "assets/goree-05.jpg",
+          "alt": "An orange house with blue shutters in dappled light",
+          "date": "2026-12-20"
+        },
+        {
+          "src": "assets/goree-06.jpg",
+          "alt": "A large old coastal gun covered in graffiti, people sitting on it",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "place": "Touba",
+      "native": "Tuubaa",
+      "country": "Senegal",
+      "date": "2026-12-22",
+      "caption": "Founded by Amadou Bamba in 1887, the holy city of the Mourides centres on the Great Mosque, completed in 1963, and its Lamp Fall minaret. Outside: markets, old taxis and heavily laden pickups.",
+      "photos": [
+        {
+          "src": "assets/touba-04.jpg",
+          "alt": "The Great Mosque of Touba and its tall central minaret across a marble square",
+          "date": "2026-12-22",
+          "lead": true
+        },
+        {
+          "src": "assets/touba-01.jpg",
+          "alt": "A pickup stacked high with white sacks on a sandy road",
+          "date": "2026-12-22"
+        },
+        {
+          "src": "assets/touba-02.jpg",
+          "alt": "Women trading at a busy street market",
+          "date": "2026-12-22"
+        },
+        {
+          "src": "assets/touba-03.jpg",
+          "alt": "A flooded street reflecting shopfronts and a truck",
+          "date": "2026-12-22"
+        },
+        {
+          "src": "assets/touba-05.jpg",
+          "alt": "Men reading and resting beneath stained-glass arches inside the mosque",
+          "date": "2026-12-22"
+        },
+        {
+          "src": "assets/touba-06.jpg",
+          "alt": "A boy reading on the mosque carpet beside a gilded screen",
+          "date": "2026-12-22"
+        },
+        {
+          "src": "assets/touba-07.jpg",
+          "alt": "Old estate taxis parked in a sandy lot",
+          "date": "2026-12-22"
+        },
+        {
+          "src": "assets/touba-08.jpg",
+          "alt": "A man pushing a yellow bus by a petrol station",
+          "date": "2026-12-22"
+        },
+        {
+          "src": "assets/touba-09.jpg",
+          "alt": "A white minibus passing a petrol station and a slender minaret",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "place": "Kaolack",
+      "native": "Kawlax",
+      "country": "Senegal",
+      "date": "2026-12-23",
+      "caption": "A river port on the Saloum and a centre of the groundnut trade: a painted baobab, the sandy riverbank and children at play.",
+      "photos": [
+        {
+          "src": "assets/kaolack-03.jpg",
+          "alt": "A baobab with a painted trunk in a sandy yard, hens below",
+          "date": "2026-12-23",
+          "lead": true
+        },
+        {
+          "src": "assets/kaolack-02.jpg",
+          "alt": "A wide sandy riverbank where a woman bends beside bottles of water",
+          "date": "2026-12-23"
+        },
+        {
+          "src": "assets/kaolack-01.jpg",
+          "alt": "Children pulling cardboard boxes past a high wall and watchtower",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "place": "Janjanbureh",
+      "native": "",
+      "country": "The Gambia",
+      "date": "2026-12-24",
+      "caption": "Canopied boats on the River Gambia, the Wassu stone circles upriver (World Heritage since 2006), a Kankurang masquerade display and tea brewed by the road.",
+      "photos": [
+        {
+          "src": "assets/janjanbureh-07.jpg",
+          "alt": "A canopied boat crossing the river towards the town at dusk",
+          "date": "2026-12-24",
+          "lead": true
+        },
+        {
+          "src": "assets/janjanbureh-04.jpg",
+          "alt": "A ring of laterite pillars topped with small stones",
+          "date": "2026-12-24"
+        },
+        {
+          "src": "assets/janjanbureh-01.jpg",
+          "alt": "A white hen held by its legs on a crowded ferry",
+          "date": "2026-12-24"
+        },
+        {
+          "src": "assets/janjanbureh-02.jpg",
+          "alt": "A man in white crossing the road towards a row of shopfronts",
+          "date": "2026-12-24"
+        },
+        {
+          "src": "assets/janjanbureh-03.jpg",
+          "alt": "A line of sardine tins filled with liquid along a stone ledge",
+          "date": "2026-12-24"
+        },
+        {
+          "src": "assets/janjanbureh-05.jpg",
+          "alt": "A dark column of smoke rising behind a main street",
+          "date": "2026-12-24"
+        },
+        {
+          "src": "assets/janjanbureh-06.jpg",
+          "alt": "Kankurang costumes of red cloth and bark fibre on display",
+          "date": "2026-12-24"
+        },
+        {
+          "src": "assets/janjanbureh-08.jpg",
+          "alt": "Canopied boats moored against an earth riverbank",
+          "date": "2026-12-25"
+        },
+        {
+          "src": "assets/janjanbureh-09.jpg",
+          "alt": "Peppers, onions and bagged paste on a market stall",
+          "date": "2026-12-25"
+        },
+        {
+          "src": "assets/janjanbureh-10.jpg",
+          "alt": "A woman brewing tea at a roadside stall",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "place": "Banjul and Kombo",
+      "native": "",
+      "country": "The Gambia",
+      "date": "2026-12-27",
+      "caption": "The Banjul ferry and yellow taxis, then by pirogue to Kunta Kinteh Island, whose ruined fort and baobabs are part of a World Heritage memorial to the river’s history, slave trade included.",
+      "photos": [
+        {
+          "src": "assets/banjul-07.jpg",
+          "alt": "A boatman at the bow as the pirogue nears Kunta Kinteh Island",
+          "date": "2026-12-27",
+          "lead": true
+        },
+        {
+          "src": "assets/banjul-01.jpg",
+          "alt": "Crowds walking to the ferry under a Thank You For Visiting Banjul sign",
+          "date": "2026-12-27"
+        },
+        {
+          "src": "assets/banjul-02.jpg",
+          "alt": "Young people on the end of a rusty steel pier",
+          "date": "2026-12-27"
+        },
+        {
+          "src": "assets/banjul-03.jpg",
+          "alt": "Yellow taxis crowding a dusty rank",
+          "date": "2026-12-27"
+        },
+        {
+          "src": "assets/banjul-04.jpg",
+          "alt": "An old brick house between giant silk-cotton trees",
+          "date": "2026-12-27"
+        },
+        {
+          "src": "assets/banjul-05.jpg",
+          "alt": "A riverside arcade of brick arches with a painted wall",
+          "date": "2026-12-27"
+        },
+        {
+          "src": "assets/banjul-06.jpg",
+          "alt": "Boatmen readying a pirogue on a rocky shore",
+          "date": "2026-12-27"
+        },
+        {
+          "src": "assets/banjul-08.jpg",
+          "alt": "Two people walking among baobabs on the island",
+          "date": "2026-12-27"
+        },
+        {
+          "src": "assets/banjul-09.jpg",
+          "alt": "A baobab standing over the ruined walls of the fort",
+          "date": "2026-12-27"
+        },
+        {
+          "src": "assets/banjul-10.jpg",
+          "alt": "Plastic kettles and basins in a swept courtyard",
+          "date": "2026-12-28"
+        },
+        {
+          "src": "assets/banjul-11.jpg",
+          "alt": "A man in sunglasses seated below a hand-painted Serekunda transport sign",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "place": "Ziguinchor",
+      "native": "Siggcoor",
+      "country": "Senegal",
+      "date": "2026-12-28",
+      "caption": "The chief town of the Casamance, where the Portuguese settled in 1645: fish sold on the quay, painted pirogues and kitchens working after dark.",
+      "photos": [
+        {
+          "src": "assets/ziguinchor-01.jpg",
+          "alt": "A blue pirogue with a gull on its bow on still grey water",
+          "date": "2026-12-28",
+          "lead": true
+        },
+        {
+          "src": "assets/ziguinchor-02.jpg",
+          "alt": "A lit doorway with a bright painting and carved figures at night",
+          "date": "2026-12-28"
+        },
+        {
+          "src": "assets/ziguinchor-03.jpg",
+          "alt": "Cooks at work in an open-air kitchen after dark",
+          "date": "2026-12-28"
+        },
+        {
+          "src": "assets/ziguinchor-04.jpg",
+          "alt": "Seeds and pods drying on trays along a pavement",
+          "date": "2026-12-29"
+        },
+        {
+          "src": "assets/ziguinchor-05.jpg",
+          "alt": "A crowd on the quay behind a pickup and scooters",
+          "date": "2026-12-29"
+        },
+        {
+          "src": "assets/ziguinchor-06.jpg",
+          "alt": "Fresh fish laid out on a green tarpaulin as buyers look on",
+          "date": "2026-12-29"
+        },
+        {
+          "src": "assets/ziguinchor-07.jpg",
+          "alt": "Painted fishing pirogues crowding the quay",
+          "date": "2026-12-29"
+        },
+        {
+          "src": "assets/ziguinchor-08.jpg",
+          "alt": "A bus and passers-by outside a rounded, weathered building",
+          "date": "2026-12-30"
+        }
+      ]
+    }
+  ]
+}
