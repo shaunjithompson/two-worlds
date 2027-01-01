@@ -114,6 +114,10 @@ def check_links(places):
         if f.endswith('.html'):
             html = open(p(f), encoding='utf-8').read()
             pg = Page(); pg.feed(html); pages[f] = pg
+            for url in re.findall(r'https://fonts\.googleapis\.com/css2\?([^"]+)', html):
+                for part in url.replace('&amp;', '&').split('&'):
+                    if not re.fullmatch(r'family=[A-Za-z0-9+]+(:[a-z,]+@[0-9.,;]+|:wght@[0-9.;]+)?|display=[a-z]+|text=[^&]+', part):
+                        err(f'{f}: malformed Google Fonts link at "{part}"')
             if 'class="carousel' in html:
                 for need_ref in ('css/essay.css', 'js/essay.js'):
                     if not any(r.split('?')[0] == need_ref for _, r in pg.refs):
