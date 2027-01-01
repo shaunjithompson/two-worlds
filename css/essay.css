@@ -143,6 +143,8 @@ h1 em { font-style: italic; font-weight: 200; }
 .map-key .key { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin: 0 7px 0 0; background: var(--paper); }
 .map-key .key.gm { background: var(--oxide-light); margin-left: 18px; }
 .rail .mini a.gm i { background: var(--oxide-light); }
+/* twin-country maps carry two countries of labels: edge to edge on phones */
+@media (max-width: 700px) { [data-twin] .route .map-card { margin-inline: calc(50% - 50vw); padding-inline: 0; border-inline: 0; } [data-twin] .route .map-key { padding-left: 16px; } }
 .stopdot { cursor: pointer; z-index: 2; transition: transform .25s ease, background-color .25s ease, box-shadow .25s ease; }
 .stopdot::before { content: ''; position: absolute; inset: -18px; border-radius: 50%; }
 .dot.stopdot:hover, .dot.stopdot:focus-visible { background: var(--oxide-light); }
