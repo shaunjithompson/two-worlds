@@ -10,7 +10,7 @@
 .pin.hot i { width: 16px; height: 16px; box-shadow: 0 0 0 8px rgba(244,236,221,.14); }
 .pin-label { position: absolute; transform: translate(20px, -50%); padding: 5px 12px; border-radius: 999px; background: var(--paper); color: var(--ink); font-size: 13px; white-space: nowrap; pointer-events: none; opacity: 0; }
 .pin:focus-visible + .pin-label { opacity: 1; }
-@media (max-width: 700px) { .map { height: 380px; } }
+@media (max-width: 700px) { .map { height: 360px; } }
 .map-cap { margin: 10px 0 0; font-size: 12px; color: #6B6F6C; } .map-cap a { border-bottom: 1px solid currentColor; }
 
 /* map: one dot per article, styled by kind */
@@ -72,6 +72,24 @@
 .map.has-js .place-index:not(:focus-within) { clip-path: inset(50%); width: 1px; height: 1px; padding: 0; border: 0; overflow: hidden; white-space: nowrap; }
 
 /* study pages: an olive diamond, so they read apart from photo essays */
-.pin.k-special i, .pin.k-special[aria-pressed="true"] i { width: 12px; height: 12px; border-radius: 2px; transform: rotate(45deg); background: var(--oxide-light); }
-.pin.k-special.hot i { width: 16px; height: 16px; }
+.pin.k-special:not(.k-been) i, .pin.k-special:not(.k-been)[aria-pressed="true"] i { width: 12px; height: 12px; border-radius: 2px; transform: rotate(45deg); background: var(--oxide-light); }
+.pin.k-special:not(.k-been).hot i { width: 16px; height: 16px; }
 .legend .lg-special { width: 9px; height: 9px; border-radius: 1px; transform: rotate(45deg); background: var(--oxide-light); }
+
+.legend .lg-short { display: none; }
+/* phones: compact key, zoom in a row at the top, smaller dots. Last, so it wins over the rules above. */
+@media (max-width: 700px) {
+  .map { height: 360px; }
+  .map.atlas-map { height: 400px; }
+  /* a compact key along the bottom, zoom buttons out of its way at the top, smaller dots so countries stay apart */
+  .zoom { top: 8px; right: 8px; bottom: auto; flex-direction: row; gap: 6px; }
+  .zoom button { width: 36px; height: 36px; }
+  .legend { left: 8px; right: 8px; bottom: 8px; flex-direction: row; flex-wrap: wrap; gap: 6px 14px; padding: 8px 10px; font-size: 11px; }
+  .legend > span { gap: 6px; }
+  .legend .lg-t, .legend .lg-long { display: none; }
+  .legend .lg-short { display: inline; }
+  .pin i, .pin.k-special:not(.k-been) i, .pin.k-special:not(.k-been)[aria-pressed="true"] i { width: 8px; height: 8px; }
+  .pin.k-music::before { width: 14px; height: 14px; border-width: 1.5px; }
+  .pin.k-music:not(.k-been) i { width: 0; height: 0; }
+  .pin[aria-pressed="true"] i, .pin.hot i { width: 11px; height: 11px; box-shadow: 0 0 0 5px rgba(244,236,221,.16); }
+}

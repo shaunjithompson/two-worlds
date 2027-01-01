@@ -503,6 +503,8 @@ def map_places():
             d['essay'], d['essayText'] = pl['next']['url'], 'About the journey'
         elif ws:
             d['label'] = f'Music · {ws[0]["forces"]} · {ws[0]["year"]}'
+        if js and ars:  # a country with both keeps its travel dot and also links the article
+            d['article'] = f'{ars[0]["slug"]}.html'
         if ws:
             d['music'], d['score'] = ws[0]['title'], work_url(ws[0])
             d['scoreText'] = 'Score' if ws[0].get('page') else 'The music'
@@ -531,8 +533,10 @@ def travelled_route():
             continue  # not the start of a chain
         seen, pts, s = set(), [], slug
         while s and s not in seen:
-            seen.add(s); pl = PLACES.get(JOURNEYS[s].get('place'))
-            if pl: pts += [pl['lon'], pl['lat']]
+            seen.add(s)
+            for pid in [JOURNEYS[s].get('place'), *JOURNEYS[s].get('alsoPlaces', [])]:
+                pl = PLACES.get(pid)
+                if pl: pts += [pl['lon'], pl['lat']]
             s = nxt.get(s)
         if len(pts) >= 4:
             chains.append(pts)
@@ -545,6 +549,8 @@ def place_index(places):
         links = []
         if d.get('essay'):
             links.append(f'<a href="{esc(d["essay"])}">{esc(d.get("essayText", "Photo essay"))}</a>')
+        if d.get('article'):
+            links.append(f'<a href="{esc(d["article"])}">Article</a>')
         if d.get('score'):
             links.append(f'<a href="{esc(d["score"])}">{d["scoreText"]}: <i>{esc(d["music"])}</i></a>')
         rows.append(f'      <li><span class="pi-name">{esc(d["name"])}</span><span class="pi-when">{esc(d["label"])}</span>{"".join(links)}</li>')
