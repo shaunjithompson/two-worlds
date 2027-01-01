@@ -12,7 +12,7 @@
   // The upcoming journey has no dot of its own: its route ahead is drawn, and its link is in the place list.
   var PLACES = (window.TW_PLACES || []).filter(function (p) { return p.kinds.join() !== 'next'; });
   // Older links named a place inside a country: send them to the country.
-  var ALIAS = { sevan: 'armenia', darial: 'georgia', nazare: 'portugal', lisbon: 'portugal', krakow: 'poland', hardanger: 'norway', journey: 'gambia' };
+  var ALIAS = { sevan: 'armenia', darial: 'georgia', nazare: 'portugal', lisbon: 'portugal', krakow: 'poland', hardanger: 'norway', journey: 'senegal', gambia: 'senegal' };
   // The upcoming journey's route as lon, lat pairs (content/places.json). Drawn faintly so the essays lead.
   var ROUTE_NEXT = window.TW_ROUTE_NEXT || [];
   // The route travelled so far, country to country in travel order (atlas only: <div id="map" data-route>).

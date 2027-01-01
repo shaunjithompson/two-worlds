@@ -150,28 +150,15 @@
     },
     {
       "id": "senegal",
-      "name": "Senegal",
-      "lon": -14.5,
-      "lat": 15.6,
-      "photos": [
-        "assets/saint-louis-04.jpg",
-        "assets/dakar-05.jpg",
-        "assets/goree-07.jpg",
-        "assets/touba-04.jpg",
-        "assets/ziguinchor-01.jpg"
-      ]
-    },
-    {
-      "id": "gambia",
-      "name": "The Gambia",
-      "lon": -15.8,
-      "lat": 13.35,
+      "name": "Senegal and The Gambia",
+      "lon": -15.2,
+      "lat": 14.3,
       "photos": [
         "assets/senegal-gambia-cover.jpg",
+        "assets/saint-louis-04.jpg",
+        "assets/dakar-05.jpg",
         "assets/banjul-07.jpg",
-        "assets/janjanbureh-07.jpg",
-        "assets/banjul-09.jpg",
-        "assets/janjanbureh-09.jpg"
+        "assets/janjanbureh-07.jpg"
       ]
     },
     {
@@ -186,8 +173,8 @@
         "url": "west-africa-2026-27.html",
         "departs": "2026",
         "route": [
-          -15.8,
-          13.35,
+          -15.2,
+          14.3,
           -16.27,
           12.58,
           -15.6,
