@@ -27,7 +27,7 @@ a { color: var(--paper); } a:hover { color: var(--oxide-light); }
 .kicker { margin: 0; display: flex; flex-wrap: wrap; gap: 6px 18px; color: var(--paper); }
 .kicker .accent { color: var(--oxide-light); }
 .opener + .title .kicker, .title h1, .title .native { text-shadow: 0 1px 14px rgba(0,0,0,.55); }
-h1 { margin: 14px 0 0; font-family: var(--serif); font-weight: 200; font-size: clamp(64px, 13vw, 196px); line-height: .86; letter-spacing: -0.035em; }
+h1 { margin: 14px 0 0; font-family: var(--serif); font-weight: 200; font-size: clamp(64px, 13vw, 196px); line-height: 1; letter-spacing: -0.035em; }
 h1 em { font-style: italic; font-weight: 200; }
 .title .native { margin: 10px 0 0; font-family: var(--native-font); font-weight: 300; font-size: clamp(20px, 2.4vw, 30px); color: var(--mute); letter-spacing: .02em; }
 .plate-head .native { font-family: var(--native-font); font-weight: 300; font-size: clamp(15px, 1.5vw, 19px); color: #D6CAB3; margin-top: 6px; }
