@@ -26,9 +26,6 @@
     "url": ""
   },
   "place": "senegal",
-  "alsoPlaces": [
-    "gambia"
-  ],
   "stops": [
     {
       "place": "Saint-Louis",

@@ -9,9 +9,10 @@
   // One dot per country. The list is made by tools/build.py from content/ (places, journeys and works) into js/places.js.
   // kinds: 'music' = a piece is about this country · 'been' = a photo essay · 'next' = an upcoming journey.
   // essay = the photo essay; score = the score page (or the works row on the home page when there's no page yet).
-  var PLACES = window.TW_PLACES || [];
+  // The upcoming journey has no dot of its own: its route ahead is drawn, and its link is in the place list.
+  var PLACES = (window.TW_PLACES || []).filter(function (p) { return p.kinds.join() !== 'next'; });
   // Older links named a place inside a country: send them to the country.
-  var ALIAS = { sevan: 'armenia', darial: 'georgia', nazare: 'portugal', lisbon: 'portugal', krakow: 'poland', hardanger: 'norway' };
+  var ALIAS = { sevan: 'armenia', darial: 'georgia', nazare: 'portugal', lisbon: 'portugal', krakow: 'poland', hardanger: 'norway', journey: 'senegal', gambia: 'senegal' };
   // The upcoming journey's route as lon, lat pairs (content/places.json). Drawn faintly so the essays lead.
   var ROUTE_NEXT = window.TW_ROUTE_NEXT || [];
   // The route travelled so far, country to country in travel order (atlas only: <div id="map" data-route>).
@@ -116,7 +117,7 @@
     var x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
     for (var i = 0; i < lonlat.length; i += 2) { var q = project(lonlat[i], lonlat[i + 1]); x0 = Math.min(x0, q.x); y0 = Math.min(y0, q.y); x1 = Math.max(x1, q.x); y1 = Math.max(y1, q.y); }
     var w = map.clientWidth, h = map.clientHeight, legend = map.querySelector('.legend');
-    var pad = { t: 48, r: 76, b: 48, l: 48 };
+    var pad = w < 700 ? { t: 56, r: 20, b: 16, l: 20 } : { t: 48, r: 76, b: 48, l: 48 };
     if (legend) { if (w < 700) pad.b += legend.offsetHeight; else pad.l += legend.offsetWidth; }
     var s = Math.min((w - pad.l - pad.r) / Math.max(x1 - x0, 1), (h - pad.t - pad.b) / Math.max(y1 - y0, 1));
     s = clampS(Math.min(s, maxScale || coverS() * 3));
@@ -151,6 +152,7 @@
   function links(p) {
     var a = [];
     if (p.essay) a.push('<a href="' + esc(p.essay) + '">' + esc(p.essayText || 'Photo essay') + ' →</a>');
+    if (p.article) a.push('<a href="' + esc(p.article) + '">Article →</a>');
     if (p.score) a.push('<a href="' + esc(p.score) + '">' + esc(p.scoreText || 'Score') + ': <i>' + esc(p.music) + '</i> →</a>');
     return a.join('');
   }
